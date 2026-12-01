@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-01T06:50:46.256133",
-  "last_run_utc": "2026-12-01T09:50:46.256178",
-  "last_success": "2026-12-01T06:50:46.256133",
+  "last_run": "2026-12-01T17:31:55.706368",
+  "last_run_utc": "2026-12-01T20:31:55.706426",
+  "last_success": "2026-12-01T17:31:55.706368",
   "consecutive_failures": 0,
   "duration_history": [
-    108.3,
     102.5,
     92.7,
     99.9,
@@ -13,11 +12,12 @@
     130.5,
     116.9,
     114.7,
-    107.5
+    107.5,
+    115.7
   ],
-  "duration_avg_sec": 144.7,
+  "duration_avg_sec": 146.2,
   "duration_p95_sec": 328.7,
-  "duration_last_sec": 107.5,
+  "duration_last_sec": 115.7,
   "signals_count": 84,
   "buy_signals": 20,
   "sell_signals": 12,
@@ -141,21 +141,26 @@
       "ts": "2026-12-01",
       "success": true,
       "duration": 107.5
+    },
+    {
+      "ts": "2026-12-01",
+      "success": true,
+      "duration": 115.7
     }
   ],
-  "pipeline_runs_today": 3,
-  "pipeline_runs_week": 23,
-  "optimized_weights_age_h": 0.0,
+  "pipeline_runs_today": 4,
+  "pipeline_runs_week": 24,
+  "optimized_weights_age_h": 10.7,
   "optimized_weights_mode": "walk_forward",
   "data_freshness_h": 0.0,
   "data_stale": false,
   "sla_status": "OK",
   "sla_hours_since_success": 0.0,
-  "global_confidence_score": 58.6,
+  "global_confidence_score": 51.1,
   "global_confidence_label": "🟡 Reducida",
   "kill_switch_active": false,
   "optimized_weights_days": 61,
-  "exposure_factor_shadow": 0.579,
+  "exposure_factor_shadow": 0.467,
   "optimized_weights_is_synthetic": false,
   "optimized_weights_synthetic_markets": [],
   "backtest_ev_21d": -9.11,
@@ -164,7 +169,7 @@
   "predictor_mae": 15.48,
   "backtest_generated": "2026-12-01",
   "ccl_source_status": "OK",
-  "ccl_age_minutes": 1.6,
-  "last_ccl_value": 1749.3,
+  "ccl_age_minutes": 1.7,
+  "last_ccl_value": 1745.4,
   "last_failure": "2026-11-17T00:33:29.185308"
 }
