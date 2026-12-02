@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-01T17:31:55.706368",
-  "last_run_utc": "2026-12-01T20:31:55.706426",
-  "last_success": "2026-12-01T17:31:55.706368",
+  "last_run": "2026-12-02T09:55:23.396197",
+  "last_run_utc": "2026-12-02T12:55:23.396238",
+  "last_success": "2026-12-02T09:55:23.396197",
   "consecutive_failures": 0,
   "duration_history": [
-    102.5,
     92.7,
     99.9,
     92.1,
@@ -13,45 +12,21 @@
     116.9,
     114.7,
     107.5,
-    115.7
+    115.7,
+    104.3
   ],
-  "duration_avg_sec": 146.2,
+  "duration_avg_sec": 145.8,
   "duration_p95_sec": 328.7,
-  "duration_last_sec": 115.7,
+  "duration_last_sec": 104.3,
   "signals_count": 84,
-  "buy_signals": 20,
-  "sell_signals": 12,
-  "neutral_signals": 52,
-  "cross_market_regime": "RISK_OFF",
-  "cross_market_sp500_trend": "BAJISTA",
-  "cross_market_narrative": "Aversión al riesgo global. S&P 500 bajista (score 37/100), correlación moderada entre mercados. BOVESPA en modo idiosinc",
+  "buy_signals": 19,
+  "sell_signals": 11,
+  "neutral_signals": 54,
+  "cross_market_regime": "NEUTRAL",
+  "cross_market_sp500_trend": "LATERAL",
+  "cross_market_narrative": "Régimen de mercado mixto. S&P 500 lateral (score 48/100), correlación moderada entre mercados. BOVESPA en modo idiosincr",
   "validacion_nivel": "OK",
   "runs_log": [
-    {
-      "ts": "2026-11-24",
-      "success": true,
-      "duration": 101.9
-    },
-    {
-      "ts": "2026-11-24",
-      "success": true,
-      "duration": 104.7
-    },
-    {
-      "ts": "2026-11-24",
-      "success": true,
-      "duration": 112.9
-    },
-    {
-      "ts": "2026-11-24",
-      "success": true,
-      "duration": 100.1
-    },
-    {
-      "ts": "2026-11-24",
-      "success": true,
-      "duration": 102.3
-    },
     {
       "ts": "2026-11-25",
       "success": true,
@@ -146,30 +121,35 @@
       "ts": "2026-12-01",
       "success": true,
       "duration": 115.7
+    },
+    {
+      "ts": "2026-12-02",
+      "success": true,
+      "duration": 104.3
     }
   ],
-  "pipeline_runs_today": 4,
-  "pipeline_runs_week": 24,
-  "optimized_weights_age_h": 10.7,
+  "pipeline_runs_today": 1,
+  "pipeline_runs_week": 20,
+  "optimized_weights_age_h": 0.0,
   "optimized_weights_mode": "walk_forward",
   "data_freshness_h": 0.0,
   "data_stale": false,
   "sla_status": "OK",
   "sla_hours_since_success": 0.0,
-  "global_confidence_score": 51.1,
-  "global_confidence_label": "🟡 Reducida",
+  "global_confidence_score": 39.7,
+  "global_confidence_label": "🟠 Baja",
   "kill_switch_active": false,
   "optimized_weights_days": 61,
-  "exposure_factor_shadow": 0.467,
+  "exposure_factor_shadow": 0.295,
   "optimized_weights_is_synthetic": false,
   "optimized_weights_synthetic_markets": [],
-  "backtest_ev_21d": -9.11,
+  "backtest_ev_21d": -9.09,
   "backtest_total_trades": 3192,
   "predictor_dir_acc": 0.0,
-  "predictor_mae": 15.48,
-  "backtest_generated": "2026-12-01",
+  "predictor_mae": 15.71,
+  "backtest_generated": "2026-12-02",
   "ccl_source_status": "OK",
-  "ccl_age_minutes": 1.7,
+  "ccl_age_minutes": 1.5,
   "last_ccl_value": 1745.4,
   "last_failure": "2026-11-17T00:33:29.185308"
 }
