@@ -1,0 +1,72 @@
+{
+  "revisado": "2026-12-03",
+  "base": "Balances 3T26 y noticias al 03/12/2026",
+  "nota": "Veredicto cualitativo cargado a mano: 'mantener' = el negocio sigue en pie y la caída es de mercado; 'revisar' = algo del negocio cambió desde la compra. Editar este archivo cuando cambie una tesis (ver docstring de _render_mis_posiciones_panel en src/generator.py).",
+  "posiciones": {
+    "CEPU.BA": {
+      "veredicto": "mantener",
+      "motivo": "3T26: EBITDA ajustado +70% a/a y ganancia +12,6%. La caída es riesgo país, no la empresa.",
+      "vigilar": "Riesgo país; guía 2026 de EBITDA US$500-550M."
+    },
+    "TRAN.BA": {
+      "veredicto": "mantener",
+      "motivo": "2T26: ganancia +31,9% a/a por la revisión tarifaria. Privatización del 50% de Citelec ya adjudicada.",
+      "vigilar": "Balance 3T26 (no verificado todavía); actualizaciones tarifarias."
+    },
+    "TECO2.BA": {
+      "veredicto": "mantener",
+      "motivo": "3T26 en pérdida por deterioros de la compra de Telefónica, pero EBITDA +12,5% real y venta de clientes a Metrotel por US$450M.",
+      "vigilar": "Cobro de Metrotel; integración de Telefónica."
+    },
+    "GGAL.BA": {
+      "veredicto": "mantener",
+      "motivo": "Volvió a ganar en 3T26 y la mora bajó a 9,7%, aunque sigue arriba del 6,9% de hace un año. Recuperación más lenta de lo prometido.",
+      "vigilar": "Mora (meta del banco ~6,3% a fin de 2026); Naranja X."
+    },
+    "GOOGL": {
+      "veredicto": "mantener",
+      "motivo": "Cayó por desaceleración de Search (12% vs 17%) y capex de IA. Negocio sólido; P/E forward ~18.",
+      "vigilar": "Crecimiento de Search y Cloud; retorno del capex de IA."
+    },
+    "PBR": {
+      "veredicto": "mantener",
+      "motivo": "3T26: ganancia +21,5% a/a con récords de producción. El mercado castigó dividendos menores y capex +30%.",
+      "vigilar": "Precio del petróleo; política de dividendos (riesgo de controlante estatal)."
+    },
+    "RIO": {
+      "veredicto": "mantener",
+      "motivo": "Operación en línea; la baja viene del cobre y de la venta de acciones ligadas a IA. UBS la subió a Compra por valuación.",
+      "vigilar": "Precio de cobre y mineral de hierro; demanda china."
+    },
+    "HAPV3.SA": {
+      "veredicto": "revisar",
+      "motivo": "3T26: ganancia ajustada -68% a/a, siniestralidad sube a 77,2% y pierde beneficiarios (-1,8%). Citi: neutral/alto riesgo.",
+      "vigilar": "Siniestralidad y beneficiarios en 4T26."
+    },
+    "BMA.BA": {
+      "veredicto": "revisar",
+      "motivo": "Volvió a ganar en 3T26, pero mora 6,4% (3,2% hace un año) y préstamos -10,6% a/a.",
+      "vigilar": "Mora y crecimiento de préstamos."
+    },
+    "EDN.BA": {
+      "veredicto": "revisar",
+      "motivo": "El operativo mejora, pero la deuda subió 67% (mayormente en USD) y amplió su objeto a hidrocarburos y minerales: ya no es la distribuidora que compraste.",
+      "vigilar": "Deuda en USD; inversiones fuera de la distribución."
+    },
+    "COPX": {
+      "veredicto": "revisar",
+      "motivo": "No es una empresa: es una apuesta al cobre, que se desplomó en noviembre desde su récord de septiembre. La oferta física sigue ajustada.",
+      "vigilar": "Precio del cobre; la tesis depende de tu visión del metal."
+    },
+    "COME.BA": {
+      "veredicto": "revisar",
+      "motivo": "Holding en transición: salió del concurso tras 18 años, cambió de CEO y volvió al petróleo (50% de DAPSA). Hoy es más apuesta que empresa probada.",
+      "vigilar": "Primeros balances post-concurso."
+    },
+    "GLOB": {
+      "veredicto": "revisar",
+      "motivo": "3T26: ingresos -1% a/a y guía del 4T debajo de lo esperado. Lo nuevo (Glob.AI) crece, pero el negocio tradicional se achica.",
+      "vigilar": "Ingresos del 4T26; fecha real de compra (el 16/05 es la carga)."
+    }
+  }
+}
