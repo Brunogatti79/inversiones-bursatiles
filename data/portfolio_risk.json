@@ -1,232 +1,203 @@
 {
   "correlaciones": {
     "status": "ok",
-    "tickers_con_datos": 14,
+    "tickers_con_datos": 13,
     "tickers_sin_datos": 0,
     "ventana_dias": 60,
     "matriz": {
       "CEPU.BA": {
         "CEPU.BA": 1.0,
-        "COME.BA": 0.415,
-        "TRAN.BA": 0.314,
-        "COPX": 0.015,
-        "GLOB": 0.105,
-        "HAPV3.SA": 0.264,
-        "PBR": -0.041,
-        "RIO": 0.05,
-        "GGAL.BA": 0.703,
-        "GOOGL": 0.307,
-        "EDN.BA": 0.719,
-        "BMA.BA": 0.693,
-        "TSLA": 0.159,
-        "TECO2.BA": 0.559
+        "COME.BA": 0.407,
+        "TRAN.BA": 0.319,
+        "COPX": 0.012,
+        "GLOB": 0.11,
+        "HAPV3.SA": 0.266,
+        "PBR": -0.04,
+        "RIO": 0.043,
+        "GGAL.BA": 0.702,
+        "GOOGL": 0.306,
+        "EDN.BA": 0.718,
+        "BMA.BA": 0.695,
+        "TECO2.BA": 0.564
       },
       "COME.BA": {
-        "CEPU.BA": 0.415,
+        "CEPU.BA": 0.407,
         "COME.BA": 1.0,
-        "TRAN.BA": 0.409,
-        "COPX": 0.18,
-        "GLOB": -0.0,
-        "HAPV3.SA": 0.137,
-        "PBR": 0.083,
-        "RIO": 0.214,
-        "GGAL.BA": 0.409,
-        "GOOGL": 0.492,
-        "EDN.BA": 0.619,
-        "BMA.BA": 0.452,
-        "TSLA": 0.198,
-        "TECO2.BA": 0.307
+        "TRAN.BA": 0.405,
+        "COPX": 0.183,
+        "GLOB": -0.005,
+        "HAPV3.SA": 0.135,
+        "PBR": 0.082,
+        "RIO": 0.22,
+        "GGAL.BA": 0.407,
+        "GOOGL": 0.49,
+        "EDN.BA": 0.618,
+        "BMA.BA": 0.447,
+        "TECO2.BA": 0.289
       },
       "TRAN.BA": {
-        "CEPU.BA": 0.314,
-        "COME.BA": 0.409,
+        "CEPU.BA": 0.319,
+        "COME.BA": 0.405,
         "TRAN.BA": 1.0,
-        "COPX": -0.065,
-        "GLOB": 0.184,
-        "HAPV3.SA": 0.169,
-        "PBR": -0.022,
-        "RIO": -0.007,
-        "GGAL.BA": 0.428,
+        "COPX": -0.071,
+        "GLOB": 0.195,
+        "HAPV3.SA": 0.173,
+        "PBR": -0.018,
+        "RIO": -0.019,
+        "GGAL.BA": 0.433,
         "GOOGL": -0.002,
-        "EDN.BA": 0.584,
-        "BMA.BA": 0.375,
-        "TSLA": 0.003,
-        "TECO2.BA": 0.378
+        "EDN.BA": 0.583,
+        "BMA.BA": 0.385,
+        "TECO2.BA": 0.386
       },
       "COPX": {
-        "CEPU.BA": 0.015,
-        "COME.BA": 0.18,
-        "TRAN.BA": -0.065,
+        "CEPU.BA": 0.012,
+        "COME.BA": 0.183,
+        "TRAN.BA": -0.071,
         "COPX": 1.0,
-        "GLOB": -0.206,
+        "GLOB": -0.205,
         "HAPV3.SA": -0.049,
-        "PBR": 0.032,
+        "PBR": 0.033,
         "RIO": 0.907,
-        "GGAL.BA": -0.098,
+        "GGAL.BA": -0.097,
         "GOOGL": 0.414,
-        "EDN.BA": 0.027,
-        "BMA.BA": -0.105,
-        "TSLA": 0.652,
-        "TECO2.BA": -0.166
+        "EDN.BA": 0.025,
+        "BMA.BA": -0.103,
+        "TECO2.BA": -0.169
       },
       "GLOB": {
-        "CEPU.BA": 0.105,
-        "COME.BA": -0.0,
-        "TRAN.BA": 0.184,
-        "COPX": -0.206,
+        "CEPU.BA": 0.11,
+        "COME.BA": -0.005,
+        "TRAN.BA": 0.195,
+        "COPX": -0.205,
         "GLOB": 1.0,
         "HAPV3.SA": 0.109,
-        "PBR": -0.002,
-        "RIO": -0.148,
-        "GGAL.BA": 0.316,
-        "GOOGL": 0.033,
-        "EDN.BA": 0.181,
-        "BMA.BA": 0.26,
-        "TSLA": -0.08,
-        "TECO2.BA": 0.193
+        "PBR": -0.004,
+        "RIO": -0.146,
+        "GGAL.BA": 0.314,
+        "GOOGL": 0.034,
+        "EDN.BA": 0.185,
+        "BMA.BA": 0.258,
+        "TECO2.BA": 0.198
       },
       "HAPV3.SA": {
-        "CEPU.BA": 0.264,
-        "COME.BA": 0.137,
-        "TRAN.BA": 0.169,
+        "CEPU.BA": 0.266,
+        "COME.BA": 0.135,
+        "TRAN.BA": 0.173,
         "COPX": -0.049,
         "GLOB": 0.109,
         "HAPV3.SA": 1.0,
-        "PBR": 0.085,
+        "PBR": 0.084,
         "RIO": -0.071,
-        "GGAL.BA": 0.327,
-        "GOOGL": 0.044,
-        "EDN.BA": 0.236,
+        "GGAL.BA": 0.326,
+        "GOOGL": 0.045,
+        "EDN.BA": 0.237,
         "BMA.BA": 0.362,
-        "TSLA": 0.061,
         "TECO2.BA": 0.331
       },
       "PBR": {
-        "CEPU.BA": -0.041,
-        "COME.BA": 0.083,
-        "TRAN.BA": -0.022,
-        "COPX": 0.032,
-        "GLOB": -0.002,
-        "HAPV3.SA": 0.085,
+        "CEPU.BA": -0.04,
+        "COME.BA": 0.082,
+        "TRAN.BA": -0.018,
+        "COPX": 0.033,
+        "GLOB": -0.004,
+        "HAPV3.SA": 0.084,
         "PBR": 1.0,
-        "RIO": 0.077,
-        "GGAL.BA": -0.06,
+        "RIO": 0.079,
+        "GGAL.BA": -0.061,
         "GOOGL": 0.013,
-        "EDN.BA": -0.071,
-        "BMA.BA": -0.126,
-        "TSLA": 0.056,
-        "TECO2.BA": -0.136
+        "EDN.BA": -0.07,
+        "BMA.BA": -0.129,
+        "TECO2.BA": -0.132
       },
       "RIO": {
-        "CEPU.BA": 0.05,
-        "COME.BA": 0.214,
-        "TRAN.BA": -0.007,
+        "CEPU.BA": 0.043,
+        "COME.BA": 0.22,
+        "TRAN.BA": -0.019,
         "COPX": 0.907,
-        "GLOB": -0.148,
+        "GLOB": -0.146,
         "HAPV3.SA": -0.071,
-        "PBR": 0.077,
+        "PBR": 0.079,
         "RIO": 1.0,
-        "GGAL.BA": -0.051,
+        "GGAL.BA": -0.048,
         "GOOGL": 0.456,
-        "EDN.BA": 0.029,
-        "BMA.BA": -0.04,
-        "TSLA": 0.488,
-        "TECO2.BA": -0.174
+        "EDN.BA": 0.025,
+        "BMA.BA": -0.037,
+        "TECO2.BA": -0.183
       },
       "GGAL.BA": {
-        "CEPU.BA": 0.703,
-        "COME.BA": 0.409,
-        "TRAN.BA": 0.428,
-        "COPX": -0.098,
-        "GLOB": 0.316,
-        "HAPV3.SA": 0.327,
-        "PBR": -0.06,
-        "RIO": -0.051,
+        "CEPU.BA": 0.702,
+        "COME.BA": 0.407,
+        "TRAN.BA": 0.433,
+        "COPX": -0.097,
+        "GLOB": 0.314,
+        "HAPV3.SA": 0.326,
+        "PBR": -0.061,
+        "RIO": -0.048,
         "GGAL.BA": 1.0,
         "GOOGL": 0.14,
-        "EDN.BA": 0.766,
-        "BMA.BA": 0.884,
-        "TSLA": 0.029,
-        "TECO2.BA": 0.627
+        "EDN.BA": 0.769,
+        "BMA.BA": 0.883,
+        "TECO2.BA": 0.62
       },
       "GOOGL": {
-        "CEPU.BA": 0.307,
-        "COME.BA": 0.492,
+        "CEPU.BA": 0.306,
+        "COME.BA": 0.49,
         "TRAN.BA": -0.002,
         "COPX": 0.414,
-        "GLOB": 0.033,
-        "HAPV3.SA": 0.044,
+        "GLOB": 0.034,
+        "HAPV3.SA": 0.045,
         "PBR": 0.013,
         "RIO": 0.456,
         "GGAL.BA": 0.14,
         "GOOGL": 1.0,
         "EDN.BA": 0.225,
-        "BMA.BA": 0.174,
-        "TSLA": 0.429,
-        "TECO2.BA": 0.124
+        "BMA.BA": 0.175,
+        "TECO2.BA": 0.123
       },
       "EDN.BA": {
-        "CEPU.BA": 0.719,
-        "COME.BA": 0.619,
-        "TRAN.BA": 0.584,
-        "COPX": 0.027,
-        "GLOB": 0.181,
-        "HAPV3.SA": 0.236,
-        "PBR": -0.071,
-        "RIO": 0.029,
-        "GGAL.BA": 0.766,
+        "CEPU.BA": 0.718,
+        "COME.BA": 0.618,
+        "TRAN.BA": 0.583,
+        "COPX": 0.025,
+        "GLOB": 0.185,
+        "HAPV3.SA": 0.237,
+        "PBR": -0.07,
+        "RIO": 0.025,
+        "GGAL.BA": 0.769,
         "GOOGL": 0.225,
         "EDN.BA": 1.0,
-        "BMA.BA": 0.738,
-        "TSLA": 0.064,
-        "TECO2.BA": 0.59
+        "BMA.BA": 0.743,
+        "TECO2.BA": 0.583
       },
       "BMA.BA": {
-        "CEPU.BA": 0.693,
-        "COME.BA": 0.452,
-        "TRAN.BA": 0.375,
-        "COPX": -0.105,
-        "GLOB": 0.26,
+        "CEPU.BA": 0.695,
+        "COME.BA": 0.447,
+        "TRAN.BA": 0.385,
+        "COPX": -0.103,
+        "GLOB": 0.258,
         "HAPV3.SA": 0.362,
-        "PBR": -0.126,
-        "RIO": -0.04,
-        "GGAL.BA": 0.884,
-        "GOOGL": 0.174,
-        "EDN.BA": 0.738,
+        "PBR": -0.129,
+        "RIO": -0.037,
+        "GGAL.BA": 0.883,
+        "GOOGL": 0.175,
+        "EDN.BA": 0.743,
         "BMA.BA": 1.0,
-        "TSLA": 0.007,
-        "TECO2.BA": 0.526
-      },
-      "TSLA": {
-        "CEPU.BA": 0.159,
-        "COME.BA": 0.198,
-        "TRAN.BA": 0.003,
-        "COPX": 0.652,
-        "GLOB": -0.08,
-        "HAPV3.SA": 0.061,
-        "PBR": 0.056,
-        "RIO": 0.488,
-        "GGAL.BA": 0.029,
-        "GOOGL": 0.429,
-        "EDN.BA": 0.064,
-        "BMA.BA": 0.007,
-        "TSLA": 1.0,
-        "TECO2.BA": 0.017
+        "TECO2.BA": 0.525
       },
       "TECO2.BA": {
-        "CEPU.BA": 0.559,
-        "COME.BA": 0.307,
-        "TRAN.BA": 0.378,
-        "COPX": -0.166,
-        "GLOB": 0.193,
+        "CEPU.BA": 0.564,
+        "COME.BA": 0.289,
+        "TRAN.BA": 0.386,
+        "COPX": -0.169,
+        "GLOB": 0.198,
         "HAPV3.SA": 0.331,
-        "PBR": -0.136,
-        "RIO": -0.174,
-        "GGAL.BA": 0.627,
-        "GOOGL": 0.124,
-        "EDN.BA": 0.59,
-        "BMA.BA": 0.526,
-        "TSLA": 0.017,
+        "PBR": -0.132,
+        "RIO": -0.183,
+        "GGAL.BA": 0.62,
+        "GOOGL": 0.123,
+        "EDN.BA": 0.583,
+        "BMA.BA": 0.525,
         "TECO2.BA": 1.0
       }
     },
@@ -243,63 +214,63 @@
           "GGAL.BA",
           "BMA.BA"
         ],
-        "correlacion": 0.884
+        "correlacion": 0.883
       },
       {
         "par": [
           "GGAL.BA",
           "EDN.BA"
         ],
-        "correlacion": 0.766
+        "correlacion": 0.769
       },
       {
         "par": [
           "EDN.BA",
           "BMA.BA"
         ],
-        "correlacion": 0.738
+        "correlacion": 0.743
       },
       {
         "par": [
           "CEPU.BA",
           "EDN.BA"
         ],
-        "correlacion": 0.719
+        "correlacion": 0.718
       },
       {
         "par": [
           "CEPU.BA",
           "GGAL.BA"
         ],
-        "correlacion": 0.703
+        "correlacion": 0.702
       },
       {
         "par": [
           "CEPU.BA",
           "BMA.BA"
         ],
-        "correlacion": 0.693
-      },
-      {
-        "par": [
-          "COPX",
-          "TSLA"
-        ],
-        "correlacion": 0.652
+        "correlacion": 0.695
       },
       {
         "par": [
           "GGAL.BA",
           "TECO2.BA"
         ],
-        "correlacion": 0.627
+        "correlacion": 0.62
       },
       {
         "par": [
           "COME.BA",
           "EDN.BA"
         ],
-        "correlacion": 0.619
+        "correlacion": 0.618
+      },
+      {
+        "par": [
+          "TRAN.BA",
+          "EDN.BA"
+        ],
+        "correlacion": 0.583
       }
     ]
   },
@@ -307,67 +278,67 @@
     "status": "ok",
     "confidence": 0.95,
     "horizon_days": 1,
-    "var_pct": 2.9,
-    "var_usd": 160.99,
-    "valor_portfolio_cubierto_usd": 5545.77,
-    "valor_portfolio_total_usd": 5545.77,
+    "var_pct": 2.98,
+    "var_usd": 147.86,
+    "valor_portfolio_cubierto_usd": 4954.21,
+    "valor_portfolio_total_usd": 4954.21,
     "pct_portfolio_cubierto": 100.0,
-    "tickers_con_datos": 14,
+    "tickers_con_datos": 13,
     "tickers_sin_datos": 0,
     "metodo": "parametrico_varianza_covarianza",
     "nota": "VaR paramétrico, no histórico (ver limitación en el docstring del módulo). Cubre el 100.0% del valor del portfolio (posiciones con ≥60 días de historia de precios)."
   },
   "exposicion": {
     "status": "ok",
-    "valor_total_usd": 5545.77,
+    "valor_total_usd": 4954.21,
     "por_mercado": {
-      "SP500": {
-        "valor_usd": 2587.76,
-        "pct": 46.7
-      },
       "MERVAL": {
-        "valor_usd": 2453.22,
-        "pct": 44.2
+        "valor_usd": 2432.14,
+        "pct": 49.1
+      },
+      "SP500": {
+        "valor_usd": 2018.72,
+        "pct": 40.7
       },
       "BOVESPA": {
-        "valor_usd": 504.79,
-        "pct": 9.1
+        "valor_usd": 503.35,
+        "pct": 10.2
       }
     },
     "por_sector": {
       "MATERIALES": {
-        "valor_usd": 1272.29,
-        "pct": 22.9
-      },
-      "CONSUMO": {
-        "valor_usd": 923.16,
-        "pct": 16.6
+        "valor_usd": 1276.24,
+        "pct": 25.8
       },
       "ENERGÍA": {
-        "valor_usd": 870.17,
-        "pct": 15.7
+        "valor_usd": 864.67,
+        "pct": 17.5
       },
       "UTILITIES": {
-        "valor_usd": 806.29,
-        "pct": 14.5
+        "valor_usd": 792.56,
+        "pct": 16.0
       },
       "SALUD": {
-        "valor_usd": 504.79,
-        "pct": 9.1
+        "valor_usd": 503.35,
+        "pct": 10.2
       },
       "TELECOM": {
-        "valor_usd": 437.66,
-        "pct": 7.9
+        "valor_usd": 429.94,
+        "pct": 8.7
       },
       "FINANCIERO": {
-        "valor_usd": 372.5,
-        "pct": 6.7
+        "valor_usd": 373.41,
+        "pct": 7.5
       },
       "TECNOLOGÍA": {
-        "valor_usd": 358.91,
-        "pct": 6.5
+        "valor_usd": 360.12,
+        "pct": 7.3
+      },
+      "CONSUMO": {
+        "valor_usd": 353.92,
+        "pct": 7.1
       }
     }
   },
-  "generated": "2026-12-03T14:05:42.571908"
+  "generated": "2026-12-03T16:13:38.964236"
 }
