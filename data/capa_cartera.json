@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T14:05:44",
+  "generated": "2026-12-03T16:13:40",
   "shadow": true,
   "fecha_datos": "2026-12-02",
   "datos_viejos": false,
@@ -20,28 +20,28 @@
   },
   "cartera_real": {
     "valor_usd": {
-      "MERVAL": 2453.22,
-      "BOVESPA": 504.79,
-      "SP500": 2587.76
+      "MERVAL": 2432.14,
+      "BOVESPA": 503.35,
+      "SP500": 2018.72
     },
-    "total_usd": 5545.77,
+    "total_usd": 4954.21,
     "pesos": {
-      "MERVAL": 0.4424,
-      "BOVESPA": 0.091,
-      "SP500": 0.4666
+      "MERVAL": 0.4909,
+      "BOVESPA": 0.1016,
+      "SP500": 0.4075
     }
   },
   "desvio_pp": {
-    "MERVAL": 13.4,
-    "BOVESPA": -12.9,
-    "SP500": -0.4
+    "MERVAL": 18.2,
+    "BOVESPA": -11.9,
+    "SP500": -6.4
   },
   "banda_pp": 5.0,
   "rebalancear": true,
   "montos_sugeridos_usd": {
-    "MERVAL": -742.0,
-    "BOVESPA": 717.0,
-    "SP500": 24.0
+    "MERVAL": -903.0,
+    "BOVESPA": 589.0,
+    "SP500": 315.0
   },
   "inicio_seguimiento": "2026-09-30",
   "seguimiento": {
@@ -78,17 +78,17 @@
     }
   },
   "ultimo_aviso": "2026-12-03",
-  "avisar_ahora": true,
+  "avisar_ahora": false,
   "telegram_lines": [
     "<b>⚖️ Capa de cartera por riesgo (shadow)</b> — datos al 2026-12-02",
-    "🇦🇷 MERVAL: objetivo 31% · real 44% · vol 30.3%",
-    "🇧🇷 BOVESPA: objetivo 22% · real 9% · vol 42.4%",
-    "🇺🇸 S&amp;P: objetivo 47% · real 47% · vol 19.8%",
+    "🇦🇷 MERVAL: objetivo 31% · real 49% · vol 30.3%",
+    "🇧🇷 BOVESPA: objetivo 22% · real 10% · vol 42.4%",
+    "🇺🇸 S&amp;P: objetivo 47% · real 41% · vol 19.8%",
     "🔁 <b>Fuera de banda (±5 pp)</b>. Montos sugeridos (USD):",
-    "  🇦🇷 MERVAL: vender 742",
-    "  🇧🇷 BOVESPA: comprar 717",
-    "  🇺🇸 S&amp;P: comprar 24",
-    "Costo estimado de rebalancear: 9 USD",
+    "  🇦🇷 MERVAL: vender 903",
+    "  🇧🇷 BOVESPA: comprar 589",
+    "  🇺🇸 S&amp;P: comprar 315",
+    "Costo estimado de rebalancear: 11 USD",
     "Seguimiento desde 2026-09-30 (base 100): inversa vol 88.18 · tercios 86.5 · 100% S&amp;P 96.14",
     "<i>Análisis de datos, no asesoramiento. No toca señales ni Kelly.</i>"
   ]
