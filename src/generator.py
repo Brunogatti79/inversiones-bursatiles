@@ -1020,6 +1020,187 @@ def _render_cartera_riesgo_panel(capa: dict, estados: dict) -> str:
     return "".join(out)
 
 
+TESIS_PATH = "data/tesis_posiciones.json"
+TESIS_VIGENCIA_DIAS = 100   # ~un ciclo de balances: pasado eso, la revisión se marca vencida
+
+
+def _cargar_tesis(path: str = TESIS_PATH, pull: bool = True) -> dict:
+    """Lee data/tesis_posiciones.json. Antes intenta traerlo fresco de GitHub
+    (pull_file) para que una edición hecha desde la web de GitHub se vea en
+    el próximo run sin redeploy (watchPatterns excluye data/**)."""
+    if pull:
+        try:
+            from src.github_persistence import pull_file
+            pull_file(path)
+        except Exception as e:
+            logger.warning(f"[mis_posiciones] pull {path} falló: {e}")
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f) or {}
+    except Exception:
+        return {}
+
+
+def _render_mis_posiciones_panel(portfolio: dict, tesis: dict, hoy: str = "") -> str:
+    """
+    Panel "Mis posiciones" (03/12/2026, pedido de Bruno). Reemplaza la idea de
+    "oportunidades" por algo verificable: para cada posición real, cuánto
+    se pagó, cuánto vale, cuánto tiene que subir para volver a cero y si la
+    tesis de compra sigue en pie (veredicto cualitativo cargado a mano en
+    data/tesis_posiciones.json a partir de balances y noticias).
+
+    No predice nada ni usa señales del modelo. Todo el panel es privado
+    (va entre marcadores CARTERA_PRIVADA: el dashboard público lo recorta).
+
+    Para actualizar una tesis: editar data/tesis_posiciones.json en GitHub
+    (veredicto "mantener" | "revisar", motivo, vigilar) y cambiar "revisado".
+    Una posición sin entrada se muestra "sin revisar"; una revisión con más de
+    TESIS_VIGENCIA_DIAS días se marca vencida.
+
+    Función de Python pura (no está dentro del f-string): llaves simples.
+    """
+    import html as _h
+    portfolio = portfolio or {}
+    tesis = tesis or {}
+    posiciones = [p for p in (portfolio.get("positions") or []) if p.get("ticker")]
+    t_pos = tesis.get("posiciones") or {}
+    revisado = tesis.get("revisado") or ""
+
+    vencida = False
+    if revisado:
+        try:
+            try:
+                ref = datetime.strptime(hoy[:10], "%Y-%m-%d")
+            except Exception:
+                ref = datetime.now()
+            vencida = (ref - datetime.strptime(revisado, "%Y-%m-%d")).days > TESIS_VIGENCIA_DIAS
+        except Exception:
+            vencida = False
+
+    def usd(v):
+        return "—" if v is None else f"{v:,.0f}".replace(",", ".")
+
+    def fecha_ar(s):
+        try:
+            return datetime.strptime(s, "%Y-%m-%d").strftime("%d/%m/%Y")
+        except Exception:
+            return s or "—"
+
+    box = ('background:#0d0d14;border:1px solid #1f2a3a;border-radius:10px;'
+           'padding:14px 18px;margin:12px 0 18px')
+    out = ['<!--CARTERA_PRIVADA_INI-->', f'<div style="{box}">']
+    out.append(
+        '<div style="display:flex;justify-content:space-between;align-items:baseline;'
+        'flex-wrap:wrap;gap:6px;margin-bottom:4px">'
+        '<span style="font-size:13px;color:#e5e7eb;font-weight:700">📌 Mis posiciones: '
+        '¿sigue en pie la tesis?</span>'
+        f'<span style="font-size:10px;color:{"#fbbf24" if vencida else "#666"}">'
+        f'revisión {fecha_ar(revisado)}' + (' · vencida, actualizar' if vencida else '')
+        + (f' · {_h.escape(tesis.get("base", ""))}' if tesis.get("base") else '') + '</span></div>'
+        '<div style="font-size:10.5px;color:#777;margin-bottom:10px">El precio de compra no dice nada '
+        'sobre lo que viene. Lo que importa es si el motivo por el que compraste sigue vigente. '
+        '<b style="color:#4ade80">Mantener</b> = el negocio sigue bien y la caída es de mercado. '
+        '<b style="color:#fbbf24">Revisar</b> = algo del negocio cambió desde la compra.</div>'
+    )
+
+    if not posiciones:
+        out.append('<div style="font-size:12px;color:#888">Sin posiciones cargadas en data/portfolio.json.</div>')
+        out.append('</div><!--CARTERA_PRIVADA_FIN-->')
+        return "".join(out)
+
+    filas = []
+    tot_ini = tot_act = 0.0
+    n_mant = n_rev = n_sin = 0
+    for p in posiciones:
+        tk = p["ticker"]
+        ini = p.get("valor_inicial_usd")
+        act = p.get("valor_actual_usd")
+        r = None
+        if ini and act is not None and ini > 0:
+            r = act / ini - 1
+            tot_ini += ini
+            tot_act += act
+        t = t_pos.get(tk) or {}
+        ver = (t.get("veredicto") or "").lower()
+        if ver == "mantener":
+            n_mant += 1
+            orden = 1
+        elif ver == "revisar":
+            n_rev += 1
+            orden = 0
+        else:
+            n_sin += 1
+            orden = 2
+        filas.append((orden, r if r is not None else 0, p, t, ver, r, ini, act))
+    filas.sort(key=lambda x: (x[0], x[1]))
+
+    res_tot = tot_act - tot_ini
+    res_col = "#4ade80" if res_tot >= 0 else "#f87171"
+    pct_tot = (tot_act / tot_ini - 1) * 100 if tot_ini > 0 else 0
+    out.append(
+        '<div style="display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:#9ca3af;margin-bottom:10px">'
+        f'<span>Invertido <b style="color:#e5e7eb">USD {usd(tot_ini)}</b></span>'
+        f'<span>Hoy <b style="color:#e5e7eb">USD {usd(tot_act)}</b></span>'
+        f'<span>Resultado <b style="color:{res_col}">USD {"+" if res_tot >= 0 else "−"}{usd(abs(res_tot))} '
+        f'({pct_tot:+.1f}%)</b></span>'
+        f'<span><b style="color:#4ade80">{n_mant}</b> mantener · <b style="color:#fbbf24">{n_rev}</b> revisar'
+        + (f' · <b style="color:#9ca3af">{n_sin}</b> sin revisar' if n_sin else '') + '</span></div>'
+    )
+
+    th = ('style="text-align:left;font-size:10px;color:#777;font-weight:600;padding:5px 8px;'
+          'border-bottom:1px solid #1f2a3a;white-space:nowrap"')
+    thr = th.replace("text-align:left", "text-align:right")
+    out.append(
+        '<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;min-width:820px">'
+        f'<tr><th {th}>Posición</th><th {th}>Mercado</th><th {thr}>Costo USD</th>'
+        f'<th {thr}>Hoy USD</th><th {thr}>Resultado</th><th {thr}>Para volver a cero</th>'
+        f'<th {th}>Tesis</th><th {th}>Por qué · qué vigilar</th></tr>'
+    )
+    td = 'style="padding:6px 8px;border-bottom:1px solid #15151f;font-size:12px;color:#ccc;vertical-align:top"'
+    tdr = td.replace("color:#ccc", "color:#ccc;text-align:right;white-space:nowrap")
+    for _, _, p, t, ver, r, ini, act in filas:
+        tk = _h.escape(p["ticker"])
+        nombre = _h.escape(p.get("nombre") or "")
+        mk = _h.escape(p.get("mercado") or "")
+        if r is None:
+            res_html, cero_html = "—", "—"
+        else:
+            col = "#4ade80" if r >= 0 else "#f87171"
+            res_html = (f'<span style="color:{col}">{r * 100:+.1f}%</span>'
+                        f'<div style="font-size:10px;color:#666">USD {"+" if act - ini >= 0 else "−"}{usd(abs(act - ini))}</div>')
+            if r >= 0:
+                cero_html = '<span style="color:#4ade80">en ganancia</span>'
+            elif r <= -0.999:
+                cero_html = "—"
+            else:
+                cero_html = f'<span style="color:#e5e7eb">+{(1 / (1 + r) - 1) * 100:.0f}%</span>'
+        if ver == "mantener":
+            badge = ('<span style="background:#0f2a1a;color:#4ade80;border:1px solid #1f5130;'
+                     'border-radius:4px;padding:1px 6px;font-size:11px;white-space:nowrap">Mantener</span>')
+        elif ver == "revisar":
+            badge = ('<span style="background:#2a220d;color:#fbbf24;border:1px solid #51421f;'
+                     'border-radius:4px;padding:1px 6px;font-size:11px;white-space:nowrap">Revisar</span>')
+        else:
+            badge = '<span style="color:#888;font-size:11px;white-space:nowrap">⚪ sin revisar</span>'
+        motivo = _h.escape(t.get("motivo") or "")
+        vigilar = _h.escape(t.get("vigilar") or "")
+        detalle = motivo + (f'<div style="font-size:10.5px;color:#777;margin-top:2px">Vigilar: {vigilar}</div>'
+                            if vigilar else '')
+        out.append(
+            f'<tr><td {td}><b style="color:#e5e7eb">{tk}</b>'
+            f'<div style="font-size:10px;color:#666">{nombre}</div></td>'
+            f'<td {td}>{mk}</td><td {tdr}>{usd(ini)}</td><td {tdr}>{usd(act)}</td>'
+            f'<td {tdr}>{res_html}</td><td {tdr}>{cero_html}</td>'
+            f'<td {td}>{badge}</td><td {td}>{detalle}</td></tr>'
+        )
+    out.append('</table></div>')
+    out.append('<div style="font-size:10px;color:#555;margin-top:8px">"Para volver a cero": cuánto tiene '
+               'que subir desde hoy para recuperar lo invertido. Valores de data/portfolio.json; veredictos '
+               'de data/tesis_posiciones.json. Análisis de datos, no asesoramiento financiero.</div>')
+    out.append('</div><!--CARTERA_PRIVADA_FIN-->')
+    return "".join(out)
+
+
 def _estado_regla_compra(signal_v2: str, confidence_label, mercado: str,
                           conf_x_signal_x_mercado: dict,
                           min_samples_horizonte: int = 15,
@@ -1526,6 +1707,16 @@ def generate_dashboard(
         logger.warning(f"Panel de cartera por riesgo no disponible: {_e_cr}")
         cartera_riesgo_html = ""
 
+    try:
+        _pf_mp = json.loads(portfolio_json) if portfolio_json else {}
+    except Exception:
+        _pf_mp = {}
+    try:
+        mis_posiciones_html = _render_mis_posiciones_panel(_pf_mp, _cargar_tesis(), run_date or "")
+    except Exception as _e_mp:
+        logger.warning(f"Panel Mis posiciones no disponible: {_e_mp}")
+        mis_posiciones_html = ""
+
     model_conclusions_html = _render_model_conclusions_panel(_backtest, _perf_history, signals)
     ranking_edge_html = _render_ranking_edge_panel(_backtest)
 
@@ -1791,6 +1982,7 @@ def generate_dashboard(
       </div>
     </div>
   </div>
+  {mis_posiciones_html}
   {cartera_riesgo_html}
   {macro_panel_html}
   <!-- ── Conclusiones del Modelo -- fila propia, ya no comparte con Sistema (ajuste de layout 24/07/2026) ── -->
