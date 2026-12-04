@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-03T17:59:02.901500",
-  "last_run_utc": "2026-12-03T20:59:02.901539",
-  "last_success": "2026-12-03T17:59:02.901500",
+  "last_run": "2026-12-04T07:38:02.375225",
+  "last_run_utc": "2026-12-04T10:38:02.375267",
+  "last_success": "2026-12-04T07:38:02.375225",
   "consecutive_failures": 0,
   "duration_history": [
-    115.7,
     104.3,
     109.9,
     113.1,
@@ -13,11 +12,12 @@
     116.5,
     111.6,
     105.9,
-    107.0
+    107.0,
+    106.0
   ],
-  "duration_avg_sec": 111.9,
+  "duration_avg_sec": 111.8,
   "duration_p95_sec": 119.8,
-  "duration_last_sec": 107.0,
+  "duration_last_sec": 106.0,
   "signals_count": 84,
   "buy_signals": 21,
   "sell_signals": 7,
@@ -27,26 +27,6 @@
   "cross_market_narrative": "Régimen de mercado mixto. S&P 500 lateral (score 48/100), correlación moderada entre mercados. Ajuste macro: MERVAL -0.1",
   "validacion_nivel": "OK",
   "runs_log": [
-    {
-      "ts": "2026-11-26",
-      "success": true,
-      "duration": 107.0
-    },
-    {
-      "ts": "2026-11-26",
-      "success": true,
-      "duration": 105.7
-    },
-    {
-      "ts": "2026-11-26",
-      "success": true,
-      "duration": 99.2
-    },
-    {
-      "ts": "2026-11-26",
-      "success": true,
-      "duration": 99.9
-    },
     {
       "ts": "2026-11-27",
       "success": true,
@@ -146,28 +126,33 @@
       "ts": "2026-12-03",
       "success": true,
       "duration": 107.0
+    },
+    {
+      "ts": "2026-12-04",
+      "success": true,
+      "duration": 106.0
     }
   ],
-  "pipeline_runs_today": 5,
-  "pipeline_runs_week": 24,
+  "pipeline_runs_today": 1,
+  "pipeline_runs_week": 21,
   "optimized_weights_age_h": 0.0,
   "optimized_weights_mode": "walk_forward",
   "data_freshness_h": 0.0,
   "data_stale": false,
   "sla_status": "OK",
   "sla_hours_since_success": 0.0,
-  "global_confidence_score": 60.6,
+  "global_confidence_score": 53.1,
   "global_confidence_label": "🟡 Reducida",
   "kill_switch_active": false,
   "optimized_weights_days": 61,
-  "exposure_factor_shadow": 0.609,
+  "exposure_factor_shadow": 0.497,
   "optimized_weights_is_synthetic": false,
   "optimized_weights_synthetic_markets": [],
-  "backtest_ev_21d": -8.6,
-  "backtest_total_trades": 3276,
+  "backtest_ev_21d": -8.59,
+  "backtest_total_trades": 3360,
   "predictor_dir_acc": 0.0,
   "predictor_mae": 15.71,
-  "backtest_generated": "2026-12-03",
+  "backtest_generated": "2026-12-04",
   "ccl_source_status": "OK",
   "ccl_age_minutes": 1.6,
   "last_ccl_value": 1747.7,
