@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T01:04:13.506972",
+  "generated": "2026-12-08T02:58:49.797762",
   "total_trades": 3192,
   "days_history": 61,
   "by_signal": {
@@ -10229,7 +10229,7 @@
             "alpha_ew_neto": {
               "samples": 305,
               "avg_ret": 0.11,
-              "p_value": 0.8648,
+              "p_value": 0.8649,
               "ic95": [
                 -1.11,
                 1.33
@@ -10342,16 +10342,7 @@
     "desvio_entrada_mediana_pct": 0.0,
     "trades_desvio_mayor_1pct": 737
   },
-  "pattern_discoveries_nuevas": [
-    {
-      "fecha": "2026-12-08 01:04",
-      "tipo": "cambio_de_signo",
-      "combinacion": "🟢 Alta + 🟠 VENTA PARCIAL",
-      "ev_antes": 0.12,
-      "ev_ahora": -0.34,
-      "n": 17
-    }
-  ],
+  "pattern_discoveries_nuevas": [],
   "historical_edge_score": {
     "🟠 Baja + 🟠 VENTA PARCIAL": {
       "score": 51.5,
@@ -10631,7 +10622,7 @@
       "profit_factor": 0.94,
       "significativo_95": false,
       "walk_forward_estado": "sin_datos_validacion",
-      "cambio_reciente": true
+      "cambio_reciente": false
     },
     {
       "regla": "🟡 Media + ⭐ COMPRA FUERTE",
