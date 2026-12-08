@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-08T02:59:15.630542",
-  "last_run_utc": "2026-12-08T05:59:15.630583",
-  "last_success": "2026-12-08T02:59:15.630542",
+  "last_run": "2026-12-08T04:07:22.228824",
+  "last_run_utc": "2026-12-08T07:07:22.228868",
+  "last_success": "2026-12-08T04:07:22.228824",
   "consecutive_failures": 0,
   "duration_history": [
-    106.0,
     108.5,
     106.7,
     99.4,
@@ -13,11 +12,12 @@
     542.4,
     141.5,
     204.3,
-    185.6
+    185.6,
+    187.3
   ],
-  "duration_avg_sec": 165.4,
+  "duration_avg_sec": 172.7,
   "duration_p95_sec": 373.4,
-  "duration_last_sec": 185.6,
+  "duration_last_sec": 187.3,
   "signals_count": 84,
   "buy_signals": 22,
   "sell_signals": 10,
@@ -141,10 +141,15 @@
       "ts": "2026-12-08",
       "success": true,
       "duration": 185.6
+    },
+    {
+      "ts": "2026-12-08",
+      "success": true,
+      "duration": 187.3
     }
   ],
-  "pipeline_runs_today": 2,
-  "pipeline_runs_week": 23,
+  "pipeline_runs_today": 3,
+  "pipeline_runs_week": 24,
   "optimized_weights_age_h": 0.1,
   "optimized_weights_mode": "walk_forward",
   "data_freshness_h": 0.0,
@@ -164,7 +169,7 @@
   "predictor_mae": 15.47,
   "backtest_generated": "2026-12-08",
   "ccl_source_status": "OK",
-  "ccl_age_minutes": 1.6,
+  "ccl_age_minutes": 1.7,
   "last_ccl_value": 1746.8,
   "last_failure": "2026-11-17T00:33:29.185308"
 }
