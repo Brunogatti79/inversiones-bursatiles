@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-08T22:12:44.908309",
-  "last_run_utc": "2026-12-09T01:12:44.908347",
-  "last_success": "2026-12-08T22:12:44.908309",
+  "last_run": "2026-12-09T00:05:33.755249",
+  "last_run_utc": "2026-12-09T03:05:33.755293",
+  "last_success": "2026-12-09T00:05:33.755249",
   "consecutive_failures": 0,
   "duration_history": [
-    99.4,
     102.6,
     115.9,
     542.4,
@@ -13,40 +12,21 @@
     185.6,
     187.3,
     208.9,
-    116.9
+    116.9,
+    117.4
   ],
-  "duration_avg_sec": 182.9,
+  "duration_avg_sec": 183.8,
   "duration_p95_sec": 375.6,
-  "duration_last_sec": 116.9,
+  "duration_last_sec": 117.4,
   "signals_count": 84,
   "buy_signals": 22,
-  "sell_signals": 9,
-  "neutral_signals": 53,
+  "sell_signals": 10,
+  "neutral_signals": 52,
   "cross_market_regime": "RISK_OFF",
   "cross_market_sp500_trend": "BAJISTA",
   "cross_market_narrative": "Aversión al riesgo global. S&P 500 bajista (score 40/100), correlación moderada entre mercados. Ajuste macro: MERVAL -0.",
   "validacion_nivel": "WARNING",
   "runs_log": [
-    {
-      "ts": "2026-12-01",
-      "success": true,
-      "duration": 116.9
-    },
-    {
-      "ts": "2026-12-01",
-      "success": true,
-      "duration": 114.7
-    },
-    {
-      "ts": "2026-12-01",
-      "success": true,
-      "duration": 107.5
-    },
-    {
-      "ts": "2026-12-01",
-      "success": true,
-      "duration": 115.7
-    },
     {
       "ts": "2026-12-02",
       "success": true,
@@ -156,28 +136,33 @@
       "ts": "2026-12-08",
       "success": true,
       "duration": 116.9
+    },
+    {
+      "ts": "2026-12-09",
+      "success": true,
+      "duration": 117.4
     }
   ],
-  "pipeline_runs_today": 5,
-  "pipeline_runs_week": 26,
+  "pipeline_runs_today": 1,
+  "pipeline_runs_week": 23,
   "optimized_weights_age_h": 0.0,
   "optimized_weights_mode": "walk_forward",
   "data_freshness_h": 0.0,
   "data_stale": false,
   "sla_status": "OK",
   "sla_hours_since_success": 0.0,
-  "global_confidence_score": 46.6,
+  "global_confidence_score": 44.0,
   "global_confidence_label": "🟠 Baja",
   "kill_switch_active": false,
   "optimized_weights_days": 61,
-  "exposure_factor_shadow": 0.399,
+  "exposure_factor_shadow": 0.36,
   "optimized_weights_is_synthetic": false,
   "optimized_weights_synthetic_markets": [],
-  "backtest_ev_21d": -8.39,
+  "backtest_ev_21d": -8.57,
   "backtest_total_trades": 3192,
   "predictor_dir_acc": 0.0,
-  "predictor_mae": 15.47,
-  "backtest_generated": "2026-12-08",
+  "predictor_mae": 15.39,
+  "backtest_generated": "2026-12-09",
   "ccl_source_status": "OK",
   "ccl_age_minutes": 1.7,
   "last_ccl_value": 1746.8,
