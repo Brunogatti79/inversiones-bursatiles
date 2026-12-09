@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-09T02:26:27.312509",
-  "last_run_utc": "2026-12-09T05:26:27.312553",
-  "last_success": "2026-12-09T02:26:27.312509",
+  "last_run": "2026-12-09T12:44:22.236273",
+  "last_run_utc": "2026-12-09T15:44:22.236309",
+  "last_success": "2026-12-09T12:44:22.236273",
   "consecutive_failures": 0,
   "duration_history": [
-    115.9,
     542.4,
     141.5,
     204.3,
@@ -13,11 +12,12 @@
     208.9,
     116.9,
     117.4,
-    115.2
+    115.2,
+    142.8
   ],
-  "duration_avg_sec": 185.3,
+  "duration_avg_sec": 188.9,
   "duration_p95_sec": 375.6,
-  "duration_last_sec": 115.2,
+  "duration_last_sec": 142.8,
   "signals_count": 84,
   "buy_signals": 22,
   "sell_signals": 10,
@@ -146,21 +146,26 @@
       "ts": "2026-12-09",
       "success": true,
       "duration": 115.2
+    },
+    {
+      "ts": "2026-12-09",
+      "success": true,
+      "duration": 142.8
     }
   ],
-  "pipeline_runs_today": 2,
-  "pipeline_runs_week": 24,
-  "optimized_weights_age_h": 0.0,
+  "pipeline_runs_today": 3,
+  "pipeline_runs_week": 25,
+  "optimized_weights_age_h": 10.3,
   "optimized_weights_mode": "walk_forward",
   "data_freshness_h": 0.0,
   "data_stale": false,
   "sla_status": "OK",
   "sla_hours_since_success": 0.0,
-  "global_confidence_score": 44.0,
+  "global_confidence_score": 36.5,
   "global_confidence_label": "🟠 Baja",
   "kill_switch_active": false,
   "optimized_weights_days": 61,
-  "exposure_factor_shadow": 0.36,
+  "exposure_factor_shadow": 0.247,
   "optimized_weights_is_synthetic": false,
   "optimized_weights_synthetic_markets": [],
   "backtest_ev_21d": -8.57,
@@ -169,7 +174,7 @@
   "predictor_mae": 15.39,
   "backtest_generated": "2026-12-09",
   "ccl_source_status": "OK",
-  "ccl_age_minutes": 1.7,
-  "last_ccl_value": 1746.8,
+  "ccl_age_minutes": 2.1,
+  "last_ccl_value": 1749.6,
   "last_failure": "2026-11-17T00:33:29.185308"
 }
