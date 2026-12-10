@@ -1,84 +1,4 @@
 {
-  "2026-08-11": [
-    {
-      "timestamp": "2026-08-11T12:19:43.449689",
-      "global_score": 53.7,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 8,
-      "criticas_estructurales": 0,
-      "advertencias": 5,
-      "validacion_nivel": "OK",
-      "sla_status": "CRITICAL",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-11T13:32:04.506736",
-      "global_score": 68.5,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 7,
-      "criticas_estructurales": 0,
-      "advertencias": 4,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-11T15:48:30.155330",
-      "global_score": 70.8,
-      "label": "🟢 Confiable",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 6,
-      "criticas_estructurales": 0,
-      "advertencias": 4,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-11T17:31:17.615543",
-      "global_score": 70.2,
-      "label": "🟢 Confiable",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 7,
-      "criticas_estructurales": 0,
-      "advertencias": 4,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-11T17:44:55.636166",
-      "global_score": 69.3,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 7,
-      "criticas_estructurales": 0,
-      "advertencias": 6,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-11T20:40:19.999826",
-      "global_score": 69.6,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 7,
-      "criticas_estructurales": 0,
-      "advertencias": 5,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    }
-  ],
   "2026-08-12": [
     {
       "timestamp": "2026-08-12T13:33:05.277562",
@@ -5958,6 +5878,21 @@
       "advertencias": 6,
       "validacion_nivel": "WARNING",
       "sla_status": "OK",
+      "n_signals": 84
+    }
+  ],
+  "2026-12-10": [
+    {
+      "timestamp": "2026-12-10T02:31:05.657638",
+      "global_score": 38.8,
+      "label": "🟠 Baja",
+      "kill_switch_active": false,
+      "kill_switch_reasons": [],
+      "criticas": 7,
+      "criticas_estructurales": 0,
+      "advertencias": 3,
+      "validacion_nivel": "WARNING",
+      "sla_status": "WARNING",
       "n_signals": 84
     }
   ]
