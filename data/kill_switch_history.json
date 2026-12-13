@@ -1,71 +1,4 @@
 {
-  "2026-08-14": [
-    {
-      "timestamp": "2026-08-14T13:31:30.311284",
-      "global_score": 55.7,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 5,
-      "criticas_estructurales": 0,
-      "advertencias": 7,
-      "validacion_nivel": "OK",
-      "sla_status": "CRITICAL",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-14T15:43:45.909294",
-      "global_score": 68.7,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 5,
-      "criticas_estructurales": 0,
-      "advertencias": 11,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-14T17:31:27.160991",
-      "global_score": 70.9,
-      "label": "🟢 Confiable",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 4,
-      "criticas_estructurales": 0,
-      "advertencias": 11,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-14T17:33:19.433620",
-      "global_score": 68.7,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 5,
-      "criticas_estructurales": 0,
-      "advertencias": 11,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-08-14T20:22:54.116123",
-      "global_score": 69.4,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 5,
-      "criticas_estructurales": 0,
-      "advertencias": 7,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    }
-  ],
   "2026-08-15": [
     {
       "timestamp": "2026-08-15T17:31:25.862871",
@@ -5906,6 +5839,23 @@
       "advertencias": 5,
       "validacion_nivel": "OK",
       "sla_status": "WARNING",
+      "n_signals": 84
+    }
+  ],
+  "2026-12-13": [
+    {
+      "timestamp": "2026-12-13T17:31:10.708886",
+      "global_score": 34.6,
+      "label": "🔴 Crítica",
+      "kill_switch_active": true,
+      "kill_switch_reasons": [
+        "score global=34.6 por debajo del umbral=35"
+      ],
+      "criticas": 6,
+      "criticas_estructurales": 0,
+      "advertencias": 5,
+      "validacion_nivel": "OK",
+      "sla_status": "CRITICAL",
       "n_signals": 84
     }
   ]
