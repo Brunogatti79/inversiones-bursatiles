@@ -1,12 +1,12 @@
 {
-  "global_score": 34.3,
-  "label": "🔴 Crítica",
+  "global_score": 49.9,
+  "label": "🟠 Baja",
   "components": {
-    "calidad_datos": 21.7,
+    "calidad_datos": 23.9,
     "predictor": 15.0,
     "macro": 70.1,
     "integridad_datos": 100.0,
-    "sla": 0.0
+    "sla": 100.0
   },
   "weights": {
     "calidad_datos": 0.3,
@@ -15,10 +15,8 @@
     "integridad_datos": 0.1,
     "sla": 0.15
   },
-  "kill_switch_active": true,
-  "kill_switch_reasons": [
-    "score global=34.3 por debajo del umbral=35"
-  ],
+  "kill_switch_active": false,
+  "kill_switch_reasons": [],
   "n_signals": 84,
-  "generated": "2026-12-15T08:53:15.525778"
+  "generated": "2026-12-15T10:37:18.422790"
 }
