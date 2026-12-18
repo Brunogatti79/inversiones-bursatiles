@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T16:32:05.443951",
+  "generated": "2026-12-18T17:31:22.175084",
   "total_trades": 3360,
   "days_history": 61,
   "by_signal": {
@@ -10563,23 +10563,7 @@
     "desvio_entrada_mediana_pct": 0.28,
     "trades_desvio_mayor_1pct": 1080
   },
-  "pattern_discoveries_nuevas": [
-    {
-      "fecha": "2026-12-18 16:32",
-      "tipo": "cambio_de_signo",
-      "combinacion": "🟠 Baja + 🟢 COMPRA",
-      "ev_antes": -0.15,
-      "ev_ahora": 0.49,
-      "n": 54
-    },
-    {
-      "fecha": "2026-12-18 16:32",
-      "tipo": "nueva_evidencia",
-      "combinacion": "🟠 Baja + ⭐ COMPRA FUERTE",
-      "n": 15,
-      "ev": -4.06
-    }
-  ],
+  "pattern_discoveries_nuevas": [],
   "historical_edge_score": {
     "🟡 Media + 🟡 NEUTRAL/ESPERAR": {
       "score": 54.0,
@@ -10900,7 +10884,7 @@
       "profit_factor": 0.19,
       "significativo_95": true,
       "walk_forward_estado": "no_evaluado",
-      "cambio_reciente": true
+      "cambio_reciente": false
     },
     {
       "regla": "🟠 Baja + 🟢 COMPRA",
@@ -10914,7 +10898,7 @@
       "profit_factor": 1.15,
       "significativo_95": false,
       "walk_forward_estado": "no_confirmado",
-      "cambio_reciente": true
+      "cambio_reciente": false
     },
     {
       "regla": "🟡 Media + 🟢 COMPRA",
