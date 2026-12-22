@@ -1,10 +1,9 @@
 {
-  "last_run": "2026-12-22T17:14:47.321111",
-  "last_run_utc": "2026-12-22T20:14:47.321150",
-  "last_success": "2026-12-22T17:14:47.321111",
+  "last_run": "2026-12-22T17:32:33.474768",
+  "last_run_utc": "2026-12-22T20:32:33.474820",
+  "last_success": "2026-12-22T17:32:33.474768",
   "consecutive_failures": 0,
   "duration_history": [
-    100.1,
     499.9,
     116.3,
     109.0,
@@ -13,11 +12,12 @@
     134.4,
     165.0,
     146.6,
-    148.7
+    148.7,
+    153.5
   ],
-  "duration_avg_sec": 160.7,
+  "duration_avg_sec": 164.1,
   "duration_p95_sec": 332.4,
-  "duration_last_sec": 148.7,
+  "duration_last_sec": 153.5,
   "signals_count": 84,
   "buy_signals": 21,
   "sell_signals": 10,
@@ -176,11 +176,16 @@
       "ts": "2026-12-22",
       "success": true,
       "duration": 148.7
+    },
+    {
+      "ts": "2026-12-22",
+      "success": true,
+      "duration": 153.5
     }
   ],
-  "pipeline_runs_today": 4,
-  "pipeline_runs_week": 30,
-  "optimized_weights_age_h": 0.0,
+  "pipeline_runs_today": 5,
+  "pipeline_runs_week": 31,
+  "optimized_weights_age_h": 0.3,
   "optimized_weights_mode": "walk_forward",
   "data_freshness_h": 0.0,
   "data_stale": false,
