@@ -353,6 +353,28 @@ def _aplicar_indice_merval(df, df_high, df_low):
     return df, df_high, df_low, info
 
 
+def _normalizar_escala(df, df_high=None, df_low=None, market=""):
+    """
+    22/12/2026: divisiones o cambios de cotización que Yahoo no ajusta (RAIZ4 →
+    RAIZ55 por 100 acciones, MIRG 10:1) dejaban un salto en la serie que el
+    modelo leía como suba o baja real. Regla y criterio en src/saltos.py.
+    Nunca rompe la descarga: ante un error las series quedan como vinieron.
+    """
+    try:
+        _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        if _root not in sys.path:
+            sys.path.insert(0, _root)
+        from src.saltos import normalizar_escala
+        n_close, n_high, n_low, eventos = normalizar_escala(df, df_high, df_low)
+        for e in eventos:
+            logger.warning(f"[{market}] cambio de escala en {e['serie']} el {e['fecha']} "
+                           f"(x{e['factor']}): {e['accion']}")
+        return n_close, n_high, n_low, eventos
+    except Exception as e:
+        logger.warning(f"[{market}] normalización de escala falló (series sin tocar): {e}")
+        return df, df_high, df_low, []
+
+
 def _dias_atraso_simple(last_date):
     """
     Versión liviana de la misma idea que data_validator.ultimo_dia_habil()
@@ -405,6 +427,7 @@ def main():
                 # CEDEARs: sin índice separado, sin cambios (pricing real vía
                 # data912.com aparte, no necesita High/Low de Yahoo acá)
                 df = download_market_no_index(tickers, market)
+                df, _, _, _eventos = _normalizar_escala(df, market=market)
                 save_csv(df, market)
                 _last = df.index[-1].date()
                 _atraso = _dias_atraso_simple(_last)
@@ -420,6 +443,7 @@ def main():
                 _indice_info = None
                 if market == "MERVAL":
                     df, df_high, df_low, _indice_info = _aplicar_indice_merval(df, df_high, df_low)
+                df, df_high, df_low, _eventos = _normalizar_escala(df, df_high, df_low, market)
                 save_csv(df, market)  # merval/bovespa/sp500_cierres.csv — SIN CAMBIOS de formato
 
                 # Fix 27/07/2026 (roadmap externo P6): High/Low reales además
@@ -457,6 +481,8 @@ def main():
                     # De dónde salió el índice Merval en esta corrida y, si no
                     # se pudo aplicar la fuente real, por qué.
                     status["markets"][market]["indice_merval"] = _indice_info
+            if _eventos:
+                status["markets"][market]["cambios_escala"] = _eventos
         except Exception as e:
             logger.error(f"[{market}] ERROR: {e}")
             errors.append(str(e))

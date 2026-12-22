@@ -52,6 +52,8 @@ _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 
+from src.saltos import es_salto_falso  # noqa: E402
+
 logger = logging.getLogger(__name__)
 
 RESEARCH_DIR = "data/research"
@@ -78,10 +80,10 @@ def _leer(nombre: str) -> pd.DataFrame:
 
 def _canasta(df: pd.DataFrame) -> pd.Series:
     """Índice equiponderado diario del universo (cierres ajustados), con los
-    saltos > 45% neutralizados igual que en el motor."""
+    saltos falsos (src/saltos.py) neutralizados igual que en el motor."""
     P = df.drop(columns=["INDICE"], errors="ignore")
     R = P.pct_change(fill_method=None)
-    R = R.mask(R.abs() > 0.45, 0.0)
+    R = R.mask(es_salto_falso(R), 0.0)
     r = R.mean(axis=1, skipna=True).fillna(0.0)
     return (1 + r).cumprod()
 

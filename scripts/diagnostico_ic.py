@@ -69,6 +69,8 @@ _ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 
+from src.saltos import es_salto_falso  # noqa: E402
+
 logger = logging.getLogger(__name__)
 
 # ── Parámetros (fijados a priori, NO optimizados sobre los resultados) ──────
@@ -82,7 +84,6 @@ BLOQUES_LARGO = 20
 SHARE_MIN = 0.60        # % de bloques con el mismo signo que el promedio
 IC_MIN = 0.03           # IC medio mínimo en valor absoluto
 MIN_CS = 8              # mínimo de acciones con dato para calcular un IC
-MAX_DAILY_MOVE = 0.45   # |ret diario| > 45% se trata como split / error de dato
 TREND_MA = 100          # filtro de tendencia del índice (fijo, no optimizado)
 OUT_PATH = "data/diagnostico_ic.json"
 OUT_PATH_10Y = "data/diagnostico_ic_10y.json"
@@ -220,14 +221,14 @@ def _meses_hacia_atras(y, m, n):
 # Limpieza y factores
 # ─────────────────────────────────────────────────────────────────────────────
 def clean_panel(P: pd.DataFrame):
-    """Precio ajustado por saltos: un movimiento diario > MAX_DAILY_MOVE se
-    toma como split / error de dato y se neutraliza (retorno 0 ese día)."""
+    """Precio ajustado por saltos: un salto falso (src/saltos.py: +100% o
+    −75% en una rueda) se toma como split / error de dato y se neutraliza (retorno 0 ese día)."""
     P = P.sort_index()
     P = P[P.index.dayofweek < 5]
     P = P.loc[:, P.notna().mean() >= 0.6]
     P = P.ffill(limit=3)
     R = P.pct_change(fill_method=None)
-    bad = R.abs() > MAX_DAILY_MOVE
+    bad = es_salto_falso(R)
     n_bad = int(bad.sum().sum())
     R = R.mask(bad, 0.0)
     adj = (1 + R.fillna(0)).cumprod().where(P.notna())
@@ -256,7 +257,7 @@ def compute_factors(P: pd.DataFrame, R: pd.DataFrame, I: pd.Series | None) -> di
     F["rsi14"] = 100 - 100 / (1 + up / dn.replace(0, np.nan))
     if I is not None:
         ri = I.reindex(P.index).ffill(limit=3).pct_change(fill_method=None)
-        ri = ri.mask(ri.abs() > MAX_DAILY_MOVE, 0.0)
+        ri = ri.mask(es_salto_falso(ri), 0.0)
         var = ri.rolling(63, min_periods=40).var()
         beta = pd.DataFrame({c: R[c].rolling(63, min_periods=40).cov(ri) for c in R.columns})
         F["beta63"] = beta.div(var, axis=0)

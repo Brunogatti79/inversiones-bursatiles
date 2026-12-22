@@ -55,6 +55,7 @@ if _ROOT not in sys.path:
     sys.path.insert(0, _ROOT)
 
 from scripts import research_asignacion as ra  # noqa: E402
+from src.saltos import es_salto_falso  # noqa: E402
 
 logger = logging.getLogger(__name__)
 
@@ -64,7 +65,6 @@ VENTANA_VOL = 63
 TARGET_CARTERA = 0.15
 BANDA_PESOS = 0.05
 BANDA_EXPOSICION = 0.10
-SALTO = 0.45
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -86,7 +86,7 @@ def usd_diario(fuente: str = "indice") -> pd.DataFrame:
 
 def vol_anual(daily: pd.DataFrame, ventana: int = VENTANA_VOL) -> pd.DataFrame:
     r = daily.pct_change(fill_method=None)
-    r = r.mask(r.abs() > SALTO, 0.0)
+    r = r.mask(es_salto_falso(r), 0.0)
     return r.rolling(ventana, min_periods=int(ventana * 0.8)).std() * math.sqrt(252)
 
 
@@ -134,7 +134,7 @@ def vol_cartera(daily: pd.DataFrame, pesos_m: pd.DataFrame) -> pd.Series:
     """Vol anualizada de los últimos 63 días de la cartera con los pesos de t
     (estimación ex-ante: pesos de hoy sobre retornos pasados)."""
     r = daily.pct_change(fill_method=None)
-    r = r.mask(r.abs() > SALTO, 0.0)
+    r = r.mask(es_salto_falso(r), 0.0)
     out = {}
     for d, w in pesos_m.iterrows():
         hist = r.loc[:d].tail(VENTANA_VOL)
@@ -234,7 +234,7 @@ def tamanio_por_accion() -> dict:
         df = ra._leer(f"{key}_10y.csv").drop(columns=["INDICE"], errors="ignore")
         df = df[df.index.dayofweek < 5].ffill(limit=5)
         R = df.pct_change(fill_method=None)
-        R = R.mask(R.abs() > SALTO, 0.0)
+        R = R.mask(es_salto_falso(R), 0.0)
         adj = (1 + R.fillna(0)).cumprod().where(df.notna())
         if mk == "MERVAL":
             adj = adj.div(fx["CCL"].reindex(adj.index).ffill(limit=5), axis=0)
