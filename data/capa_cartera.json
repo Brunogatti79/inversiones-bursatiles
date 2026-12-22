@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T23:40:29",
+  "generated": "2026-12-22T11:26:03",
   "shadow": true,
-  "fecha_datos": "2026-12-18",
+  "fecha_datos": "2026-12-21",
   "datos_viejos": false,
   "fuente_serie": {
     "MERVAL": "indice",
@@ -9,66 +9,66 @@
     "SP500": "indice"
   },
   "vol_63d_pct": {
-    "MERVAL": 32.9,
-    "BOVESPA": 42.8,
+    "MERVAL": 33.3,
+    "BOVESPA": 42.9,
     "SP500": 22.0
   },
   "pesos_objetivo": {
-    "MERVAL": 0.3065,
-    "BOVESPA": 0.2357,
-    "SP500": 0.4578
+    "MERVAL": 0.3042,
+    "BOVESPA": 0.2362,
+    "SP500": 0.4596
   },
   "cartera_real": {
     "valor_usd": {
-      "MERVAL": 2769.13,
+      "MERVAL": 2764.26,
       "BOVESPA": 416.46,
-      "SP500": 1935.53
+      "SP500": 1936.92
     },
-    "total_usd": 5121.12,
+    "total_usd": 5117.64,
     "pesos": {
-      "MERVAL": 0.5407,
-      "BOVESPA": 0.0813,
-      "SP500": 0.378
+      "MERVAL": 0.5401,
+      "BOVESPA": 0.0814,
+      "SP500": 0.3785
     }
   },
   "desvio_pp": {
-    "MERVAL": 23.4,
-    "BOVESPA": -15.4,
-    "SP500": -8.0
+    "MERVAL": 23.6,
+    "BOVESPA": -15.5,
+    "SP500": -8.1
   },
   "banda_pp": 5.0,
   "rebalancear": true,
   "montos_sugeridos_usd": {
-    "MERVAL": -1199.0,
-    "BOVESPA": 791.0,
-    "SP500": 409.0
+    "MERVAL": -1208.0,
+    "BOVESPA": 792.0,
+    "SP500": 415.0
   },
   "inicio_seguimiento": "2026-09-30",
   "seguimiento": {
     "inicio": "2026-09-30",
     "inversa_vol_banda": {
-      "nav": 89.05,
-      "dias": 57,
+      "nav": 90.23,
+      "dias": 58,
       "costos_pct": 0.92,
       "pesos_actuales": {
-        "MERVAL": 0.331,
+        "MERVAL": 0.334,
         "BOVESPA": 0.201,
-        "SP500": 0.468
+        "SP500": 0.465
       }
     },
     "tercios": {
-      "nav": 87.14,
-      "dias": 57,
+      "nav": 88.39,
+      "dias": 58,
       "costos_pct": 0.67,
       "pesos_actuales": {
-        "MERVAL": 0.36,
-        "BOVESPA": 0.306,
-        "SP500": 0.335
+        "MERVAL": 0.363,
+        "BOVESPA": 0.305,
+        "SP500": 0.332
       }
     },
     "sp500": {
-      "nav": 94.85,
-      "dias": 57,
+      "nav": 95.47,
+      "dias": 58,
       "costos_pct": 0.6,
       "pesos_actuales": {
         "MERVAL": 0.0,
@@ -77,19 +77,19 @@
       }
     }
   },
-  "ultimo_aviso": "2026-12-21",
-  "avisar_ahora": false,
+  "ultimo_aviso": "2026-12-22",
+  "avisar_ahora": true,
   "telegram_lines": [
-    "<b>⚖️ Capa de cartera por riesgo (shadow)</b> — datos al 2026-12-18",
-    "🇦🇷 MERVAL: objetivo 31% · real 54% · vol 32.9%",
-    "🇧🇷 BOVESPA: objetivo 24% · real 8% · vol 42.8%",
+    "<b>⚖️ Capa de cartera por riesgo (shadow)</b> — datos al 2026-12-21",
+    "🇦🇷 MERVAL: objetivo 30% · real 54% · vol 33.3%",
+    "🇧🇷 BOVESPA: objetivo 24% · real 8% · vol 42.9%",
     "🇺🇸 S&amp;P: objetivo 46% · real 38% · vol 22.0%",
     "🔁 <b>Fuera de banda (±5 pp)</b>. Montos sugeridos (USD):",
-    "  🇦🇷 MERVAL: vender 1,199",
-    "  🇧🇷 BOVESPA: comprar 791",
-    "  🇺🇸 S&amp;P: comprar 409",
+    "  🇦🇷 MERVAL: vender 1,208",
+    "  🇧🇷 BOVESPA: comprar 792",
+    "  🇺🇸 S&amp;P: comprar 415",
     "Costo estimado de rebalancear: 15 USD",
-    "Seguimiento desde 2026-09-30 (base 100): inversa vol 89.05 · tercios 87.14 · 100% S&amp;P 94.85",
+    "Seguimiento desde 2026-09-30 (base 100): inversa vol 90.23 · tercios 88.39 · 100% S&amp;P 95.47",
     "<i>Análisis de datos, no asesoramiento. No toca señales ni Kelly.</i>"
   ]
 }
