@@ -50,6 +50,9 @@ def _aislar_opportunities_log(tmp_path, monkeypatch):
     producción, que había que revertir a mano antes de cada commit."""
     import src.opportunities_log as opportunities_log
     monkeypatch.setattr(opportunities_log, "LOG_PATH", str(tmp_path / "opportunities_log.json"))
+    # Estos banners son del dashboard completo; el reducido (22/12/2026, por
+    # defecto) no los muestra -- ver tests/test_inicio.py.
+    monkeypatch.setenv("DASHBOARD_COMPLETO", "true")
 
 
 @pytest.fixture

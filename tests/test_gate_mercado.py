@@ -7,7 +7,7 @@ import pytest
 from src import gate_mercado as gm
 
 
-def _bt(merval=(-1.13, True, 300, 3.0), bovespa=(-2.08, True, 70, 3.1), sp500=(1.5, True, 60, 3.2),
+def _bt(merval=(-1.13, True, 300, 6.0), bovespa=(-2.08, True, 70, 6.1), sp500=(1.5, True, 60, 6.2),
         nivel="racha"):
     def blk(a, sig, n, v):
         return {nivel: {"n": n, "ventanas_independientes": v, "ev_neto": 1.0, "ret_ew": 2.0,
@@ -26,10 +26,10 @@ def test_estado_por_mercado_reglas():
     assert e["SP500"]["nivel"] == "racha"
 
 
-@pytest.mark.parametrize("sp", [(1.5, False, 60, 3.2),   # no significativo
-                                (1.5, True, 10, 3.2),    # muestra chica
-                                (1.5, True, 60, 2.0),    # pocas ventanas
-                                (-0.1, False, 60, 3.2)])  # negativo
+@pytest.mark.parametrize("sp", [(1.5, False, 60, 6.2),   # no significativo
+                                (1.5, True, 10, 6.2),    # muestra chica
+                                (1.5, True, 60, 5.9),    # pocas ventanas
+                                (-0.1, False, 60, 6.2)])  # negativo
 def test_no_habilita_sin_evidencia_completa(sp):
     assert gm.estado_por_mercado(_bt(sp500=sp))["SP500"]["habilitado"] is False
 

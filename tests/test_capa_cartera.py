@@ -64,7 +64,16 @@ def test_dentro_de_banda_no_rebalancea():
     assert o["rebalancear"] is False and not o["montos_sugeridos_usd"]
 
 
-def test_aviso_una_vez_por_dia():
+def test_aviso_apagado_por_defecto(monkeypatch):
+    # 22/12/2026: la regla ya no cumple su propio criterio -> no avisa
+    monkeypatch.delenv("CAPA_CARTERA_AVISO", raising=False)
+    _portfolio(8000, 1000, 1000)
+    o = cc.run_capa_cartera(push=False, pull=False, ahora=datetime(2026, 12, 1, 10))
+    assert o["rebalancear"] is True and o["avisar_ahora"] is False
+
+
+def test_aviso_una_vez_por_dia(monkeypatch):
+    monkeypatch.setenv("CAPA_CARTERA_AVISO", "true")
     _portfolio(8000, 1000, 1000)
     a = cc.run_capa_cartera(push=False, pull=False, ahora=datetime(2026, 12, 1, 10))
     b = cc.run_capa_cartera(push=False, pull=False, ahora=datetime(2026, 12, 1, 18))
