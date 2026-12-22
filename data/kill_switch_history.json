@@ -1,19 +1,4 @@
 {
-  "2026-08-23": [
-    {
-      "timestamp": "2026-08-23T17:31:22.139497",
-      "global_score": 42.7,
-      "label": "🟠 Baja",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 6,
-      "criticas_estructurales": 0,
-      "advertencias": 10,
-      "validacion_nivel": "OK",
-      "sla_status": "CRITICAL",
-      "n_signals": 67
-    }
-  ],
   "2026-08-24": [
     {
       "timestamp": "2026-08-24T12:08:35.951971",
@@ -5847,6 +5832,21 @@
       "advertencias": 8,
       "validacion_nivel": "OK",
       "sla_status": "OK",
+      "n_signals": 84
+    }
+  ],
+  "2026-12-22": [
+    {
+      "timestamp": "2026-12-22T11:25:19.514849",
+      "global_score": 50.9,
+      "label": "🟡 Reducida",
+      "kill_switch_active": false,
+      "kill_switch_reasons": [],
+      "criticas": 2,
+      "criticas_estructurales": 0,
+      "advertencias": 8,
+      "validacion_nivel": "OK",
+      "sla_status": "WARNING",
       "n_signals": 84
     }
   ]
