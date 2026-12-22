@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-22 15:24 UTC",
+  "timestamp_utc": "2026-12-22 20:07 UTC",
   "markets": {
     "MERVAL": {
       "rows": 268,
@@ -13,9 +13,17 @@
         "fuente": "rava.com — S&P Merval reexpresado hasta 2026-10-16, MSCI Merval desde 2026-10-19 (base 100.000)",
         "cobertura_ultimas_ruedas": 0.983,
         "ultima_fecha": "2026-12-22",
-        "ultimo_valor": 96868.0,
+        "ultimo_valor": 96558.2,
         "ruedas_con_dato": 267
-      }
+      },
+      "cambios_escala": [
+        {
+          "serie": "Mirgor",
+          "fecha": "2026-08-03",
+          "factor": 0.1003,
+          "accion": "reescalado"
+        }
+      ]
     },
     "BOVESPA": {
       "rows": 272,
@@ -23,7 +31,15 @@
       "dias_atraso": -1,
       "stale": false,
       "ok": true,
-      "ohlc": true
+      "ohlc": true,
+      "cambios_escala": [
+        {
+          "serie": "Raizen",
+          "fecha": "2026-11-09",
+          "factor": 2.18,
+          "accion": "historia_descartada"
+        }
+      ]
     },
     "SP500": {
       "rows": 276,
