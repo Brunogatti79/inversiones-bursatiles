@@ -40,7 +40,7 @@ logger = logging.getLogger(__name__)
 BACKTEST_PATH = "data/backtest_results.json"
 MERCADOS = ("MERVAL", "BOVESPA", "SP500")
 SENALES_COMPRA = ("🟢 COMPRA", "⭐ COMPRA FUERTE")
-MIN_VENTANAS = 3.0
+MIN_VENTANAS = 6.0   # 22/12/2026: antes 3; con 3 un trimestre bueno alcanzaba para abrir
 MIN_SAMPLES = 15
 
 

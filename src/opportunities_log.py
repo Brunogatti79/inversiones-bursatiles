@@ -161,7 +161,8 @@ def evaluate_opportunities(price_data: dict, ticker_cols: dict = None, horizons=
     todavía no hay oportunidades con suficiente antigüedad, devuelve status
     "insuficiente_historia" sin romper nada.
     """
-    from src.backtester import _build_price_index, _get_future_prices  # reuso — evita duplicar lógica
+    from src.backtester import (_build_price_index, _get_future_prices,  # reuso — evita duplicar lógica
+                                _entry_from_index, _detect_split_horizon)
 
     log = _load_log()
     if not log:
@@ -173,12 +174,21 @@ def evaluate_opportunities(price_data: dict, ticker_cols: dict = None, horizons=
     for date, recs in log.items():
         for rec in recs:
             ticker = rec.get("ticker")
-            precio_entry = rec.get("precio") or 0
-            if not ticker or precio_entry <= 0:
+            if not ticker:
+                continue
+            # FIX 22/12/2026: la entrada era el `precio` de la ficha y la salida
+            # el cierre del CSV, que pueden estar en escalas distintas (CEDEAR
+            # vs acción de origen, precio en USD vs pesos, divisiones): daba
+            # "+1.141%" de máximo y +32% promedio con 41% de aciertos. Entrada y
+            # salida salen ahora de la misma serie, y se corta si hay un cambio
+            # de escala en el medio.
+            _, precio_entry = _entry_from_index(ticker, date, price_index)
+            if not precio_entry or precio_entry <= 0:
                 continue
             future_prices = _get_future_prices(ticker, date, price_index, max_horizon=max(horizons) + 4)
             if not future_prices:
                 continue  # sin precios futuros suficientes todavía (o ticker sin datos)
+            future_prices = future_prices[:_detect_split_horizon(precio_entry, future_prices)]
             ev = dict(rec)
             ev["date"] = date
             for h in horizons:

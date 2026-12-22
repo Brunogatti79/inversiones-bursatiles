@@ -917,7 +917,7 @@ def _render_cartera_riesgo_panel(capa: dict, estados: dict) -> str:
         'flex-wrap:wrap;gap:6px;margin-bottom:10px">'
         '<span style="font-size:13px;color:#e5e7eb;font-weight:700">⚖️ Cartera por riesgo '
         '<span style="font-size:10px;color:#60a5fa;font-weight:600;margin-left:6px">'
-        'validado en 10 años · shadow</span></span>'
+        'en medición · shadow</span></span>'
         f'<span style="font-size:10px;color:#666">datos al {capa.get("fecha_datos", "—")}</span></div>'
     )
     if not capa.get("pesos_objetivo"):
@@ -1717,6 +1717,33 @@ def generate_dashboard(
         logger.warning(f"Panel Mis posiciones no disponible: {_e_mp}")
         mis_posiciones_html = ""
 
+    # ── DASHBOARD REDUCIDO (22/12/2026, go de Bruno) ─────────────────────
+    # Se muestran solo Inicio y Mi cartera. Las pestañas anteriores se siguen
+    # generando (el JS de abajo las necesita en el DOM) pero sin botón para
+    # llegar. DASHBOARD_COMPLETO=true en Railway las vuelve a mostrar.
+    from src import inicio as _ini
+    _completo = _ini.modo_completo()
+    modo_simple_js = "false" if _completo else "true"
+    try:
+        inicio_html = _ini.render_inicio(_pf_mp, price_data or {}, signals, _gate_estados, tesis=_cargar_tesis())
+    except Exception as _e_ini:
+        logger.warning(f"Pestaña Inicio no disponible: {_e_ini}")
+        inicio_html = '<div style="color:#fbbf24;padding:20px">No se pudo armar el resumen. Ver el log del pipeline.</div>'
+    _tab = lambda pid, txt, on=False: f'<div class="tab{" on" if on else ""}" onclick="sw(\'{pid}\',this)">{txt}</div>'
+    tabs_html = _tab("inicio", "Inicio", True) + _tab("portfolio", "Mi cartera")
+    if _completo:
+        tabs_html += "".join(_tab(p, t) for p, t in (
+            ("panorama", "Panorama"), ("merval", "MERVAL"), ("bovespa", "BOVESPA"), ("sp500", "S&amp;P 500"),
+            ("oportunidades", "🎯 Oportunidades"), ("conclusiones", "📊 Conclusiones")))
+        simple_css = ""
+    else:
+        # Mi cartera: fuera las columnas que salen del modelo (señal,
+        # predicción, R/R, acción = 9 a 12). Banners internos: ídem.
+        simple_css = ("#portfolio-table th:nth-child(n+9),#portfolio-table td:nth-child(n+9){display:none}")
+        footer_model_html = ""
+        system_status_banner = ""
+        history_depth_banner = ""
+
     model_conclusions_html = _render_model_conclusions_panel(_backtest, _perf_history, signals)
     ranking_edge_html = _render_ranking_edge_panel(_backtest)
 
@@ -1899,6 +1926,7 @@ def generate_dashboard(
 .concl-detail-inner{{border-top:1px solid rgba(255,255,255,0.06);padding-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;font-size:12px;color:#999}}
 .concl-detail-inner .dl{{display:flex;justify-content:space-between;padding:3px 0}}
 .concl-detail-inner .dl b{{color:#ddd}}
+{simple_css}
 </style>
 </head>
 <body>
@@ -1908,21 +1936,18 @@ def generate_dashboard(
     <h1>Informe de Inversiones</h1>
     <div style="font-size:12px;color:#666;margin-top:3px">MERVAL · BOVESPA · S&P 500 · Generado {run_date}</div>
   </div>
-  <div style="text-align:right;font-size:12px;color:#666">Pipeline automático<br>{footer_model_html}</div>
+  <div style="text-align:right;font-size:12px;color:#666">Actualización automática<br>{footer_model_html}</div>
 </div>
 {validacion_banner}{system_status_banner}{history_depth_banner}
 <div class="tabs">
-  <div class="tab on" onclick="sw('panorama',this)">Panorama</div>
-  <div class="tab"    onclick="sw('merval',this)">MERVAL</div>
-  <div class="tab"    onclick="sw('bovespa',this)">BOVESPA</div>
-  <div class="tab"    onclick="sw('sp500',this)">S&amp;P 500</div>
-  <div class="tab"    onclick="sw('oportunidades',this)">🎯 Oportunidades</div>
-  <div class="tab"    onclick="sw('portfolio',this)">💼 Portfolio</div>
-  <div class="tab"    onclick="sw('conclusiones',this)">📊 Conclusiones</div>
+  {tabs_html}
 </div>
  
+<!-- INICIO -->
+<div id="inicio" class="page on">{inicio_html}</div>
+
 <!-- PANORAMA -->
-<div id="panorama" class="page on">
+<div id="panorama" class="page">
   <div class="pano-header">
     <div class="pano-card">
       <div class="pano-flag">🇦🇷</div>
@@ -2264,6 +2289,7 @@ function sw(id,el){{
 <script>
 try {{
 var SIGNALS = {signals_json};
+var MODO_SIMPLE = {modo_simple_js};
 var PRED_ACTIVO = {pred_activo_js}; // fix 25/09/2026: predictor con pesos 0 -> no mostrar predicciones
 var W_V1 = {w_v1_json};
 function wOf(m){{return W_V1[m]||W_V1['_DEFAULT']||{{}};}}
@@ -3469,7 +3495,7 @@ function renderPortfolio(portfolio, pAlerts, fromApi){{
     _kpi('💵 Invertido','USD '+_fmt(totalInicialUsd,0),'Costo de compra','#5ba3ff')+
     _kpi('📈 Valor actual','USD '+_fmt(totalActualUsd,0),'Precio de mercado','#e2e8f0')+
     _kpi('💰 P&L Total',(totalRendUsd>=0?'+':'')+_fmt(totalRendUsd,0)+' USD','('+(pnlPct>=0?'+':'')+pnlPct.toFixed(1)+'%)',totalRendUsd>=0?'#4ade80':'#f87171')+
-    _kpi('📋 Posiciones',positions.length,''+comprasAct+' con señal compra','#e2e8f0')+
+    _kpi('📋 Posiciones',positions.length,MODO_SIMPLE?'abiertas':comprasAct+' con señal compra','#e2e8f0')+
     _kpi('🏆 Mejor pos.',bestPos.ticker||'—',(bestPos.rend_usd>=0?'+':'')+_fmt(bestPos.rend_usd||0,0)+' USD','#4ade80')+
     _kpi('⚠️ Revisar',worstPos.ticker||'—',(worstPos.rend_usd>=0?'+':'')+_fmt(worstPos.rend_usd||0,0)+' USD','#f87171');
 

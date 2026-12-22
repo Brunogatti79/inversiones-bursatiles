@@ -5,7 +5,15 @@ src/capa_cartera.py — Capa de cartera por riesgo (camino A) — SHADOW
 Aprobado 28/09/2026. SHADOW: no toca señales, signal_v2, Kelly,
 portfolio_optimizer ni portfolio.json. Solo lee y reporta.
 
-Evidencia (scripts/research_riesgo.py, 10 años en USD, costos Balanz):
+REVISIÓN 22/12/2026: repetida la prueba con los datos actuales y sin borrar
+caídas reales (src/saltos.py), la regla YA NO cumple su propio criterio
+("sirve" = False): mejora el Sharpe de los tercios (0,44 → 0,58) pero la caída
+máxima solo 3,5 pp (se exigían 5), y queda lejos de 100% S&P (1,22). Sigue
+midiéndose en shadow; por eso no se muestra en Inicio ni avisa por Telegram
+(para reactivar el aviso: CAPA_CARTERA_AVISO=true en Railway).
+
+Evidencia original del 28/09/2026 (scripts/research_riesgo.py, 10 años en USD,
+costos Balanz):
   - Pesos entre mercados por inversa de volatilidad 63d con banda de 5 pp:
     única regla que mejoró a los tercios (Sharpe 0,33 → 0,41, caída máxima
     −52% → −44%, mejor en las dos mitades de la muestra).
@@ -35,6 +43,8 @@ from datetime import datetime
 import numpy as np
 import pandas as pd
 
+from src.saltos import es_salto_falso
+
 logger = logging.getLogger(__name__)
 
 RESEARCH_DIR = "data/research"
@@ -44,7 +54,6 @@ MERCADOS = ["MERVAL", "BOVESPA", "SP500"]
 VENTANA_VOL = 63
 BANDA = 0.05
 COSTO_PATA = 0.00605
-SALTO = 0.45
 DATOS_VIEJOS_DIAS = 4
 INICIO_SEGUIMIENTO_DEFAULT = "2026-09-30"
 _FUENTE_SERIE: dict = {}        # {mercado: "indice" | "canasta_ew"} de la última corrida
@@ -74,10 +83,10 @@ ATRASO_MAX_INDICE = 5           # ruedas que el índice puede quedar detrás de 
 
 def canasta_ew(df: pd.DataFrame) -> pd.Series:
     """Índice base 100 de la canasta equiponderada de las acciones del CSV
-    (retorno diario promedio, saltos > SALTO neutralizados)."""
+    (retorno diario promedio, saltos falsos de src/saltos.py neutralizados)."""
     acciones = df.drop(columns=["INDICE"], errors="ignore")
     r = acciones.pct_change(fill_method=None)
-    r = r.where(r.abs() <= SALTO)
+    r = r.mask(es_salto_falso(r))
     minimo = max(1, acciones.shape[1] // 2)
     rb = r.mean(axis=1).where(r.notna().sum(axis=1) >= minimo)
     rb = rb.dropna()
@@ -129,7 +138,7 @@ def usd_diario(pull: bool = True) -> pd.DataFrame:
 
 def retornos(daily: pd.DataFrame) -> pd.DataFrame:
     r = daily.pct_change(fill_method=None)
-    return r.mask(r.abs() > SALTO, 0.0)
+    return r.mask(es_salto_falso(r), 0.0)
 
 
 def vol_anual(daily: pd.DataFrame) -> pd.DataFrame:
@@ -241,7 +250,8 @@ def run_capa_cartera(push: bool = True, pull: bool = True, ahora: datetime | Non
     }
 
     hoy_str = ahora.strftime("%Y-%m-%d")
-    avisar = bool(rebalancear and previo.get("ultimo_aviso") != hoy_str)
+    aviso_on = os.environ.get("CAPA_CARTERA_AVISO", "false").strip().lower() in ("1", "true", "yes", "si")
+    avisar = bool(aviso_on and rebalancear and previo.get("ultimo_aviso") != hoy_str)
     out = {
         "generated": ahora.isoformat(timespec="seconds"),
         "shadow": True,
