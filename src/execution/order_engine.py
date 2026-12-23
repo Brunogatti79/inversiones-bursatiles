@@ -156,7 +156,8 @@ def execute_compra(
         # es la ruta por la que TSLA terminó con un stop_loss=348.02 mal
         # calculado en producción (ratio real TSLA=15:1, nunca se aplicó).
         stop_usd, target_usd, stop_metodo = risk_engine.compute_initial_stop_target(
-            ticker, mercado, precio_fuente, ratio_cedear=ratio_cedear
+            ticker, mercado, precio_fuente, ratio_cedear=ratio_cedear,
+            precio_compra_usd=precio_unitario,
         )
 
         new_pos = {

@@ -87,6 +87,7 @@ def compute_initial_stop_target(
     brl_usd: float = None,
     signal: dict = None,
     ratio_cedear: float = 1.0,
+    precio_compra_usd: float = None,
 ) -> tuple:
     """
     Devuelve (stop_loss_usd, target_usd, metodo) para una posición, a
@@ -149,6 +150,20 @@ def compute_initial_stop_target(
         # llega acá) y ahora sí se usa para convertir el ATR de escala NYSE
         # a escala CEDEAR: un CEDEAR vale (precio NYSE / ratio), así que su
         # stop/target en la misma escala es (ATR_nyse / ratio).
+        #
+        # FIX 23/12/2026: /compra por Telegram no manda el ratio (queda 1.0),
+        # así que un CEDEAR nuevo volvía a recibir el stop en escala NYSE y
+        # avisaba "bajó de su stop" apenas comprado. Con el precio de compra
+        # no hace falta ratio: el stop está al mismo % por debajo en las dos
+        # escalas.
+        precio_nyse = sig.get("precio") or sig.get("precio_actual") or 0
+        if precio_compra_usd and precio_compra_usd > 0 and precio_nyse > 0:
+            k_stop, k_target = atr_stop_native / precio_nyse, atr_target_native / precio_nyse
+            if 0.5 < k_stop < 1 < k_target < 2:
+                return (round(precio_compra_usd * k_stop, 6), round(precio_compra_usd * k_target, 6),
+                        f"atr_pct_{atr_metodo}")
+            return None, None, "atr_fuera_de_escala"
+
         ratio = ratio_cedear if ratio_cedear and ratio_cedear > 0 else 1.0
         stop_usd   = round(atr_stop_native / ratio, 6)
         target_usd = round(atr_target_native / ratio, 6)
