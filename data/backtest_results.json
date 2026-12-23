@@ -1,125 +1,125 @@
 {
-  "generated": "2026-12-22T19:41:47.893042",
+  "generated": "2026-12-22T22:10:09.155616",
   "total_trades": 3181,
   "days_history": 61,
   "by_signal": {
     "🟡 NEUTRAL/ESPERAR": {
       "count": 2299,
       "h5d": {
-        "samples": 2299,
-        "win_rate": 0.475,
-        "avg_ret": 0.13,
-        "avg_win": 6.02,
-        "avg_loss": 5.21,
-        "expected_value": 0.13,
-        "sharpe": 0.02,
+        "samples": 2269,
+        "win_rate": 0.469,
+        "avg_ret": 0.05,
+        "avg_win": 6.01,
+        "avg_loss": 5.22,
+        "expected_value": 0.05,
+        "sharpe": 0.01,
         "max_drawdown": -100.0,
-        "profit_factor": 1.05,
-        "p_value": 0.4477,
+        "profit_factor": 1.02,
+        "p_value": 0.757,
         "ic95": [
-          -0.2,
-          0.45
+          -0.27,
+          0.38
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 2022,
+        "samples": 1992,
         "win_rate": 0.47,
-        "avg_ret": 0.05,
-        "avg_win": 7.7,
-        "avg_loss": 6.74,
-        "expected_value": 0.05,
-        "sharpe": 0.01,
+        "avg_ret": 0.04,
+        "avg_win": 7.72,
+        "avg_loss": 6.78,
+        "expected_value": 0.04,
+        "sharpe": 0.0,
         "max_drawdown": -100.0,
         "profit_factor": 1.01,
-        "p_value": 0.8193,
+        "p_value": 0.873,
         "ic95": [
-          -0.4,
-          0.5
+          -0.42,
+          0.49
         ],
         "significativo_95": false
       },
       "h21d": {
-        "samples": 1253,
-        "win_rate": 0.491,
-        "avg_ret": 0.8,
-        "avg_win": 11.04,
-        "avg_loss": 9.08,
-        "expected_value": 0.8,
-        "sharpe": 0.05,
+        "samples": 1218,
+        "win_rate": 0.485,
+        "avg_ret": 0.66,
+        "avg_win": 11.08,
+        "avg_loss": 9.17,
+        "expected_value": 0.66,
+        "sharpe": 0.04,
         "max_drawdown": -100.0,
-        "profit_factor": 1.17,
-        "p_value": 0.074,
+        "profit_factor": 1.14,
+        "p_value": 0.1506,
         "ic95": [
-          -0.08,
-          1.67
+          -0.24,
+          1.55
         ],
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 1740,
-        "avg_ret": 1.02,
-        "win_rate": 0.422,
-        "target_hits": 318,
+        "samples": 1734,
+        "avg_ret": 1.0,
+        "win_rate": 0.42,
+        "target_hits": 315,
         "stop_hits": 715,
-        "time_exits": 707,
-        "pct_target": 18.3,
-        "pct_stop": 41.1,
+        "time_exits": 704,
+        "pct_target": 18.2,
+        "pct_stop": 41.2,
         "pct_time": 40.6
       }
     },
     "🟢 COMPRA": {
       "count": 536,
       "h5d": {
-        "samples": 536,
-        "win_rate": 0.463,
-        "avg_ret": 0.09,
-        "avg_win": 6.58,
-        "avg_loss": 5.49,
-        "expected_value": 0.09,
-        "sharpe": 0.01,
+        "samples": 530,
+        "win_rate": 0.458,
+        "avg_ret": 0.02,
+        "avg_win": 6.54,
+        "avg_loss": 5.5,
+        "expected_value": 0.02,
+        "sharpe": 0.0,
         "max_drawdown": -99.99,
-        "profit_factor": 1.03,
-        "p_value": 0.7805,
+        "profit_factor": 1.01,
+        "p_value": 0.9547,
         "ic95": [
-          -0.55,
-          0.74
+          -0.63,
+          0.67
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 431,
-        "win_rate": 0.413,
-        "avg_ret": -1.1,
-        "avg_win": 7.77,
-        "avg_loss": 7.33,
-        "expected_value": -1.1,
+        "samples": 426,
+        "win_rate": 0.411,
+        "avg_ret": -1.09,
+        "avg_win": 7.85,
+        "avg_loss": 7.32,
+        "expected_value": -1.09,
         "sharpe": -0.1,
         "max_drawdown": -100.0,
         "profit_factor": 0.75,
-        "p_value": 0.0307,
+        "p_value": 0.0335,
         "ic95": [
           -2.09,
-          -0.1
+          -0.09
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 268,
-        "win_rate": 0.369,
-        "avg_ret": -1.79,
-        "avg_win": 11.34,
+        "samples": 267,
+        "win_rate": 0.367,
+        "avg_ret": -1.91,
+        "avg_win": 11.15,
         "avg_loss": 9.48,
-        "expected_value": -1.79,
-        "sharpe": -0.12,
+        "expected_value": -1.91,
+        "sharpe": -0.13,
         "max_drawdown": -100.0,
-        "profit_factor": 0.7,
-        "p_value": 0.0562,
+        "profit_factor": 0.68,
+        "p_value": 0.0406,
         "ic95": [
-          -3.62,
-          0.04
+          -3.73,
+          -0.09
         ],
-        "significativo_95": false
+        "significativo_95": true
       },
       "stop_target": {
         "samples": 347,
@@ -136,84 +136,84 @@
     "🟠 VENTA PARCIAL": {
       "count": 235,
       "h5d": {
-        "samples": 234,
-        "win_rate": 0.41,
-        "avg_ret": -2.46,
-        "avg_win": 3.43,
+        "samples": 232,
+        "win_rate": 0.405,
+        "avg_ret": -2.49,
+        "avg_win": 3.48,
         "avg_loss": 6.56,
-        "expected_value": -2.46,
-        "sharpe": -0.26,
+        "expected_value": -2.49,
+        "sharpe": -0.27,
         "max_drawdown": -99.91,
         "profit_factor": 0.36,
         "p_value": 0.0001,
         "ic95": [
-          -3.66,
-          -1.26
+          -3.7,
+          -1.29
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 210,
+        "samples": 206,
         "win_rate": 0.286,
-        "avg_ret": -3.28,
-        "avg_win": 3.81,
-        "avg_loss": 6.12,
-        "expected_value": -3.28,
+        "avg_ret": -3.31,
+        "avg_win": 3.87,
+        "avg_loss": 6.19,
+        "expected_value": -3.31,
         "sharpe": -0.37,
         "max_drawdown": -99.96,
         "profit_factor": 0.25,
         "p_value": 0.0,
         "ic95": [
-          -4.48,
+          -4.53,
           -2.08
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 142,
-        "win_rate": 0.408,
-        "avg_ret": -4.72,
+        "samples": 139,
+        "win_rate": 0.41,
+        "avg_ret": -4.83,
         "avg_win": 2.59,
-        "avg_loss": 9.77,
-        "expected_value": -4.72,
-        "sharpe": -0.49,
-        "max_drawdown": -99.94,
+        "avg_loss": 9.99,
+        "expected_value": -4.83,
+        "sharpe": -0.5,
+        "max_drawdown": -99.95,
         "profit_factor": 0.18,
         "p_value": 0.0,
         "ic95": [
-          -6.3,
-          -3.14
+          -6.44,
+          -3.22
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 187,
-        "avg_ret": -3.91,
-        "win_rate": 0.187,
+        "samples": 186,
+        "avg_ret": -3.95,
+        "win_rate": 0.183,
         "target_hits": 20,
         "stop_hits": 127,
-        "time_exits": 40,
-        "pct_target": 10.7,
-        "pct_stop": 67.9,
-        "pct_time": 21.4
+        "time_exits": 39,
+        "pct_target": 10.8,
+        "pct_stop": 68.3,
+        "pct_time": 21.0
       }
     },
     "⭐ COMPRA FUERTE": {
       "count": 103,
       "h5d": {
-        "samples": 103,
-        "win_rate": 0.35,
-        "avg_ret": -3.06,
-        "avg_win": 5.41,
+        "samples": 102,
+        "win_rate": 0.343,
+        "avg_ret": -3.18,
+        "avg_win": 5.3,
         "avg_loss": 7.62,
-        "expected_value": -3.06,
-        "sharpe": -0.37,
+        "expected_value": -3.18,
+        "sharpe": -0.39,
         "max_drawdown": -99.21,
-        "profit_factor": 0.38,
-        "p_value": 0.0003,
+        "profit_factor": 0.36,
+        "p_value": 0.0002,
         "ic95": [
-          -4.67,
-          -1.46
+          -4.78,
+          -1.59
         ],
         "significativo_95": true
       },
@@ -333,66 +333,66 @@
     "SP500": {
       "count": 1482,
       "h5d": {
-        "samples": 1482,
-        "win_rate": 0.455,
-        "avg_ret": -0.72,
-        "avg_win": 4.56,
-        "avg_loss": 5.12,
-        "expected_value": -0.72,
-        "sharpe": -0.11,
+        "samples": 1443,
+        "win_rate": 0.443,
+        "avg_ret": -0.89,
+        "avg_win": 4.45,
+        "avg_loss": 5.14,
+        "expected_value": -0.89,
+        "sharpe": -0.14,
         "max_drawdown": -100.0,
-        "profit_factor": 0.74,
+        "profit_factor": 0.69,
         "p_value": 0.0,
         "ic95": [
-          -1.05,
-          -0.38
+          -1.23,
+          -0.55
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 1287,
-        "win_rate": 0.381,
-        "avg_ret": -2.07,
-        "avg_win": 4.75,
-        "avg_loss": 6.27,
-        "expected_value": -2.07,
-        "sharpe": -0.29,
+        "samples": 1248,
+        "win_rate": 0.377,
+        "avg_ret": -2.15,
+        "avg_win": 4.73,
+        "avg_loss": 6.32,
+        "expected_value": -2.15,
+        "sharpe": -0.3,
         "max_drawdown": -100.0,
-        "profit_factor": 0.47,
+        "profit_factor": 0.45,
         "p_value": 0.0,
         "ic95": [
-          -2.47,
-          -1.68
+          -2.55,
+          -1.75
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 819,
-        "win_rate": 0.379,
-        "avg_ret": -3.82,
-        "avg_win": 5.33,
-        "avg_loss": 9.39,
-        "expected_value": -3.82,
-        "sharpe": -0.39,
+        "samples": 780,
+        "win_rate": 0.364,
+        "avg_ret": -4.31,
+        "avg_win": 4.86,
+        "avg_loss": 9.56,
+        "expected_value": -4.31,
+        "sharpe": -0.45,
         "max_drawdown": -100.0,
-        "profit_factor": 0.35,
+        "profit_factor": 0.29,
         "p_value": 0.0,
         "ic95": [
-          -4.49,
-          -3.15
+          -4.98,
+          -3.64
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 1408,
-        "avg_ret": -1.81,
-        "win_rate": 0.288,
-        "target_hits": 375,
+        "samples": 1401,
+        "avg_ret": -1.85,
+        "win_rate": 0.285,
+        "target_hits": 372,
         "stop_hits": 989,
-        "time_exits": 44,
+        "time_exits": 40,
         "pct_target": 26.6,
-        "pct_stop": 70.2,
-        "pct_time": 3.1
+        "pct_stop": 70.6,
+        "pct_time": 2.9
       }
     },
     "BOVESPA": {
@@ -530,313 +530,313 @@
     "ENERGÍA": {
       "count": 331,
       "h5d": {
-        "samples": 330,
-        "win_rate": 0.43,
-        "avg_ret": -1.97,
-        "avg_win": 4.83,
+        "samples": 327,
+        "win_rate": 0.425,
+        "avg_ret": -2.07,
+        "avg_win": 4.75,
         "avg_loss": 7.1,
-        "expected_value": -1.97,
-        "sharpe": -0.26,
+        "expected_value": -2.07,
+        "sharpe": -0.27,
         "max_drawdown": -99.99,
-        "profit_factor": 0.51,
+        "profit_factor": 0.49,
         "p_value": 0.0,
         "ic95": [
-          -2.8,
-          -1.14
+          -2.9,
+          -1.23
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 285,
-        "win_rate": 0.389,
-        "avg_ret": -3.23,
-        "avg_win": 6.26,
-        "avg_loss": 9.29,
-        "expected_value": -3.23,
+        "samples": 282,
+        "win_rate": 0.39,
+        "avg_ret": -3.27,
+        "avg_win": 6.28,
+        "avg_loss": 9.38,
+        "expected_value": -3.27,
         "sharpe": -0.32,
         "max_drawdown": -100.0,
         "profit_factor": 0.43,
         "p_value": 0.0,
         "ic95": [
-          -4.41,
-          -2.06
+          -4.45,
+          -2.08
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 175,
+        "samples": 172,
         "win_rate": 0.297,
-        "avg_ret": -6.1,
-        "avg_win": 9.29,
-        "avg_loss": 12.6,
-        "expected_value": -6.1,
-        "sharpe": -0.47,
+        "avg_ret": -6.24,
+        "avg_win": 9.35,
+        "avg_loss": 12.8,
+        "expected_value": -6.24,
+        "sharpe": -0.48,
         "max_drawdown": -100.0,
         "profit_factor": 0.31,
         "p_value": 0.0,
         "ic95": [
-          -8.02,
-          -4.18
+          -8.18,
+          -4.29
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 228,
-        "avg_ret": -3.59,
-        "win_rate": 0.307,
+        "samples": 227,
+        "avg_ret": -3.64,
+        "win_rate": 0.304,
         "target_hits": 21,
         "stop_hits": 91,
-        "time_exits": 116,
-        "pct_target": 9.2,
-        "pct_stop": 39.9,
-        "pct_time": 50.9
+        "time_exits": 115,
+        "pct_target": 9.3,
+        "pct_stop": 40.1,
+        "pct_time": 50.7
       }
     },
     "TECNOLOGÍA": {
       "count": 456,
       "h5d": {
-        "samples": 456,
-        "win_rate": 0.39,
-        "avg_ret": -1.34,
-        "avg_win": 7.12,
-        "avg_loss": 6.77,
-        "expected_value": -1.34,
-        "sharpe": -0.15,
+        "samples": 444,
+        "win_rate": 0.376,
+        "avg_ret": -1.61,
+        "avg_win": 6.95,
+        "avg_loss": 6.78,
+        "expected_value": -1.61,
+        "sharpe": -0.18,
         "max_drawdown": -100.0,
-        "profit_factor": 0.67,
-        "p_value": 0.0013,
+        "profit_factor": 0.62,
+        "p_value": 0.0001,
         "ic95": [
-          -2.16,
-          -0.53
+          -2.43,
+          -0.79
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 396,
-        "win_rate": 0.346,
-        "avg_ret": -3.6,
-        "avg_win": 6.29,
-        "avg_loss": 8.84,
-        "expected_value": -3.6,
-        "sharpe": -0.39,
+        "samples": 384,
+        "win_rate": 0.336,
+        "avg_ret": -3.8,
+        "avg_win": 6.15,
+        "avg_loss": 8.83,
+        "expected_value": -3.8,
+        "sharpe": -0.41,
         "max_drawdown": -100.0,
-        "profit_factor": 0.38,
+        "profit_factor": 0.35,
         "p_value": 0.0,
         "ic95": [
-          -4.52,
-          -2.68
+          -4.73,
+          -2.87
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 252,
-        "win_rate": 0.321,
-        "avg_ret": -6.44,
-        "avg_win": 7.58,
-        "avg_loss": 13.08,
-        "expected_value": -6.44,
-        "sharpe": -0.51,
+        "samples": 240,
+        "win_rate": 0.304,
+        "avg_ret": -7.25,
+        "avg_win": 6.49,
+        "avg_loss": 13.26,
+        "expected_value": -7.25,
+        "sharpe": -0.6,
         "max_drawdown": -100.0,
-        "profit_factor": 0.27,
+        "profit_factor": 0.21,
         "p_value": 0.0,
         "ic95": [
-          -8.02,
-          -4.86
+          -8.78,
+          -5.72
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 453,
-        "avg_ret": -2.5,
-        "win_rate": 0.234,
+        "samples": 452,
+        "avg_ret": -2.53,
+        "win_rate": 0.232,
         "target_hits": 100,
         "stop_hits": 345,
-        "time_exits": 8,
+        "time_exits": 7,
         "pct_target": 22.1,
-        "pct_stop": 76.2,
-        "pct_time": 1.8
+        "pct_stop": 76.3,
+        "pct_time": 1.5
       }
     },
     "FINANCIERO": {
       "count": 760,
       "h5d": {
-        "samples": 760,
-        "win_rate": 0.453,
-        "avg_ret": -0.28,
-        "avg_win": 5.46,
+        "samples": 753,
+        "win_rate": 0.448,
+        "avg_ret": -0.33,
+        "avg_win": 5.47,
         "avg_loss": 5.02,
-        "expected_value": -0.28,
-        "sharpe": -0.04,
+        "expected_value": -0.33,
+        "sharpe": -0.05,
         "max_drawdown": -99.99,
-        "profit_factor": 0.9,
-        "p_value": 0.2781,
+        "profit_factor": 0.88,
+        "p_value": 0.2043,
         "ic95": [
-          -0.78,
-          0.23
+          -0.84,
+          0.18
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 660,
-        "win_rate": 0.415,
-        "avg_ret": -0.88,
-        "avg_win": 6.29,
-        "avg_loss": 5.97,
-        "expected_value": -0.88,
+        "samples": 653,
+        "win_rate": 0.413,
+        "avg_ret": -0.89,
+        "avg_win": 6.37,
+        "avg_loss": 6.01,
+        "expected_value": -0.89,
         "sharpe": -0.11,
         "max_drawdown": -100.0,
         "profit_factor": 0.75,
         "p_value": 0.0055,
         "ic95": [
-          -1.5,
+          -1.52,
           -0.26
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 421,
-        "win_rate": 0.439,
-        "avg_ret": -1.55,
-        "avg_win": 6.72,
-        "avg_loss": 8.03,
-        "expected_value": -1.55,
-        "sharpe": -0.16,
+        "samples": 414,
+        "win_rate": 0.435,
+        "avg_ret": -1.64,
+        "avg_win": 6.74,
+        "avg_loss": 8.09,
+        "expected_value": -1.64,
+        "sharpe": -0.17,
         "max_drawdown": -100.0,
-        "profit_factor": 0.66,
-        "p_value": 0.0012,
+        "profit_factor": 0.64,
+        "p_value": 0.0007,
         "ic95": [
-          -2.48,
-          -0.61
+          -2.59,
+          -0.7
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 526,
-        "avg_ret": -1.24,
-        "win_rate": 0.373,
-        "target_hits": 54,
+        "samples": 524,
+        "avg_ret": -1.25,
+        "win_rate": 0.37,
+        "target_hits": 53,
         "stop_hits": 177,
-        "time_exits": 295,
-        "pct_target": 10.3,
-        "pct_stop": 33.7,
+        "time_exits": 294,
+        "pct_target": 10.1,
+        "pct_stop": 33.8,
         "pct_time": 56.1
       }
     },
     "SALUD": {
       "count": 228,
       "h5d": {
-        "samples": 228,
-        "win_rate": 0.535,
+        "samples": 224,
+        "win_rate": 0.536,
         "avg_ret": 0.67,
-        "avg_win": 5.94,
-        "avg_loss": 5.4,
+        "avg_win": 6.01,
+        "avg_loss": 5.48,
         "expected_value": 0.67,
         "sharpe": 0.07,
         "max_drawdown": -93.04,
-        "profit_factor": 1.27,
-        "p_value": 0.269,
+        "profit_factor": 1.26,
+        "p_value": 0.2738,
         "ic95": [
-          -0.52,
-          1.85
+          -0.53,
+          1.88
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 198,
-        "win_rate": 0.47,
-        "avg_ret": 1.88,
+        "samples": 194,
+        "win_rate": 0.479,
+        "avg_ret": 2.02,
         "avg_win": 11.52,
-        "avg_loss": 6.66,
-        "expected_value": 1.88,
-        "sharpe": 0.14,
-        "max_drawdown": -98.18,
-        "profit_factor": 1.53,
-        "p_value": 0.052,
+        "avg_loss": 6.74,
+        "expected_value": 2.02,
+        "sharpe": 0.15,
+        "max_drawdown": -97.78,
+        "profit_factor": 1.58,
+        "p_value": 0.0407,
         "ic95": [
-          -0.01,
-          3.77
+          0.09,
+          3.94
         ],
-        "significativo_95": false
+        "significativo_95": true
       },
       "h21d": {
-        "samples": 128,
-        "win_rate": 0.555,
-        "avg_ret": 6.04,
-        "avg_win": 17.33,
-        "avg_loss": 8.01,
-        "expected_value": 6.04,
+        "samples": 124,
+        "win_rate": 0.556,
+        "avg_ret": 6.2,
+        "avg_win": 17.66,
+        "avg_loss": 8.17,
+        "expected_value": 6.2,
         "sharpe": 0.27,
         "max_drawdown": -74.77,
-        "profit_factor": 2.69,
-        "p_value": 0.0029,
+        "profit_factor": 2.71,
+        "p_value": 0.003,
         "ic95": [
-          2.12,
-          9.96
+          2.16,
+          10.24
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 179,
-        "avg_ret": 4.09,
-        "win_rate": 0.358,
+        "samples": 178,
+        "avg_ret": 4.1,
+        "win_rate": 0.354,
         "target_hits": 28,
         "stop_hits": 106,
-        "time_exits": 45,
-        "pct_target": 15.6,
-        "pct_stop": 59.2,
-        "pct_time": 25.1
+        "time_exits": 44,
+        "pct_target": 15.7,
+        "pct_stop": 59.6,
+        "pct_time": 24.7
       }
     },
     "MATERIALES": {
       "count": 342,
       "h5d": {
-        "samples": 342,
-        "win_rate": 0.439,
-        "avg_ret": -0.74,
-        "avg_win": 5.56,
+        "samples": 340,
+        "win_rate": 0.435,
+        "avg_ret": -0.76,
+        "avg_win": 5.59,
         "avg_loss": 5.66,
-        "expected_value": -0.74,
+        "expected_value": -0.76,
         "sharpe": -0.1,
         "max_drawdown": -98.98,
-        "profit_factor": 0.77,
-        "p_value": 0.0658,
+        "profit_factor": 0.76,
+        "p_value": 0.059,
         "ic95": [
-          -1.53,
-          0.05
+          -1.56,
+          0.03
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 297,
-        "win_rate": 0.434,
-        "avg_ret": -1.65,
+        "samples": 295,
+        "win_rate": 0.437,
+        "avg_ret": -1.63,
         "avg_win": 6.39,
-        "avg_loss": 7.82,
-        "expected_value": -1.65,
+        "avg_loss": 7.87,
+        "expected_value": -1.63,
         "sharpe": -0.18,
         "max_drawdown": -99.85,
         "profit_factor": 0.63,
-        "p_value": 0.0021,
+        "p_value": 0.0025,
         "ic95": [
-          -2.7,
-          -0.6
+          -2.69,
+          -0.58
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 188,
-        "win_rate": 0.356,
-        "avg_ret": -3.45,
-        "avg_win": 9.73,
+        "samples": 186,
+        "win_rate": 0.349,
+        "avg_ret": -3.56,
+        "avg_win": 9.82,
         "avg_loss": 10.75,
-        "expected_value": -3.45,
-        "sharpe": -0.27,
+        "expected_value": -3.56,
+        "sharpe": -0.28,
         "max_drawdown": -99.98,
-        "profit_factor": 0.5,
-        "p_value": 0.0003,
+        "profit_factor": 0.49,
+        "p_value": 0.0002,
         "ic95": [
-          -5.28,
-          -1.62
+          -5.4,
+          -1.72
         ],
         "significativo_95": true
       },
@@ -855,66 +855,66 @@
     "CONSUMO": {
       "count": 532,
       "h5d": {
-        "samples": 532,
-        "win_rate": 0.519,
-        "avg_ret": 1.14,
-        "avg_win": 6.09,
-        "avg_loss": 4.19,
-        "expected_value": 1.14,
+        "samples": 524,
+        "win_rate": 0.513,
+        "avg_ret": 1.11,
+        "avg_win": 6.14,
+        "avg_loss": 4.2,
+        "expected_value": 1.11,
         "sharpe": 0.13,
         "max_drawdown": -96.08,
-        "profit_factor": 1.57,
-        "p_value": 0.0024,
+        "profit_factor": 1.54,
+        "p_value": 0.0036,
         "ic95": [
-          0.41,
-          1.88
+          0.36,
+          1.85
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 462,
+        "samples": 454,
         "win_rate": 0.513,
-        "avg_ret": 2.01,
-        "avg_win": 8.62,
-        "avg_loss": 4.96,
-        "expected_value": 2.01,
+        "avg_ret": 2.03,
+        "avg_win": 8.69,
+        "avg_loss": 4.99,
+        "expected_value": 2.03,
         "sharpe": 0.17,
         "max_drawdown": -95.64,
-        "profit_factor": 1.83,
-        "p_value": 0.0003,
+        "profit_factor": 1.84,
+        "p_value": 0.0004,
         "ic95": [
           0.92,
-          3.1
+          3.14
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 294,
-        "win_rate": 0.571,
-        "avg_ret": 5.23,
-        "avg_win": 12.95,
-        "avg_loss": 5.06,
-        "expected_value": 5.23,
+        "samples": 286,
+        "win_rate": 0.57,
+        "avg_ret": 5.26,
+        "avg_win": 13.09,
+        "avg_loss": 5.11,
+        "expected_value": 5.26,
         "sharpe": 0.27,
         "max_drawdown": -67.1,
-        "profit_factor": 3.41,
+        "profit_factor": 3.39,
         "p_value": 0.0,
         "ic95": [
-          3.02,
-          7.45
+          2.99,
+          7.53
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 406,
+        "samples": 404,
         "avg_ret": 3.33,
-        "win_rate": 0.498,
-        "target_hits": 125,
+        "win_rate": 0.495,
+        "target_hits": 123,
         "stop_hits": 147,
         "time_exits": 134,
-        "pct_target": 30.8,
-        "pct_stop": 36.2,
-        "pct_time": 33.0
+        "pct_target": 30.4,
+        "pct_stop": 36.4,
+        "pct_time": 33.2
       }
     },
     "INMOBILIARIO": {
@@ -985,53 +985,53 @@
     "INDUSTRIAL": {
       "count": 190,
       "h5d": {
-        "samples": 190,
-        "win_rate": 0.442,
-        "avg_ret": -0.27,
-        "avg_win": 5.98,
+        "samples": 187,
+        "win_rate": 0.433,
+        "avg_ret": -0.39,
+        "avg_win": 5.94,
         "avg_loss": 5.23,
-        "expected_value": -0.27,
-        "sharpe": -0.04,
+        "expected_value": -0.39,
+        "sharpe": -0.05,
         "max_drawdown": -85.92,
-        "profit_factor": 0.91,
-        "p_value": 0.6282,
+        "profit_factor": 0.87,
+        "p_value": 0.4879,
         "ic95": [
-          -1.36,
-          0.82
+          -1.49,
+          0.71
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 165,
-        "win_rate": 0.37,
-        "avg_ret": -1.26,
-        "avg_win": 6.5,
-        "avg_loss": 5.81,
-        "expected_value": -1.26,
+        "samples": 162,
+        "win_rate": 0.364,
+        "avg_ret": -1.31,
+        "avg_win": 6.62,
+        "avg_loss": 5.85,
+        "expected_value": -1.31,
         "sharpe": -0.16,
         "max_drawdown": -93.15,
-        "profit_factor": 0.66,
-        "p_value": 0.0431,
+        "profit_factor": 0.65,
+        "p_value": 0.0389,
         "ic95": [
-          -2.48,
-          -0.04
+          -2.55,
+          -0.07
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 107,
-        "win_rate": 0.439,
-        "avg_ret": -1.99,
-        "avg_win": 5.54,
+        "samples": 104,
+        "win_rate": 0.423,
+        "avg_ret": -2.32,
+        "avg_win": 5.28,
         "avg_loss": 7.9,
-        "expected_value": -1.99,
-        "sharpe": -0.22,
+        "expected_value": -2.32,
+        "sharpe": -0.26,
         "max_drawdown": -93.13,
-        "profit_factor": 0.55,
-        "p_value": 0.0255,
+        "profit_factor": 0.49,
+        "p_value": 0.0097,
         "ic95": [
-          -3.73,
-          -0.26
+          -4.06,
+          -0.58
         ],
         "significativo_95": true
       },
@@ -1183,25 +1183,25 @@
     "note": "Sin datos de predictor aún"
   },
   "stop_target": {
-    "samples": 2366,
+    "samples": 2359,
     "by_exit_type": {
       "stop": {
         "count": 1000,
-        "pct": 42.3,
+        "pct": 42.4,
         "avg_ret": -5.2
       },
       "time": {
-        "count": 978,
+        "count": 974,
         "pct": 41.3,
-        "avg_ret": 2.43
+        "avg_ret": 2.42
       },
       "target": {
-        "count": 388,
-        "pct": 16.4,
-        "avg_ret": 7.0
+        "count": 385,
+        "pct": 16.3,
+        "avg_ret": 7.02
       }
     },
-    "avg_days_to_exit": 11.5
+    "avg_days_to_exit": 11.4
   },
   "top_performers": [
     {
@@ -1301,21 +1301,21 @@
     {
       "signal": "🟡 NEUTRAL/ESPERAR",
       "n": 2299,
-      "win_rate_21d": 0.491,
-      "avg_ret_21d": 0.8,
-      "expected_value": 0.8,
-      "sharpe_21d": 0.05,
+      "win_rate_21d": 0.485,
+      "avg_ret_21d": 0.66,
+      "expected_value": 0.66,
+      "sharpe_21d": 0.04,
       "max_drawdown": -100.0,
-      "pct_target_hit": 18.3,
-      "pct_stop_hit": 41.1
+      "pct_target_hit": 18.2,
+      "pct_stop_hit": 41.2
     },
     {
       "signal": "🟢 COMPRA",
       "n": 536,
-      "win_rate_21d": 0.369,
-      "avg_ret_21d": -1.79,
-      "expected_value": -1.79,
-      "sharpe_21d": -0.12,
+      "win_rate_21d": 0.367,
+      "avg_ret_21d": -1.91,
+      "expected_value": -1.91,
+      "sharpe_21d": -0.13,
       "max_drawdown": -100.0,
       "pct_target_hit": 13.3,
       "pct_stop_hit": 40.6
@@ -1323,13 +1323,13 @@
     {
       "signal": "🟠 VENTA PARCIAL",
       "n": 235,
-      "win_rate_21d": 0.408,
-      "avg_ret_21d": -4.72,
-      "expected_value": -4.72,
-      "sharpe_21d": -0.49,
-      "max_drawdown": -99.94,
-      "pct_target_hit": 10.7,
-      "pct_stop_hit": 67.9
+      "win_rate_21d": 0.41,
+      "avg_ret_21d": -4.83,
+      "expected_value": -4.83,
+      "sharpe_21d": -0.5,
+      "max_drawdown": -99.95,
+      "pct_target_hit": 10.8,
+      "pct_stop_hit": 68.3
     },
     {
       "signal": "⭐ COMPRA FUERTE",
@@ -1358,131 +1358,131 @@
     "Consenso": {
       "count": 2772,
       "h5d": {
-        "samples": 2771,
-        "win_rate": 0.465,
-        "avg_ret": -0.14,
-        "avg_win": 5.87,
-        "avg_loss": 5.36,
-        "expected_value": -0.14,
-        "sharpe": -0.02,
+        "samples": 2733,
+        "win_rate": 0.459,
+        "avg_ret": -0.22,
+        "avg_win": 5.84,
+        "avg_loss": 5.37,
+        "expected_value": -0.22,
+        "sharpe": -0.03,
         "max_drawdown": -100.0,
-        "profit_factor": 0.95,
-        "p_value": 0.3436,
+        "profit_factor": 0.92,
+        "p_value": 0.1359,
         "ic95": [
-          -0.43,
-          0.15
+          -0.52,
+          0.07
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 2419,
-        "win_rate": 0.454,
-        "avg_ret": -0.37,
-        "avg_win": 7.29,
-        "avg_loss": 6.75,
-        "expected_value": -0.37,
+        "samples": 2383,
+        "win_rate": 0.453,
+        "avg_ret": -0.39,
+        "avg_win": 7.32,
+        "avg_loss": 6.78,
+        "expected_value": -0.39,
         "sharpe": -0.04,
         "max_drawdown": -100.0,
-        "profit_factor": 0.9,
-        "p_value": 0.0671,
+        "profit_factor": 0.89,
+        "p_value": 0.0593,
         "ic95": [
-          -0.78,
-          0.03
+          -0.8,
+          0.02
         ],
         "significativo_95": false
       },
       "h21d": {
-        "samples": 1508,
-        "win_rate": 0.487,
-        "avg_ret": 0.44,
-        "avg_win": 10.52,
-        "avg_loss": 9.15,
-        "expected_value": 0.44,
-        "sharpe": 0.03,
+        "samples": 1473,
+        "win_rate": 0.482,
+        "avg_ret": 0.29,
+        "avg_win": 10.51,
+        "avg_loss": 9.22,
+        "expected_value": 0.29,
+        "sharpe": 0.02,
         "max_drawdown": -100.0,
-        "profit_factor": 1.09,
-        "p_value": 0.2701,
+        "profit_factor": 1.06,
+        "p_value": 0.4713,
         "ic95": [
-          -0.34,
-          1.22
+          -0.5,
+          1.09
         ],
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 2080,
-        "avg_ret": 0.53,
-        "win_rate": 0.401,
-        "target_hits": 361,
+        "samples": 2074,
+        "avg_ret": 0.51,
+        "win_rate": 0.4,
+        "target_hits": 358,
         "stop_hits": 884,
-        "time_exits": 835,
-        "pct_target": 17.4,
-        "pct_stop": 42.5,
+        "time_exits": 832,
+        "pct_target": 17.3,
+        "pct_stop": 42.6,
         "pct_time": 40.1
       }
     },
     "V1↑/V2↓ buen activo, mal timing": {
       "count": 113,
       "h5d": {
-        "samples": 113,
-        "win_rate": 0.398,
-        "avg_ret": -3.53,
-        "avg_win": 2.08,
+        "samples": 112,
+        "win_rate": 0.393,
+        "avg_ret": -3.56,
+        "avg_win": 2.12,
         "avg_loss": 7.24,
-        "expected_value": -3.53,
-        "sharpe": -0.36,
+        "expected_value": -3.56,
+        "sharpe": -0.37,
         "max_drawdown": -99.11,
         "profit_factor": 0.19,
         "p_value": 0.0002,
         "ic95": [
-          -5.34,
-          -1.72
+          -5.39,
+          -1.74
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 103,
-        "win_rate": 0.282,
-        "avg_ret": -4.68,
-        "avg_win": 1.78,
-        "avg_loss": 7.21,
-        "expected_value": -4.68,
+        "samples": 100,
+        "win_rate": 0.28,
+        "avg_ret": -4.73,
+        "avg_win": 1.83,
+        "avg_loss": 7.28,
+        "expected_value": -4.73,
         "sharpe": -0.5,
-        "max_drawdown": -99.55,
+        "max_drawdown": -99.51,
         "profit_factor": 0.1,
         "p_value": 0.0,
         "ic95": [
-          -6.5,
-          -2.85
+          -6.61,
+          -2.86
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 74,
-        "win_rate": 0.203,
-        "avg_ret": -8.42,
-        "avg_win": 2.65,
-        "avg_loss": 11.24,
-        "expected_value": -8.42,
-        "sharpe": -0.74,
+        "samples": 70,
+        "win_rate": 0.2,
+        "avg_ret": -8.89,
+        "avg_win": 2.66,
+        "avg_loss": 11.78,
+        "expected_value": -8.89,
+        "sharpe": -0.77,
         "max_drawdown": -99.91,
         "profit_factor": 0.06,
         "p_value": 0.0,
         "ic95": [
-          -11.07,
-          -5.77
+          -11.65,
+          -6.14
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 102,
-        "avg_ret": -4.55,
-        "win_rate": 0.206,
+        "samples": 101,
+        "avg_ret": -4.62,
+        "win_rate": 0.198,
         "target_hits": 18,
         "stop_hits": 70,
-        "time_exits": 14,
-        "pct_target": 17.6,
-        "pct_stop": 68.6,
-        "pct_time": 13.7
+        "time_exits": 13,
+        "pct_target": 17.8,
+        "pct_stop": 69.3,
+        "pct_time": 12.9
       }
     },
     "V1↓/V2↑ activo débil, buen entry": {
@@ -1555,131 +1555,131 @@
     "Consenso": {
       "count": 2772,
       "h5d": {
-        "samples": 2771,
-        "win_rate": 0.465,
-        "avg_ret": -0.14,
-        "avg_win": 5.87,
-        "avg_loss": 5.36,
-        "expected_value": -0.14,
-        "sharpe": -0.02,
+        "samples": 2733,
+        "win_rate": 0.459,
+        "avg_ret": -0.22,
+        "avg_win": 5.84,
+        "avg_loss": 5.37,
+        "expected_value": -0.22,
+        "sharpe": -0.03,
         "max_drawdown": -100.0,
-        "profit_factor": 0.95,
-        "p_value": 0.3436,
+        "profit_factor": 0.92,
+        "p_value": 0.1359,
         "ic95": [
-          -0.43,
-          0.15
+          -0.52,
+          0.07
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 2419,
-        "win_rate": 0.454,
-        "avg_ret": -0.37,
-        "avg_win": 7.29,
-        "avg_loss": 6.75,
-        "expected_value": -0.37,
+        "samples": 2383,
+        "win_rate": 0.453,
+        "avg_ret": -0.39,
+        "avg_win": 7.32,
+        "avg_loss": 6.78,
+        "expected_value": -0.39,
         "sharpe": -0.04,
         "max_drawdown": -100.0,
-        "profit_factor": 0.9,
-        "p_value": 0.0671,
+        "profit_factor": 0.89,
+        "p_value": 0.0593,
         "ic95": [
-          -0.78,
-          0.03
+          -0.8,
+          0.02
         ],
         "significativo_95": false
       },
       "h21d": {
-        "samples": 1508,
-        "win_rate": 0.487,
-        "avg_ret": 0.44,
-        "avg_win": 10.52,
-        "avg_loss": 9.15,
-        "expected_value": 0.44,
-        "sharpe": 0.03,
+        "samples": 1473,
+        "win_rate": 0.482,
+        "avg_ret": 0.29,
+        "avg_win": 10.51,
+        "avg_loss": 9.22,
+        "expected_value": 0.29,
+        "sharpe": 0.02,
         "max_drawdown": -100.0,
-        "profit_factor": 1.09,
-        "p_value": 0.2701,
+        "profit_factor": 1.06,
+        "p_value": 0.4713,
         "ic95": [
-          -0.34,
-          1.22
+          -0.5,
+          1.09
         ],
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 2080,
-        "avg_ret": 0.53,
-        "win_rate": 0.401,
-        "target_hits": 361,
+        "samples": 2074,
+        "avg_ret": 0.51,
+        "win_rate": 0.4,
+        "target_hits": 358,
         "stop_hits": 884,
-        "time_exits": 835,
-        "pct_target": 17.4,
-        "pct_stop": 42.5,
+        "time_exits": 832,
+        "pct_target": 17.3,
+        "pct_stop": 42.6,
         "pct_time": 40.1
       }
     },
     "Sin consenso": {
       "count": 409,
       "h5d": {
-        "samples": 409,
-        "win_rate": 0.45,
-        "avg_ret": -0.81,
-        "avg_win": 6.4,
+        "samples": 408,
+        "win_rate": 0.449,
+        "avg_ret": -0.82,
+        "avg_win": 6.43,
         "avg_loss": 6.71,
-        "expected_value": -0.81,
+        "expected_value": -0.82,
         "sharpe": -0.09,
         "max_drawdown": -100.0,
         "profit_factor": 0.78,
-        "p_value": 0.0863,
+        "p_value": 0.0859,
         "ic95": [
-          -1.74,
-          0.12
+          -1.75,
+          0.11
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 341,
-        "win_rate": 0.323,
+        "samples": 338,
+        "win_rate": 0.322,
         "avg_ret": -2.49,
-        "avg_win": 9.6,
-        "avg_loss": 8.25,
+        "avg_win": 9.68,
+        "avg_loss": 8.29,
         "expected_value": -2.49,
         "sharpe": -0.21,
         "max_drawdown": -100.0,
-        "profit_factor": 0.55,
+        "profit_factor": 0.56,
         "p_value": 0.0001,
         "ic95": [
-          -3.76,
-          -1.23
+          -3.77,
+          -1.22
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 245,
+        "samples": 241,
         "win_rate": 0.216,
-        "avg_ret": -6.05,
-        "avg_win": 10.63,
-        "avg_loss": 10.66,
-        "expected_value": -6.05,
-        "sharpe": -0.44,
+        "avg_ret": -6.15,
+        "avg_win": 10.79,
+        "avg_loss": 10.81,
+        "expected_value": -6.15,
+        "sharpe": -0.45,
         "max_drawdown": -100.0,
-        "profit_factor": 0.28,
+        "profit_factor": 0.27,
         "p_value": 0.0,
         "ic95": [
-          -7.77,
-          -4.33
+          -7.89,
+          -4.41
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 286,
-        "avg_ret": -4.18,
-        "win_rate": 0.217,
+        "samples": 285,
+        "avg_ret": -4.2,
+        "win_rate": 0.214,
         "target_hits": 27,
         "stop_hits": 116,
-        "time_exits": 143,
-        "pct_target": 9.4,
-        "pct_stop": 40.6,
-        "pct_time": 50.0
+        "time_exits": 142,
+        "pct_target": 9.5,
+        "pct_stop": 40.7,
+        "pct_time": 49.8
       }
     }
   },
@@ -1687,118 +1687,118 @@
     "🟡 Media": {
       "count": 1884,
       "h5d": {
-        "samples": 1883,
-        "win_rate": 0.488,
-        "avg_ret": 0.18,
-        "avg_win": 6.5,
+        "samples": 1861,
+        "win_rate": 0.483,
+        "avg_ret": 0.12,
+        "avg_win": 6.51,
         "avg_loss": 5.85,
-        "expected_value": 0.18,
-        "sharpe": 0.02,
+        "expected_value": 0.12,
+        "sharpe": 0.01,
         "max_drawdown": -100.0,
-        "profit_factor": 1.06,
-        "p_value": 0.3738,
+        "profit_factor": 1.04,
+        "p_value": 0.5708,
         "ic95": [
-          -0.22,
-          0.58
+          -0.28,
+          0.52
         ],
         "significativo_95": false
       },
       "h10d": {
-        "samples": 1643,
+        "samples": 1623,
         "win_rate": 0.463,
         "avg_ret": -0.15,
-        "avg_win": 8.02,
-        "avg_loss": 7.18,
+        "avg_win": 8.04,
+        "avg_loss": 7.22,
         "expected_value": -0.15,
         "sharpe": -0.01,
         "max_drawdown": -100.0,
         "profit_factor": 0.96,
-        "p_value": 0.5756,
+        "p_value": 0.5943,
         "ic95": [
           -0.69,
-          0.38
+          0.39
         ],
         "significativo_95": false
       },
       "h21d": {
-        "samples": 1012,
-        "win_rate": 0.473,
-        "avg_ret": 0.12,
-        "avg_win": 11.19,
-        "avg_loss": 9.84,
-        "expected_value": 0.12,
-        "sharpe": 0.01,
+        "samples": 987,
+        "win_rate": 0.468,
+        "avg_ret": -0.05,
+        "avg_win": 11.17,
+        "avg_loss": 9.93,
+        "expected_value": -0.05,
+        "sharpe": -0.0,
         "max_drawdown": -100.0,
-        "profit_factor": 1.02,
-        "p_value": 0.8281,
+        "profit_factor": 0.99,
+        "p_value": 0.9258,
         "ic95": [
-          -0.93,
-          1.16
+          -1.12,
+          1.02
         ],
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 1372,
-        "avg_ret": 0.29,
-        "win_rate": 0.392,
-        "target_hits": 234,
+        "samples": 1366,
+        "avg_ret": 0.27,
+        "win_rate": 0.389,
+        "target_hits": 231,
         "stop_hits": 573,
-        "time_exits": 565,
-        "pct_target": 17.1,
-        "pct_stop": 41.8,
-        "pct_time": 41.2
+        "time_exits": 562,
+        "pct_target": 16.9,
+        "pct_stop": 41.9,
+        "pct_time": 41.1
       }
     },
     "🟢 Alta": {
       "count": 1046,
       "h5d": {
-        "samples": 1046,
-        "win_rate": 0.425,
-        "avg_ret": -0.61,
-        "avg_win": 5.0,
-        "avg_loss": 4.77,
-        "expected_value": -0.61,
-        "sharpe": -0.09,
+        "samples": 1030,
+        "win_rate": 0.419,
+        "avg_ret": -0.72,
+        "avg_win": 4.91,
+        "avg_loss": 4.79,
+        "expected_value": -0.72,
+        "sharpe": -0.11,
         "max_drawdown": -100.0,
-        "profit_factor": 0.78,
-        "p_value": 0.0023,
+        "profit_factor": 0.74,
+        "p_value": 0.0004,
         "ic95": [
-          -1.01,
-          -0.22
+          -1.11,
+          -0.32
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 899,
-        "win_rate": 0.413,
-        "avg_ret": -1.19,
-        "avg_win": 6.49,
-        "avg_loss": 6.58,
-        "expected_value": -1.19,
+        "samples": 881,
+        "win_rate": 0.41,
+        "avg_ret": -1.25,
+        "avg_win": 6.51,
+        "avg_loss": 6.63,
+        "expected_value": -1.25,
         "sharpe": -0.14,
         "max_drawdown": -100.0,
-        "profit_factor": 0.69,
+        "profit_factor": 0.68,
         "p_value": 0.0,
         "ic95": [
-          -1.76,
-          -0.62
+          -1.82,
+          -0.67
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 560,
-        "win_rate": 0.461,
-        "avg_ret": 0.21,
-        "avg_win": 10.37,
-        "avg_loss": 8.47,
-        "expected_value": 0.21,
-        "sharpe": 0.02,
+        "samples": 549,
+        "win_rate": 0.455,
+        "avg_ret": 0.1,
+        "avg_win": 10.42,
+        "avg_loss": 8.53,
+        "expected_value": 0.1,
+        "sharpe": 0.01,
         "max_drawdown": -100.0,
-        "profit_factor": 1.05,
-        "p_value": 0.7023,
+        "profit_factor": 1.02,
+        "p_value": 0.86,
         "ic95": [
-          -0.87,
-          1.29
+          -1.0,
+          1.19
         ],
         "significativo_95": false
       },
@@ -1817,66 +1817,66 @@
     "🟠 Baja": {
       "count": 234,
       "h5d": {
-        "samples": 234,
-        "win_rate": 0.444,
-        "avg_ret": -1.67,
-        "avg_win": 4.96,
+        "samples": 233,
+        "win_rate": 0.442,
+        "avg_ret": -1.68,
+        "avg_win": 5.0,
         "avg_loss": 6.97,
-        "expected_value": -1.67,
+        "expected_value": -1.68,
         "sharpe": -0.19,
         "max_drawdown": -99.68,
         "profit_factor": 0.57,
-        "p_value": 0.0048,
+        "p_value": 0.0047,
         "ic95": [
-          -2.82,
+          -2.83,
           -0.52
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 201,
-        "win_rate": 0.368,
-        "avg_ret": -1.86,
-        "avg_win": 7.54,
+        "samples": 200,
+        "win_rate": 0.365,
+        "avg_ret": -1.87,
+        "avg_win": 7.64,
         "avg_loss": 7.33,
-        "expected_value": -1.86,
+        "expected_value": -1.87,
         "sharpe": -0.17,
         "max_drawdown": -99.65,
         "profit_factor": 0.6,
         "p_value": 0.0148,
         "ic95": [
-          -3.34,
+          -3.36,
           -0.37
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 169,
-        "win_rate": 0.302,
-        "avg_ret": -5.46,
-        "avg_win": 5.1,
-        "avg_loss": 10.03,
-        "expected_value": -5.46,
+        "samples": 166,
+        "win_rate": 0.301,
+        "avg_ret": -5.57,
+        "avg_win": 5.15,
+        "avg_loss": 10.19,
+        "expected_value": -5.57,
         "sharpe": -0.48,
         "max_drawdown": -100.0,
         "profit_factor": 0.22,
         "p_value": 0.0,
         "ic95": [
-          -7.21,
-          -3.72
+          -7.34,
+          -3.8
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 190,
-        "avg_ret": -3.42,
-        "win_rate": 0.268,
+        "samples": 189,
+        "avg_ret": -3.45,
+        "win_rate": 0.265,
         "target_hits": 16,
         "stop_hits": 98,
-        "time_exits": 76,
-        "pct_target": 8.4,
-        "pct_stop": 51.6,
-        "pct_time": 40.0
+        "time_exits": 75,
+        "pct_target": 8.5,
+        "pct_stop": 51.9,
+        "pct_time": 39.7
       }
     },
     "🔴 Muy baja": {
@@ -1946,25 +1946,25 @@
     }
   },
   "confidence_quantiles": {
-    "samples": 1753,
+    "samples": 1714,
     "horizonte": "h21d",
     "top_20pct": {
-      "samples": 350,
-      "win_rate": 0.443,
-      "avg_ret": -1.08,
-      "avg_win": 8.44,
-      "avg_loss": 8.66,
-      "expected_value": -1.08,
-      "sharpe": -0.1,
+      "samples": 342,
+      "win_rate": 0.433,
+      "avg_ret": -1.24,
+      "avg_win": 8.43,
+      "avg_loss": 8.62,
+      "expected_value": -1.24,
+      "sharpe": -0.11,
       "max_drawdown": -99.98,
-      "profit_factor": 0.78,
-      "p_value": 0.0763,
+      "profit_factor": 0.75,
+      "p_value": 0.0441,
       "ic95": [
-        -2.28,
-        0.11
+        -2.45,
+        -0.03
       ],
-      "significativo_95": false,
-      "count": 350,
+      "significativo_95": true,
+      "count": 342,
       "horizontes_mezclados": null,
       "confidence_score_range": [
         79.4,
@@ -1972,22 +1972,22 @@
       ]
     },
     "bottom_20pct": {
-      "samples": 350,
-      "win_rate": 0.389,
-      "avg_ret": -2.1,
-      "avg_win": 12.97,
-      "avg_loss": 11.68,
-      "expected_value": -2.1,
+      "samples": 342,
+      "win_rate": 0.383,
+      "avg_ret": -2.22,
+      "avg_win": 13.16,
+      "avg_loss": 11.78,
+      "expected_value": -2.22,
       "sharpe": -0.11,
       "max_drawdown": -100.0,
-      "profit_factor": 0.71,
-      "p_value": 0.0492,
+      "profit_factor": 0.69,
+      "p_value": 0.0414,
       "ic95": [
-        -4.19,
-        -0.01
+        -4.36,
+        -0.09
       ],
       "significativo_95": true,
-      "count": 350,
+      "count": 342,
       "horizontes_mezclados": null,
       "confidence_score_range": [
         30.4,
@@ -1995,22 +1995,22 @@
       ]
     },
     "middle_60pct": {
-      "samples": 1053,
-      "win_rate": 0.472,
-      "avg_ret": 0.28,
-      "avg_win": 10.51,
-      "avg_loss": 8.86,
-      "expected_value": 0.28,
-      "sharpe": 0.02,
+      "samples": 1030,
+      "win_rate": 0.469,
+      "avg_ret": 0.13,
+      "avg_win": 10.46,
+      "avg_loss": 8.99,
+      "expected_value": 0.13,
+      "sharpe": 0.01,
       "max_drawdown": -100.0,
-      "profit_factor": 1.06,
-      "p_value": 0.5384,
+      "profit_factor": 1.03,
+      "p_value": 0.7782,
       "ic95": [
-        -0.61,
-        1.17
+        -0.78,
+        1.04
       ],
       "significativo_95": false,
-      "count": 1053,
+      "count": 1030,
       "horizontes_mezclados": null,
       "confidence_score_range": [
         60.4,
@@ -2019,7 +2019,7 @@
     }
   },
   "confidence_calibration": {
-    "samples": 3180,
+    "samples": 3141,
     "quintiles": [
       {
         "quintil": 1,
@@ -2027,9 +2027,9 @@
           30.4,
           61.4
         ],
-        "count": 636,
-        "win_rate": 0.439,
-        "expected_value": -1.31,
+        "count": 629,
+        "win_rate": 0.434,
+        "expected_value": -1.38,
         "horizontes_mezclados": [
           21,
           10,
@@ -2042,9 +2042,9 @@
           61.4,
           65.4
         ],
-        "count": 636,
-        "win_rate": 0.454,
-        "expected_value": -0.65,
+        "count": 628,
+        "win_rate": 0.459,
+        "expected_value": -0.71,
         "horizontes_mezclados": [
           21,
           10,
@@ -2057,9 +2057,9 @@
           65.4,
           73.4
         ],
-        "count": 636,
-        "win_rate": 0.494,
-        "expected_value": -0.11,
+        "count": 628,
+        "win_rate": 0.471,
+        "expected_value": -0.61,
         "horizontes_mezclados": [
           21,
           10,
@@ -2072,9 +2072,9 @@
           73.4,
           78.4
         ],
-        "count": 636,
+        "count": 628,
         "win_rate": 0.495,
-        "expected_value": 2.25,
+        "expected_value": 2.37,
         "horizontes_mezclados": [
           21,
           10,
@@ -2087,9 +2087,9 @@
           78.4,
           87.4
         ],
-        "count": 636,
-        "win_rate": 0.47,
-        "expected_value": -0.4,
+        "count": 628,
+        "win_rate": 0.449,
+        "expected_value": -0.64,
         "horizontes_mezclados": [
           21,
           10,
@@ -2102,7 +2102,7 @@
   },
   "confidence_calibration_curve": {
     "status": "ok",
-    "samples": 3180,
+    "samples": 3141,
     "rango_confidence_score": [
       30.4,
       87.4
@@ -2110,19 +2110,19 @@
     "curva": [
       {
         "confidence_score": 30.4,
-        "p_ganar_calibrada": 0.103
+        "p_ganar_calibrada": 0.086
       },
       {
         "confidence_score": 36.7,
-        "p_ganar_calibrada": 0.164
+        "p_ganar_calibrada": 0.086
       },
       {
         "confidence_score": 43.1,
-        "p_ganar_calibrada": 0.373
+        "p_ganar_calibrada": 0.365
       },
       {
         "confidence_score": 49.4,
-        "p_ganar_calibrada": 0.381
+        "p_ganar_calibrada": 0.391
       },
       {
         "confidence_score": 55.7,
@@ -2130,92 +2130,92 @@
       },
       {
         "confidence_score": 62.1,
-        "p_ganar_calibrada": 0.465
+        "p_ganar_calibrada": 0.454
       },
       {
         "confidence_score": 68.4,
-        "p_ganar_calibrada": 0.499
+        "p_ganar_calibrada": 0.489
       },
       {
         "confidence_score": 74.7,
-        "p_ganar_calibrada": 0.499
+        "p_ganar_calibrada": 0.489
       },
       {
         "confidence_score": 81.1,
-        "p_ganar_calibrada": 0.499
+        "p_ganar_calibrada": 0.489
       },
       {
         "confidence_score": 87.4,
-        "p_ganar_calibrada": 0.499
+        "p_ganar_calibrada": 0.489
       }
     ],
-    "correlacion_score_crudo_vs_resultado": 0.047,
+    "correlacion_score_crudo_vs_resultado": 0.043,
     "metodo": "isotonic_regression_pava"
   },
   "attribution_by_factor": {
     "fundamental": {
       "count": 2515,
       "h5d": {
-        "samples": 2515,
-        "win_rate": 0.44,
-        "avg_ret": -0.51,
-        "avg_win": 5.48,
-        "avg_loss": 5.21,
-        "expected_value": -0.51,
-        "sharpe": -0.07,
+        "samples": 2476,
+        "win_rate": 0.433,
+        "avg_ret": -0.61,
+        "avg_win": 5.44,
+        "avg_loss": 5.22,
+        "expected_value": -0.61,
+        "sharpe": -0.08,
         "max_drawdown": -100.0,
-        "profit_factor": 0.83,
-        "p_value": 0.0005,
+        "profit_factor": 0.8,
+        "p_value": 0.0,
         "ic95": [
-          -0.79,
-          -0.22
+          -0.89,
+          -0.32
         ],
         "significativo_95": true
       },
       "h10d": {
-        "samples": 2183,
-        "win_rate": 0.402,
-        "avg_ret": -1.62,
-        "avg_win": 6.04,
-        "avg_loss": 6.76,
-        "expected_value": -1.62,
+        "samples": 2144,
+        "win_rate": 0.4,
+        "avg_ret": -1.65,
+        "avg_win": 6.05,
+        "avg_loss": 6.79,
+        "expected_value": -1.65,
         "sharpe": -0.19,
         "max_drawdown": -100.0,
-        "profit_factor": 0.6,
+        "profit_factor": 0.59,
         "p_value": 0.0,
         "ic95": [
-          -1.98,
-          -1.25
+          -2.02,
+          -1.29
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 1327,
-        "win_rate": 0.42,
-        "avg_ret": -1.92,
-        "avg_win": 8.0,
-        "avg_loss": 9.09,
-        "expected_value": -1.92,
-        "sharpe": -0.16,
+        "samples": 1288,
+        "win_rate": 0.412,
+        "avg_ret": -2.15,
+        "avg_win": 7.88,
+        "avg_loss": 9.19,
+        "expected_value": -2.15,
+        "sharpe": -0.18,
         "max_drawdown": -100.0,
-        "profit_factor": 0.64,
+        "profit_factor": 0.6,
         "p_value": 0.0,
         "ic95": [
-          -2.55,
-          -1.28
+          -2.79,
+          -1.51
         ],
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 1930,
-        "avg_ret": -1.0,
-        "win_rate": 0.341,
-        "target_hits": 381,
+        "samples": 1923,
+        "avg_ret": -1.03,
+        "win_rate": 0.339,
+        "target_hits": 378,
         "stop_hits": 997,
-        "time_exits": 552,
+        "time_exits": 548,
         "pct_target": 19.7,
-        "pct_stop": 51.7,
-        "pct_time": 28.6
+        "pct_stop": 51.8,
+        "pct_time": 28.5
       }
     },
     "tecnico": {
@@ -2350,48 +2350,48 @@
     }
   },
   "ranking_top_vs_rest": {
-    "samples": 1753,
+    "samples": 1714,
     "horizonte": "h21d",
     "top_20pct": {
-      "samples": 350,
-      "win_rate": 0.354,
-      "avg_ret": -0.75,
-      "avg_win": 12.25,
-      "avg_loss": 7.89,
-      "expected_value": -0.75,
-      "sharpe": -0.05,
-      "max_drawdown": -99.86,
-      "profit_factor": 0.85,
-      "p_value": 0.318,
+      "samples": 342,
+      "win_rate": 0.348,
+      "avg_ret": -0.86,
+      "avg_win": 12.35,
+      "avg_loss": 7.91,
+      "expected_value": -0.86,
+      "sharpe": -0.06,
+      "max_drawdown": -99.87,
+      "profit_factor": 0.83,
+      "p_value": 0.2604,
       "ic95": [
-        -2.23,
-        0.73
+        -2.37,
+        0.64
       ],
       "significativo_95": false,
-      "count": 350,
+      "count": 342,
       "horizontes_mezclados": null,
       "ranking_range": [
-        59.2,
+        59.3,
         70.9
       ]
     },
     "bottom_20pct": {
-      "samples": 350,
-      "win_rate": 0.477,
-      "avg_ret": 1.33,
-      "avg_win": 16.9,
+      "samples": 342,
+      "win_rate": 0.465,
+      "avg_ret": 1.04,
+      "avg_win": 17.06,
       "avg_loss": 12.87,
-      "expected_value": 1.33,
-      "sharpe": 0.05,
+      "expected_value": 1.04,
+      "sharpe": 0.04,
       "max_drawdown": -99.16,
-      "profit_factor": 1.2,
-      "p_value": 0.3181,
+      "profit_factor": 1.15,
+      "p_value": 0.4425,
       "ic95": [
-        -1.28,
-        3.95
+        -1.62,
+        3.7
       ],
       "significativo_95": false,
-      "count": 350,
+      "count": 342,
       "horizontes_mezclados": null,
       "ranking_range": [
         27.8,
@@ -2399,26 +2399,26 @@
       ]
     },
     "middle_60pct": {
-      "samples": 1053,
-      "win_rate": 0.472,
-      "avg_ret": -0.97,
-      "avg_win": 7.96,
-      "avg_loss": 8.95,
-      "expected_value": -0.97,
-      "sharpe": -0.09,
+      "samples": 1030,
+      "win_rate": 0.47,
+      "avg_ret": -1.08,
+      "avg_win": 7.94,
+      "avg_loss": 9.08,
+      "expected_value": -1.08,
+      "sharpe": -0.1,
       "max_drawdown": -100.0,
-      "profit_factor": 0.79,
-      "p_value": 0.0044,
+      "profit_factor": 0.78,
+      "p_value": 0.0018,
       "ic95": [
-        -1.64,
-        -0.3
+        -1.76,
+        -0.4
       ],
       "significativo_95": true,
-      "count": 1053,
+      "count": 1030,
       "horizontes_mezclados": null,
       "ranking_range": [
         48.4,
-        59.2
+        59.3
       ]
     }
   },
@@ -2570,75 +2570,75 @@
       }
     },
     "SP500": {
-      "samples": 819,
+      "samples": 780,
       "horizonte": "h21d",
       "top_20pct": {
-        "samples": 163,
-        "win_rate": 0.331,
-        "avg_ret": -3.57,
-        "avg_win": 5.71,
-        "avg_loss": 8.16,
-        "expected_value": -3.57,
-        "sharpe": -0.42,
-        "max_drawdown": -99.87,
-        "profit_factor": 0.35,
+        "samples": 156,
+        "win_rate": 0.321,
+        "avg_ret": -3.84,
+        "avg_win": 5.49,
+        "avg_loss": 8.25,
+        "expected_value": -3.84,
+        "sharpe": -0.46,
+        "max_drawdown": -99.85,
+        "profit_factor": 0.31,
         "p_value": 0.0,
         "ic95": [
-          -4.87,
-          -2.26
+          -5.17,
+          -2.51
         ],
         "significativo_95": true,
-        "count": 163,
+        "count": 156,
         "horizontes_mezclados": null,
         "ranking_range": [
-          57.5,
+          57.6,
           67.1
         ]
       },
       "bottom_20pct": {
-        "samples": 163,
-        "win_rate": 0.344,
-        "avg_ret": -5.37,
-        "avg_win": 5.91,
-        "avg_loss": 11.28,
-        "expected_value": -5.37,
-        "sharpe": -0.48,
+        "samples": 156,
+        "win_rate": 0.321,
+        "avg_ret": -5.99,
+        "avg_win": 5.57,
+        "avg_loss": 11.45,
+        "expected_value": -5.99,
+        "sharpe": -0.54,
         "max_drawdown": -100.0,
-        "profit_factor": 0.27,
+        "profit_factor": 0.23,
         "p_value": 0.0,
         "ic95": [
-          -7.1,
-          -3.65
+          -7.74,
+          -4.24
         ],
         "significativo_95": true,
-        "count": 163,
+        "count": 156,
         "horizontes_mezclados": null,
         "ranking_range": [
           41.6,
-          49.8
+          49.9
         ]
       },
       "middle_60pct": {
-        "samples": 493,
-        "win_rate": 0.406,
-        "avg_ret": -3.39,
-        "avg_win": 5.07,
-        "avg_loss": 9.16,
-        "expected_value": -3.39,
-        "sharpe": -0.35,
+        "samples": 468,
+        "win_rate": 0.393,
+        "avg_ret": -3.9,
+        "avg_win": 4.49,
+        "avg_loss": 9.34,
+        "expected_value": -3.9,
+        "sharpe": -0.43,
         "max_drawdown": -100.0,
-        "profit_factor": 0.38,
+        "profit_factor": 0.31,
         "p_value": 0.0,
         "ic95": [
-          -4.24,
-          -2.54
+          -4.74,
+          -3.07
         ],
         "significativo_95": true,
-        "count": 493,
+        "count": 468,
         "horizontes_mezclados": null,
         "ranking_range": [
-          49.8,
-          57.5
+          49.9,
+          57.6
         ]
       }
     }
@@ -2653,62 +2653,62 @@
         "top_ticker_pct": 2.7,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 1386,
-          "win_rate": 0.491,
-          "avg_ret": 0.36,
-          "avg_win": 6.65,
+          "samples": 1370,
+          "win_rate": 0.485,
+          "avg_ret": 0.3,
+          "avg_win": 6.67,
           "avg_loss": 5.71,
-          "expected_value": 0.36,
-          "sharpe": 0.04,
+          "expected_value": 0.3,
+          "sharpe": 0.03,
           "max_drawdown": -100.0,
-          "profit_factor": 1.12,
-          "p_value": 0.123,
+          "profit_factor": 1.1,
+          "p_value": 0.2067,
           "ic95": [
-            -0.1,
-            0.82
+            -0.17,
+            0.76
           ],
           "significativo_95": false
         },
         "h10d": {
-          "samples": 1231,
-          "win_rate": 0.485,
-          "avg_ret": 0.34,
-          "avg_win": 8.41,
-          "avg_loss": 7.25,
-          "expected_value": 0.34,
+          "samples": 1215,
+          "win_rate": 0.486,
+          "avg_ret": 0.35,
+          "avg_win": 8.44,
+          "avg_loss": 7.3,
+          "expected_value": 0.35,
           "sharpe": 0.03,
           "max_drawdown": -100.0,
           "profit_factor": 1.09,
-          "p_value": 0.2917,
+          "p_value": 0.2939,
           "ic95": [
-            -0.29,
-            0.98
+            -0.3,
+            0.99
           ],
           "significativo_95": false
         },
         "h21d": {
-          "samples": 758,
-          "win_rate": 0.504,
-          "avg_ret": 1.5,
-          "avg_win": 12.46,
-          "avg_loss": 9.64,
-          "expected_value": 1.5,
-          "sharpe": 0.08,
+          "samples": 734,
+          "win_rate": 0.499,
+          "avg_ret": 1.36,
+          "avg_win": 12.54,
+          "avg_loss": 9.76,
+          "expected_value": 1.36,
+          "sharpe": 0.07,
           "max_drawdown": -100.0,
-          "profit_factor": 1.31,
-          "p_value": 0.0234,
+          "profit_factor": 1.28,
+          "p_value": 0.0448,
           "ic95": [
-            0.2,
-            2.79
+            0.03,
+            2.69
           ],
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 1058,
-          "avg_ret": 1.69,
-          "win_rate": 0.439,
-          "pct_target": 18.1,
-          "pct_stop": 40.3
+          "samples": 1052,
+          "avg_ret": 1.67,
+          "win_rate": 0.435,
+          "pct_target": 18.0,
+          "pct_stop": 40.5
         }
       },
       "🟠 VENTA PARCIAL": {
@@ -2719,36 +2719,36 @@
         "top_ticker_pct": 25.2,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 138,
-          "win_rate": 0.435,
-          "avg_ret": -1.66,
-          "avg_win": 4.23,
+          "samples": 137,
+          "win_rate": 0.431,
+          "avg_ret": -1.68,
+          "avg_win": 4.26,
           "avg_loss": 6.18,
-          "expected_value": -1.66,
+          "expected_value": -1.68,
           "sharpe": -0.18,
           "max_drawdown": -95.73,
-          "profit_factor": 0.53,
-          "p_value": 0.0381,
+          "profit_factor": 0.52,
+          "p_value": 0.0363,
           "ic95": [
-            -3.21,
-            -0.1
+            -3.25,
+            -0.11
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 126,
-          "win_rate": 0.31,
-          "avg_ret": -2.37,
+          "samples": 124,
+          "win_rate": 0.315,
+          "avg_ret": -2.38,
           "avg_win": 5.11,
-          "avg_loss": 5.72,
-          "expected_value": -2.37,
+          "avg_loss": 5.82,
+          "expected_value": -2.38,
           "sharpe": -0.27,
-          "max_drawdown": -96.96,
+          "max_drawdown": -96.95,
           "profit_factor": 0.4,
-          "p_value": 0.0034,
+          "p_value": 0.0038,
           "ic95": [
-            -3.93,
-            -0.81
+            -3.97,
+            -0.79
           ],
           "significativo_95": true
         },
@@ -2785,19 +2785,19 @@
         "top_ticker_pct": 26.8,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 56,
-          "win_rate": 0.482,
-          "avg_ret": -0.69,
-          "avg_win": 6.04,
+          "samples": 55,
+          "win_rate": 0.473,
+          "avg_ret": -0.88,
+          "avg_win": 5.92,
           "avg_loss": 6.97,
-          "expected_value": -0.69,
-          "sharpe": -0.08,
+          "expected_value": -0.88,
+          "sharpe": -0.1,
           "max_drawdown": -82.28,
-          "profit_factor": 0.81,
-          "p_value": 0.5608,
+          "profit_factor": 0.76,
+          "p_value": 0.4665,
           "ic95": [
-            -3.05,
-            1.66
+            -3.25,
+            1.5
           ],
           "significativo_95": false
         },
@@ -2851,53 +2851,53 @@
         "top_ticker_pct": 5.1,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 296,
-          "win_rate": 0.51,
-          "avg_ret": 0.84,
-          "avg_win": 6.83,
-          "avg_loss": 5.4,
-          "expected_value": 0.84,
-          "sharpe": 0.11,
+          "samples": 292,
+          "win_rate": 0.507,
+          "avg_ret": 0.79,
+          "avg_win": 6.81,
+          "avg_loss": 5.41,
+          "expected_value": 0.79,
+          "sharpe": 0.1,
           "max_drawdown": -97.31,
-          "profit_factor": 1.32,
-          "p_value": 0.0628,
+          "profit_factor": 1.3,
+          "p_value": 0.0843,
           "ic95": [
-            -0.04,
-            1.73
+            -0.11,
+            1.68
           ],
           "significativo_95": false
         },
         "h10d": {
-          "samples": 235,
+          "samples": 233,
           "win_rate": 0.481,
-          "avg_ret": -0.42,
-          "avg_win": 6.71,
-          "avg_loss": 7.02,
-          "expected_value": -0.42,
+          "avg_ret": -0.37,
+          "avg_win": 6.74,
+          "avg_loss": 6.95,
+          "expected_value": -0.37,
           "sharpe": -0.04,
           "max_drawdown": -99.52,
-          "profit_factor": 0.89,
-          "p_value": 0.5014,
+          "profit_factor": 0.9,
+          "p_value": 0.5537,
           "ic95": [
-            -1.64,
-            0.8
+            -1.59,
+            0.85
           ],
           "significativo_95": false
         },
         "h21d": {
-          "samples": 130,
-          "win_rate": 0.377,
-          "avg_ret": -3.13,
-          "avg_win": 8.47,
+          "samples": 129,
+          "win_rate": 0.372,
+          "avg_ret": -3.39,
+          "avg_win": 8.01,
           "avg_loss": 10.14,
-          "expected_value": -3.13,
-          "sharpe": -0.24,
+          "expected_value": -3.39,
+          "sharpe": -0.27,
           "max_drawdown": -99.88,
-          "profit_factor": 0.51,
-          "p_value": 0.0069,
+          "profit_factor": 0.47,
+          "p_value": 0.0029,
           "ic95": [
-            -5.37,
-            -0.88
+            -5.59,
+            -1.19
           ],
           "significativo_95": true
         },
@@ -2985,36 +2985,36 @@
         "top_ticker_pct": 9.6,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 178,
-          "win_rate": 0.354,
-          "avg_ret": -1.67,
-          "avg_win": 5.4,
+          "samples": 176,
+          "win_rate": 0.347,
+          "avg_ret": -1.8,
+          "avg_win": 5.26,
           "avg_loss": 5.54,
-          "expected_value": -1.67,
-          "sharpe": -0.24,
+          "expected_value": -1.8,
+          "sharpe": -0.26,
           "max_drawdown": -99.06,
-          "profit_factor": 0.53,
-          "p_value": 0.0015,
+          "profit_factor": 0.5,
+          "p_value": 0.0006,
           "ic95": [
-            -2.69,
-            -0.65
+            -2.81,
+            -0.78
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 150,
-          "win_rate": 0.347,
-          "avg_ret": -2.04,
-          "avg_win": 8.48,
-          "avg_loss": 7.63,
-          "expected_value": -2.04,
+          "samples": 147,
+          "win_rate": 0.34,
+          "avg_ret": -2.11,
+          "avg_win": 8.7,
+          "avg_loss": 7.68,
+          "expected_value": -2.11,
           "sharpe": -0.19,
           "max_drawdown": -99.78,
-          "profit_factor": 0.59,
-          "p_value": 0.0253,
+          "profit_factor": 0.58,
+          "p_value": 0.0236,
           "ic95": [
-            -3.82,
-            -0.26
+            -3.92,
+            -0.29
           ],
           "significativo_95": true
         },
@@ -3051,53 +3051,53 @@
         "top_ticker_pct": 4.0,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 834,
-          "win_rate": 0.454,
-          "avg_ret": -0.11,
-          "avg_win": 4.95,
-          "avg_loss": 4.32,
-          "expected_value": -0.11,
-          "sharpe": -0.02,
+          "samples": 820,
+          "win_rate": 0.449,
+          "avg_ret": -0.2,
+          "avg_win": 4.88,
+          "avg_loss": 4.34,
+          "expected_value": -0.2,
+          "sharpe": -0.03,
           "max_drawdown": -99.64,
-          "profit_factor": 0.96,
-          "p_value": 0.6282,
+          "profit_factor": 0.92,
+          "p_value": 0.3528,
           "ic95": [
-            -0.53,
-            0.32
+            -0.63,
+            0.23
           ],
           "significativo_95": false
         },
         "h10d": {
-          "samples": 717,
-          "win_rate": 0.441,
-          "avg_ret": -0.61,
-          "avg_win": 6.18,
-          "avg_loss": 5.96,
-          "expected_value": -0.61,
+          "samples": 703,
+          "win_rate": 0.438,
+          "avg_ret": -0.66,
+          "avg_win": 6.17,
+          "avg_loss": 5.99,
+          "expected_value": -0.66,
           "sharpe": -0.08,
           "max_drawdown": -99.99,
-          "profit_factor": 0.82,
-          "p_value": 0.0421,
+          "profit_factor": 0.8,
+          "p_value": 0.0285,
           "ic95": [
-            -1.19,
-            -0.02
+            -1.25,
+            -0.07
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 428,
-          "win_rate": 0.479,
-          "avg_ret": 0.14,
-          "avg_win": 9.31,
-          "avg_loss": 8.29,
-          "expected_value": 0.14,
-          "sharpe": 0.01,
+          "samples": 417,
+          "win_rate": 0.472,
+          "avg_ret": -0.01,
+          "avg_win": 9.33,
+          "avg_loss": 8.37,
+          "expected_value": -0.01,
+          "sharpe": -0.0,
           "max_drawdown": -99.91,
-          "profit_factor": 1.03,
-          "p_value": 0.7997,
+          "profit_factor": 1.0,
+          "p_value": 0.9883,
           "ic95": [
-            -0.95,
-            1.23
+            -1.12,
+            1.1
           ],
           "significativo_95": false
         },
@@ -3200,19 +3200,19 @@
           "significativo_95": true
         },
         "h10d": {
-          "samples": 5,
+          "samples": 4,
           "win_rate": 0.0,
           "avg_ret": -4.93,
           "avg_win": 0.0,
           "avg_loss": 4.93,
           "expected_value": -4.93,
-          "sharpe": -3.33,
-          "max_drawdown": -15.91,
+          "sharpe": -2.98,
+          "max_drawdown": -11.57,
           "profit_factor": 0.0,
-          "p_value": 0.0026,
+          "p_value": 0.0141,
           "ic95": [
-            -6.77,
-            -3.09
+            -7.57,
+            -2.3
           ],
           "significativo_95": true
         },
@@ -3235,62 +3235,62 @@
         "top_ticker_pct": 19.1,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 89,
-          "win_rate": 0.382,
-          "avg_ret": -3.55,
-          "avg_win": 2.17,
+          "samples": 88,
+          "win_rate": 0.375,
+          "avg_ret": -3.6,
+          "avg_win": 2.23,
           "avg_loss": 7.1,
-          "expected_value": -3.55,
-          "sharpe": -0.37,
+          "expected_value": -3.6,
+          "sharpe": -0.38,
           "max_drawdown": -95.87,
           "profit_factor": 0.19,
           "p_value": 0.0007,
           "ic95": [
-            -5.56,
-            -1.55
+            -5.62,
+            -1.58
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 79,
-          "win_rate": 0.266,
-          "avg_ret": -4.63,
-          "avg_win": 1.39,
+          "samples": 78,
+          "win_rate": 0.256,
+          "avg_ret": -4.69,
+          "avg_win": 1.45,
           "avg_loss": 6.81,
-          "expected_value": -4.63,
+          "expected_value": -4.69,
           "sharpe": -0.53,
           "max_drawdown": -97.11,
           "profit_factor": 0.07,
           "p_value": 0.0,
           "ic95": [
-            -6.6,
-            -2.66
+            -6.69,
+            -2.7
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 62,
-          "win_rate": 0.242,
-          "avg_ret": -6.83,
-          "avg_win": 2.65,
-          "avg_loss": 9.86,
-          "expected_value": -6.83,
-          "sharpe": -0.68,
-          "max_drawdown": -98.56,
-          "profit_factor": 0.09,
+          "samples": 59,
+          "win_rate": 0.237,
+          "avg_ret": -7.2,
+          "avg_win": 2.66,
+          "avg_loss": 10.27,
+          "expected_value": -7.2,
+          "sharpe": -0.71,
+          "max_drawdown": -98.55,
+          "profit_factor": 0.08,
           "p_value": 0.0,
           "ic95": [
-            -9.37,
-            -4.29
+            -9.84,
+            -4.56
           ],
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 78,
-          "avg_ret": -3.24,
-          "win_rate": 0.205,
-          "pct_target": 16.7,
-          "pct_stop": 74.4
+          "samples": 77,
+          "avg_ret": -3.32,
+          "win_rate": 0.195,
+          "pct_target": 16.9,
+          "pct_stop": 75.3
         }
       },
       "⭐ COMPRA FUERTE": {
@@ -3753,66 +3753,66 @@
     "RISK_OFF": {
       "count": 2015,
       "h5d": {
-        "samples": 2014,
-        "win_rate": 0.47,
-        "avg_ret": 0.42,
-        "avg_win": 6.29,
-        "avg_loss": 4.8,
-        "expected_value": 0.42,
-        "sharpe": 0.05,
+        "samples": 1975,
+        "win_rate": 0.462,
+        "avg_ret": 0.31,
+        "avg_win": 6.28,
+        "avg_loss": 4.81,
+        "expected_value": 0.31,
+        "sharpe": 0.04,
         "max_drawdown": -100.0,
-        "profit_factor": 1.16,
-        "p_value": 0.0152,
+        "profit_factor": 1.12,
+        "p_value": 0.0719,
         "ic95": [
-          0.08,
-          0.75
+          -0.03,
+          0.65
         ],
-        "significativo_95": true
+        "significativo_95": false
       },
       "h10d": {
-        "samples": 1594,
-        "win_rate": 0.472,
+        "samples": 1555,
+        "win_rate": 0.471,
         "avg_ret": 0.51,
-        "avg_win": 7.61,
-        "avg_loss": 5.84,
+        "avg_win": 7.67,
+        "avg_loss": 5.88,
         "expected_value": 0.51,
         "sharpe": 0.05,
         "max_drawdown": -100.0,
         "profit_factor": 1.16,
-        "p_value": 0.0382,
+        "p_value": 0.0408,
         "ic95": [
-          0.03,
-          0.99
+          0.02,
+          1.0
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 901,
-        "win_rate": 0.453,
-        "avg_ret": 0.06,
-        "avg_win": 9.83,
-        "avg_loss": 8.02,
-        "expected_value": 0.06,
-        "sharpe": 0.0,
+        "samples": 862,
+        "win_rate": 0.443,
+        "avg_ret": -0.2,
+        "avg_win": 9.78,
+        "avg_loss": 8.15,
+        "expected_value": -0.2,
+        "sharpe": -0.02,
         "max_drawdown": -100.0,
-        "profit_factor": 1.01,
-        "p_value": 0.8827,
+        "profit_factor": 0.96,
+        "p_value": 0.6442,
         "ic95": [
-          -0.78,
-          0.9
+          -1.07,
+          0.66
         ],
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 1350,
-        "avg_ret": 0.08,
-        "win_rate": 0.361,
-        "target_hits": 213,
+        "samples": 1343,
+        "avg_ret": 0.05,
+        "win_rate": 0.357,
+        "target_hits": 210,
         "stop_hits": 644,
-        "time_exits": 493,
-        "pct_target": 15.8,
-        "pct_stop": 47.7,
-        "pct_time": 36.5
+        "time_exits": 489,
+        "pct_target": 15.6,
+        "pct_stop": 48.0,
+        "pct_time": 36.4
       }
     }
   },
@@ -4155,62 +4155,62 @@
         "top_ticker_pct": 1.6,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 1527,
-          "win_rate": 0.454,
-          "avg_ret": 0.19,
-          "avg_win": 6.24,
-          "avg_loss": 4.84,
-          "expected_value": 0.19,
-          "sharpe": 0.02,
+          "samples": 1497,
+          "win_rate": 0.445,
+          "avg_ret": 0.08,
+          "avg_win": 6.23,
+          "avg_loss": 4.85,
+          "expected_value": 0.08,
+          "sharpe": 0.01,
           "max_drawdown": -100.0,
-          "profit_factor": 1.07,
-          "p_value": 0.3328,
+          "profit_factor": 1.03,
+          "p_value": 0.687,
           "ic95": [
-            -0.2,
-            0.58
+            -0.31,
+            0.47
           ],
           "significativo_95": false
         },
         "h10d": {
-          "samples": 1250,
-          "win_rate": 0.481,
-          "avg_ret": 0.46,
-          "avg_win": 7.56,
-          "avg_loss": 6.1,
-          "expected_value": 0.46,
+          "samples": 1220,
+          "win_rate": 0.48,
+          "avg_ret": 0.45,
+          "avg_win": 7.59,
+          "avg_loss": 6.15,
+          "expected_value": 0.45,
           "sharpe": 0.05,
           "max_drawdown": -99.99,
-          "profit_factor": 1.15,
-          "p_value": 0.091,
+          "profit_factor": 1.14,
+          "p_value": 0.108,
           "ic95": [
-            -0.07,
+            -0.1,
             1.0
           ],
           "significativo_95": false
         },
         "h21d": {
-          "samples": 717,
-          "win_rate": 0.464,
-          "avg_ret": 0.17,
-          "avg_win": 9.55,
-          "avg_loss": 7.97,
-          "expected_value": 0.17,
-          "sharpe": 0.01,
+          "samples": 682,
+          "win_rate": 0.453,
+          "avg_ret": -0.12,
+          "avg_win": 9.51,
+          "avg_loss": 8.1,
+          "expected_value": -0.12,
+          "sharpe": -0.01,
           "max_drawdown": -100.0,
-          "profit_factor": 1.04,
-          "p_value": 0.7067,
+          "profit_factor": 0.97,
+          "p_value": 0.7959,
           "ic95": [
-            -0.7,
-            1.04
+            -1.01,
+            0.78
           ],
           "significativo_95": false
         },
         "stop_target": {
-          "samples": 1071,
-          "avg_ret": 0.18,
-          "win_rate": 0.386,
-          "pct_target": 16.4,
-          "pct_stop": 44.4
+          "samples": 1065,
+          "avg_ret": 0.15,
+          "win_rate": 0.382,
+          "pct_target": 16.2,
+          "pct_stop": 44.6
         }
       },
       "🟠 VENTA PARCIAL": {
@@ -4221,62 +4221,62 @@
         "top_ticker_pct": 11.9,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 184,
-          "win_rate": 0.413,
-          "avg_ret": -1.35,
-          "avg_win": 3.23,
+          "samples": 182,
+          "win_rate": 0.407,
+          "avg_ret": -1.38,
+          "avg_win": 3.29,
           "avg_loss": 4.57,
-          "expected_value": -1.35,
-          "sharpe": -0.23,
+          "expected_value": -1.38,
+          "sharpe": -0.24,
           "max_drawdown": -95.99,
-          "profit_factor": 0.5,
-          "p_value": 0.002,
+          "profit_factor": 0.49,
+          "p_value": 0.0018,
           "ic95": [
-            -2.19,
-            -0.5
+            -2.23,
+            -0.52
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 160,
-          "win_rate": 0.306,
+          "samples": 156,
+          "win_rate": 0.308,
           "avg_ret": -2.0,
-          "avg_win": 3.29,
-          "avg_loss": 4.34,
+          "avg_win": 3.35,
+          "avg_loss": 4.38,
           "expected_value": -2.0,
-          "sharpe": -0.36,
-          "max_drawdown": -97.07,
-          "profit_factor": 0.33,
+          "sharpe": -0.35,
+          "max_drawdown": -96.82,
+          "profit_factor": 0.34,
           "p_value": 0.0,
           "ic95": [
-            -2.87,
-            -1.13
+            -2.9,
+            -1.11
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 113,
-          "win_rate": 0.372,
-          "avg_ret": -3.84,
+          "samples": 110,
+          "win_rate": 0.373,
+          "avg_ret": -3.95,
           "avg_win": 2.48,
-          "avg_loss": 7.57,
-          "expected_value": -3.84,
-          "sharpe": -0.54,
-          "max_drawdown": -99.33,
+          "avg_loss": 7.77,
+          "expected_value": -3.95,
+          "sharpe": -0.55,
+          "max_drawdown": -99.34,
           "profit_factor": 0.19,
           "p_value": 0.0,
           "ic95": [
-            -5.16,
-            -2.51
+            -5.3,
+            -2.6
           ],
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 148,
-          "avg_ret": -2.75,
-          "win_rate": 0.182,
-          "pct_target": 10.1,
-          "pct_stop": 72.3
+          "samples": 147,
+          "avg_ret": -2.79,
+          "win_rate": 0.177,
+          "pct_target": 10.2,
+          "pct_stop": 72.8
         }
       },
       "🟢 COMPRA": {
@@ -4287,53 +4287,53 @@
         "top_ticker_pct": 6.5,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 275,
-          "win_rate": 0.578,
-          "avg_ret": 2.96,
-          "avg_win": 7.97,
-          "avg_loss": 3.91,
-          "expected_value": 2.96,
-          "sharpe": 0.39,
+          "samples": 269,
+          "win_rate": 0.572,
+          "avg_ret": 2.88,
+          "avg_win": 7.95,
+          "avg_loss": 3.92,
+          "expected_value": 2.88,
+          "sharpe": 0.38,
           "max_drawdown": -73.34,
-          "profit_factor": 2.79,
+          "profit_factor": 2.72,
           "p_value": 0.0,
           "ic95": [
-            2.07,
-            3.85
+            1.97,
+            3.78
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 170,
-          "win_rate": 0.565,
-          "avg_ret": 3.6,
-          "avg_win": 9.98,
-          "avg_loss": 4.67,
-          "expected_value": 3.6,
-          "sharpe": 0.31,
+          "samples": 165,
+          "win_rate": 0.564,
+          "avg_ret": 3.76,
+          "avg_win": 10.2,
+          "avg_loss": 4.55,
+          "expected_value": 3.76,
+          "sharpe": 0.32,
           "max_drawdown": -60.2,
-          "profit_factor": 2.77,
+          "profit_factor": 2.89,
           "p_value": 0.0001,
           "ic95": [
-            1.86,
-            5.35
+            1.98,
+            5.54
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 62,
-          "win_rate": 0.516,
-          "avg_ret": 8.14,
-          "avg_win": 21.29,
+          "samples": 61,
+          "win_rate": 0.508,
+          "avg_ret": 7.77,
+          "avg_win": 20.99,
           "avg_loss": 5.88,
-          "expected_value": 8.14,
-          "sharpe": 0.37,
+          "expected_value": 7.77,
+          "sharpe": 0.36,
           "max_drawdown": -31.44,
-          "profit_factor": 3.86,
-          "p_value": 0.0048,
+          "profit_factor": 3.69,
+          "p_value": 0.0074,
           "ic95": [
-            2.62,
-            13.66
+            2.21,
+            13.34
           ],
           "significativo_95": true
         },
@@ -4353,19 +4353,19 @@
         "top_ticker_pct": 31.8,
         "concentracion_alta": true,
         "h5d": {
-          "samples": 22,
-          "win_rate": 0.864,
-          "avg_ret": 4.98,
-          "avg_win": 6.16,
+          "samples": 21,
+          "win_rate": 0.857,
+          "avg_ret": 4.78,
+          "avg_win": 5.99,
           "avg_loss": 2.47,
-          "expected_value": 4.98,
-          "sharpe": 0.75,
+          "expected_value": 4.78,
+          "sharpe": 0.71,
           "max_drawdown": -6.58,
-          "profit_factor": 15.77,
-          "p_value": 0.0024,
+          "profit_factor": 14.52,
+          "p_value": 0.0046,
           "ic95": [
-            2.05,
-            7.92
+            1.72,
+            7.83
           ],
           "significativo_95": true
         },
@@ -4489,62 +4489,62 @@
         "top_ticker_pct": 2.2,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 1713,
-          "win_rate": 0.485,
-          "avg_ret": 0.09,
-          "avg_win": 6.29,
+          "samples": 1691,
+          "win_rate": 0.478,
+          "avg_ret": 0.02,
+          "avg_win": 6.3,
           "avg_loss": 5.73,
-          "expected_value": 0.09,
-          "sharpe": 0.01,
+          "expected_value": 0.02,
+          "sharpe": 0.0,
           "max_drawdown": -100.0,
-          "profit_factor": 1.03,
-          "p_value": 0.6506,
+          "profit_factor": 1.01,
+          "p_value": 0.9182,
           "ic95": [
-            -0.31,
-            0.5
+            -0.39,
+            0.43
           ],
           "significativo_95": false
         },
         "h10d": {
-          "samples": 1511,
+          "samples": 1492,
           "win_rate": 0.465,
           "avg_ret": -0.25,
-          "avg_win": 7.53,
-          "avg_loss": 7.0,
+          "avg_win": 7.55,
+          "avg_loss": 7.03,
           "expected_value": -0.25,
           "sharpe": -0.02,
           "max_drawdown": -100.0,
           "profit_factor": 0.93,
-          "p_value": 0.3601,
+          "p_value": 0.3729,
           "ic95": [
             -0.79,
-            0.29
+            0.3
           ],
           "significativo_95": false
         },
         "h21d": {
-          "samples": 934,
-          "win_rate": 0.5,
-          "avg_ret": 0.74,
-          "avg_win": 11.14,
-          "avg_loss": 9.67,
-          "expected_value": 0.74,
-          "sharpe": 0.04,
+          "samples": 910,
+          "win_rate": 0.495,
+          "avg_ret": 0.57,
+          "avg_win": 11.11,
+          "avg_loss": 9.74,
+          "expected_value": 0.57,
+          "sharpe": 0.03,
           "max_drawdown": -100.0,
-          "profit_factor": 1.15,
-          "p_value": 0.1878,
+          "profit_factor": 1.12,
+          "p_value": 0.317,
           "ic95": [
-            -0.36,
-            1.83
+            -0.55,
+            1.69
           ],
           "significativo_95": false
         },
         "stop_target": {
-          "samples": 1282,
-          "avg_ret": 0.72,
-          "win_rate": 0.406,
-          "pct_target": 17.6,
-          "pct_stop": 42.9
+          "samples": 1276,
+          "avg_ret": 0.69,
+          "win_rate": 0.404,
+          "pct_target": 17.4,
+          "pct_stop": 43.1
         }
       },
       "V1↑/V2↓ buen activo, mal timing": {
@@ -4572,36 +4572,36 @@
           "significativo_95": true
         },
         "h10d": {
-          "samples": 19,
-          "win_rate": 0.211,
-          "avg_ret": -9.61,
+          "samples": 18,
+          "win_rate": 0.222,
+          "avg_ret": -10.05,
           "avg_win": 3.95,
-          "avg_loss": 13.23,
-          "expected_value": -9.61,
-          "sharpe": -0.69,
+          "avg_loss": 14.05,
+          "expected_value": -10.05,
+          "sharpe": -0.71,
           "max_drawdown": -87.72,
           "profit_factor": 0.08,
-          "p_value": 0.0086,
+          "p_value": 0.0092,
           "ic95": [
-            -16.29,
-            -2.94
+            -17.06,
+            -3.04
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 13,
+          "samples": 12,
           "win_rate": 0.0,
-          "avg_ret": -16.48,
+          "avg_ret": -17.7,
           "avg_win": 0.0,
-          "avg_loss": 16.48,
-          "expected_value": -16.48,
-          "sharpe": -1.18,
-          "max_drawdown": -90.42,
+          "avg_loss": 17.7,
+          "expected_value": -17.7,
+          "sharpe": -1.27,
+          "max_drawdown": -90.24,
           "profit_factor": 0.0,
-          "p_value": 0.0016,
+          "p_value": 0.0014,
           "ic95": [
-            -24.95,
-            -8.0
+            -26.54,
+            -8.85
           ],
           "significativo_95": true
         },
@@ -4689,53 +4689,53 @@
         "top_ticker_pct": 3.7,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 971,
-          "win_rate": 0.436,
-          "avg_ret": -0.4,
-          "avg_win": 5.06,
-          "avg_loss": 4.61,
-          "expected_value": -0.4,
-          "sharpe": -0.06,
-          "max_drawdown": -99.99,
-          "profit_factor": 0.85,
-          "p_value": 0.0551,
-          "ic95": [
-            -0.8,
-            0.01
-          ],
-          "significativo_95": false
-        },
-        "h10d": {
-          "samples": 826,
-          "win_rate": 0.431,
-          "avg_ret": -0.69,
-          "avg_win": 6.57,
-          "avg_loss": 6.18,
-          "expected_value": -0.69,
+          "samples": 955,
+          "win_rate": 0.429,
+          "avg_ret": -0.51,
+          "avg_win": 4.98,
+          "avg_loss": 4.63,
+          "expected_value": -0.51,
           "sharpe": -0.08,
-          "max_drawdown": -100.0,
+          "max_drawdown": -99.99,
           "profit_factor": 0.81,
-          "p_value": 0.0222,
+          "p_value": 0.0149,
           "ic95": [
-            -1.27,
+            -0.92,
             -0.1
           ],
           "significativo_95": true
         },
-        "h21d": {
-          "samples": 504,
-          "win_rate": 0.476,
-          "avg_ret": 0.42,
-          "avg_win": 10.04,
-          "avg_loss": 8.33,
-          "expected_value": 0.42,
-          "sharpe": 0.03,
-          "max_drawdown": -99.98,
-          "profit_factor": 1.1,
-          "p_value": 0.4595,
+        "h10d": {
+          "samples": 809,
+          "win_rate": 0.428,
+          "avg_ret": -0.74,
+          "avg_win": 6.59,
+          "avg_loss": 6.23,
+          "expected_value": -0.74,
+          "sharpe": -0.09,
+          "max_drawdown": -100.0,
+          "profit_factor": 0.79,
+          "p_value": 0.0145,
           "ic95": [
-            -0.7,
-            1.54
+            -1.34,
+            -0.15
+          ],
+          "significativo_95": true
+        },
+        "h21d": {
+          "samples": 493,
+          "win_rate": 0.471,
+          "avg_ret": 0.3,
+          "avg_win": 10.09,
+          "avg_loss": 8.4,
+          "expected_value": 0.3,
+          "sharpe": 0.02,
+          "max_drawdown": -99.98,
+          "profit_factor": 1.07,
+          "p_value": 0.6026,
+          "ic95": [
+            -0.84,
+            1.44
           ],
           "significativo_95": false
         },
@@ -4838,19 +4838,19 @@
           "significativo_95": false
         },
         "h10d": {
-          "samples": 9,
-          "win_rate": 0.444,
-          "avg_ret": -2.46,
+          "samples": 8,
+          "win_rate": 0.5,
+          "avg_ret": -1.87,
           "avg_win": 1.61,
-          "avg_loss": 5.71,
-          "expected_value": -2.46,
-          "sharpe": -0.56,
-          "max_drawdown": -25.66,
-          "profit_factor": 0.23,
-          "p_value": 0.1513,
+          "avg_loss": 5.35,
+          "expected_value": -1.87,
+          "sharpe": -0.43,
+          "max_drawdown": -19.9,
+          "profit_factor": 0.3,
+          "p_value": 0.2881,
           "ic95": [
-            -5.83,
-            0.91
+            -5.46,
+            1.73
           ],
           "significativo_95": false
         },
@@ -4873,62 +4873,62 @@
         "top_ticker_pct": 20.0,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 85,
-          "win_rate": 0.4,
-          "avg_ret": -2.92,
-          "avg_win": 2.17,
+          "samples": 84,
+          "win_rate": 0.393,
+          "avg_ret": -2.96,
+          "avg_win": 2.23,
           "avg_loss": 6.32,
-          "expected_value": -2.92,
-          "sharpe": -0.32,
+          "expected_value": -2.96,
+          "sharpe": -0.33,
           "max_drawdown": -91.07,
           "profit_factor": 0.23,
           "p_value": 0.0039,
           "ic95": [
-            -4.87,
-            -0.97
+            -4.93,
+            -0.99
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 75,
-          "win_rate": 0.28,
-          "avg_ret": -3.69,
-          "avg_win": 1.39,
+          "samples": 74,
+          "win_rate": 0.27,
+          "avg_ret": -3.75,
+          "avg_win": 1.45,
           "avg_loss": 5.67,
-          "expected_value": -3.69,
-          "sharpe": -0.47,
+          "expected_value": -3.75,
+          "sharpe": -0.48,
           "max_drawdown": -91.98,
-          "profit_factor": 0.1,
+          "profit_factor": 0.09,
           "p_value": 0.0001,
           "ic95": [
-            -5.49,
-            -1.9
+            -5.57,
+            -1.93
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 61,
-          "win_rate": 0.246,
-          "avg_ret": -6.7,
-          "avg_win": 2.65,
-          "avg_loss": 9.76,
-          "expected_value": -6.7,
-          "sharpe": -0.67,
+          "samples": 58,
+          "win_rate": 0.241,
+          "avg_ret": -7.07,
+          "avg_win": 2.66,
+          "avg_loss": 10.17,
+          "expected_value": -7.07,
+          "sharpe": -0.7,
           "max_drawdown": -98.3,
-          "profit_factor": 0.09,
+          "profit_factor": 0.08,
           "p_value": 0.0,
           "ic95": [
-            -9.26,
-            -4.15
+            -9.73,
+            -4.42
           ],
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 77,
-          "avg_ret": -3.23,
-          "win_rate": 0.208,
-          "pct_target": 16.9,
-          "pct_stop": 72.7
+          "samples": 76,
+          "avg_ret": -3.31,
+          "win_rate": 0.197,
+          "pct_target": 17.1,
+          "pct_stop": 73.7
         }
       },
       "V1↓/V2↑ activo débil, buen entry": {
@@ -5144,53 +5144,53 @@
           "top_ticker_pct": 5.8,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 650,
-            "win_rate": 0.462,
-            "avg_ret": -0.76,
-            "avg_win": 5.05,
+            "samples": 634,
+            "win_rate": 0.448,
+            "avg_ret": -0.93,
+            "avg_win": 5.01,
             "avg_loss": 5.75,
-            "expected_value": -0.76,
-            "sharpe": -0.1,
+            "expected_value": -0.93,
+            "sharpe": -0.13,
             "max_drawdown": -99.99,
-            "profit_factor": 0.75,
-            "p_value": 0.0085,
+            "profit_factor": 0.71,
+            "p_value": 0.0016,
             "ic95": [
-              -1.33,
-              -0.2
+              -1.5,
+              -0.35
             ],
             "significativo_95": true
           },
           "h10d": {
-            "samples": 574,
-            "win_rate": 0.401,
-            "avg_ret": -2.21,
+            "samples": 558,
+            "win_rate": 0.4,
+            "avg_ret": -2.27,
             "avg_win": 5.32,
-            "avg_loss": 7.24,
-            "expected_value": -2.21,
-            "sharpe": -0.27,
+            "avg_loss": 7.33,
+            "expected_value": -2.27,
+            "sharpe": -0.28,
             "max_drawdown": -100.0,
-            "profit_factor": 0.49,
+            "profit_factor": 0.48,
             "p_value": 0.0,
             "ic95": [
-              -2.88,
-              -1.54
+              -2.96,
+              -1.59
             ],
             "significativo_95": true
           },
           "h21d": {
-            "samples": 337,
-            "win_rate": 0.374,
-            "avg_ret": -4.49,
-            "avg_win": 6.27,
-            "avg_loss": 10.91,
-            "expected_value": -4.49,
-            "sharpe": -0.41,
+            "samples": 313,
+            "win_rate": 0.351,
+            "avg_ret": -5.27,
+            "avg_win": 5.64,
+            "avg_loss": 11.18,
+            "expected_value": -5.27,
+            "sharpe": -0.5,
             "max_drawdown": -100.0,
-            "profit_factor": 0.34,
+            "profit_factor": 0.27,
             "p_value": 0.0,
             "ic95": [
-              -5.66,
-              -3.31
+              -6.44,
+              -4.09
             ],
             "significativo_95": true
           }
@@ -5382,36 +5382,36 @@
           "top_ticker_pct": 38.9,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 90,
-            "win_rate": 0.478,
-            "avg_ret": -0.42,
-            "avg_win": 2.6,
+            "samples": 89,
+            "win_rate": 0.472,
+            "avg_ret": -0.44,
+            "avg_win": 2.61,
             "avg_loss": 3.17,
-            "expected_value": -0.42,
-            "sharpe": -0.13,
+            "expected_value": -0.44,
+            "sharpe": -0.14,
             "max_drawdown": -58.76,
-            "profit_factor": 0.75,
-            "p_value": 0.227,
+            "profit_factor": 0.73,
+            "p_value": 0.201,
             "ic95": [
-              -1.09,
-              0.26
+              -1.13,
+              0.24
             ],
             "significativo_95": false
           },
           "h10d": {
-            "samples": 81,
-            "win_rate": 0.296,
-            "avg_ret": -1.2,
+            "samples": 79,
+            "win_rate": 0.304,
+            "avg_ret": -1.19,
             "avg_win": 2.96,
-            "avg_loss": 2.95,
-            "expected_value": -1.2,
-            "sharpe": -0.33,
-            "max_drawdown": -68.1,
-            "profit_factor": 0.42,
-            "p_value": 0.0043,
+            "avg_loss": 3.0,
+            "expected_value": -1.19,
+            "sharpe": -0.32,
+            "max_drawdown": -67.03,
+            "profit_factor": 0.43,
+            "p_value": 0.0057,
             "ic95": [
-              -2.01,
-              -0.39
+              -2.02,
+              -0.36
             ],
             "significativo_95": true
           },
@@ -5502,19 +5502,19 @@
           "top_ticker_pct": 41.7,
           "concentracion_alta": true,
           "h5d": {
-            "samples": 12,
-            "win_rate": 0.417,
-            "avg_ret": -1.81,
-            "avg_win": 5.08,
+            "samples": 11,
+            "win_rate": 0.364,
+            "avg_ret": -2.82,
+            "avg_win": 4.03,
             "avg_loss": 6.74,
-            "expected_value": -1.81,
-            "sharpe": -0.24,
+            "expected_value": -2.82,
+            "sharpe": -0.39,
             "max_drawdown": -22.04,
-            "profit_factor": 0.54,
-            "p_value": 0.4487,
+            "profit_factor": 0.34,
+            "p_value": 0.243,
             "ic95": [
-              -6.68,
-              3.05
+              -7.66,
+              2.01
             ],
             "significativo_95": false
           },
@@ -5600,53 +5600,53 @@
           "top_ticker_pct": 12.3,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 106,
-            "win_rate": 0.5,
-            "avg_ret": 0.8,
-            "avg_win": 6.76,
-            "avg_loss": 5.16,
-            "expected_value": 0.8,
-            "sharpe": 0.1,
+            "samples": 102,
+            "win_rate": 0.49,
+            "avg_ret": 0.63,
+            "avg_win": 6.69,
+            "avg_loss": 5.19,
+            "expected_value": 0.63,
+            "sharpe": 0.08,
             "max_drawdown": -63.87,
-            "profit_factor": 1.31,
-            "p_value": 0.2883,
+            "profit_factor": 1.24,
+            "p_value": 0.4057,
             "ic95": [
-              -0.68,
-              2.27
+              -0.87,
+              2.13
             ],
             "significativo_95": false
           },
           "h10d": {
-            "samples": 92,
+            "samples": 90,
             "win_rate": 0.467,
-            "avg_ret": -0.1,
-            "avg_win": 5.65,
-            "avg_loss": 5.15,
-            "expected_value": -0.1,
-            "sharpe": -0.02,
-            "max_drawdown": -59.93,
-            "profit_factor": 0.96,
-            "p_value": 0.8865,
+            "avg_ret": 0.03,
+            "avg_win": 5.7,
+            "avg_loss": 4.94,
+            "expected_value": 0.03,
+            "sharpe": 0.0,
+            "max_drawdown": -55.64,
+            "profit_factor": 1.01,
+            "p_value": 0.9692,
             "ic95": [
-              -1.55,
-              1.34
+              -1.41,
+              1.46
             ],
             "significativo_95": false
           },
           "h21d": {
-            "samples": 73,
-            "win_rate": 0.452,
-            "avg_ret": -0.77,
-            "avg_win": 6.8,
+            "samples": 72,
+            "win_rate": 0.444,
+            "avg_ret": -1.2,
+            "avg_win": 6.05,
             "avg_loss": 7.01,
-            "expected_value": -0.77,
-            "sharpe": -0.09,
+            "expected_value": -1.2,
+            "sharpe": -0.15,
             "max_drawdown": -74.54,
-            "profit_factor": 0.8,
-            "p_value": 0.4608,
+            "profit_factor": 0.69,
+            "p_value": 0.2101,
             "ic95": [
-              -2.82,
-              1.28
+              -3.09,
+              0.68
             ],
             "significativo_95": false
           }
@@ -5879,36 +5879,36 @@
           "top_ticker_pct": 18.5,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 54,
-            "win_rate": 0.389,
-            "avg_ret": -2.37,
-            "avg_win": 4.5,
+            "samples": 52,
+            "win_rate": 0.365,
+            "avg_ret": -2.83,
+            "avg_win": 3.95,
             "avg_loss": 6.74,
-            "expected_value": -2.37,
-            "sharpe": -0.35,
+            "expected_value": -2.83,
+            "sharpe": -0.45,
             "max_drawdown": -84.78,
-            "profit_factor": 0.43,
-            "p_value": 0.0126,
+            "profit_factor": 0.34,
+            "p_value": 0.0024,
             "ic95": [
-              -4.19,
-              -0.55
+              -4.6,
+              -1.07
             ],
             "significativo_95": true
           },
           "h10d": {
-            "samples": 41,
-            "win_rate": 0.268,
-            "avg_ret": -5.32,
-            "avg_win": 2.86,
-            "avg_loss": 8.32,
-            "expected_value": -5.32,
-            "sharpe": -0.71,
+            "samples": 38,
+            "win_rate": 0.237,
+            "avg_ret": -5.84,
+            "avg_win": 2.83,
+            "avg_loss": 8.52,
+            "expected_value": -5.84,
+            "sharpe": -0.78,
             "max_drawdown": -89.91,
-            "profit_factor": 0.13,
-            "p_value": 0.0001,
+            "profit_factor": 0.1,
+            "p_value": 0.0,
             "ic95": [
-              -7.68,
-              -2.97
+              -8.29,
+              -3.38
             ],
             "significativo_95": true
           },
@@ -6055,53 +6055,53 @@
           "top_ticker_pct": 6.8,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 425,
-            "win_rate": 0.459,
-            "avg_ret": -0.46,
-            "avg_win": 4.25,
-            "avg_loss": 4.45,
-            "expected_value": -0.46,
-            "sharpe": -0.08,
+            "samples": 411,
+            "win_rate": 0.448,
+            "avg_ret": -0.66,
+            "avg_win": 4.06,
+            "avg_loss": 4.49,
+            "expected_value": -0.66,
+            "sharpe": -0.12,
             "max_drawdown": -99.21,
-            "profit_factor": 0.81,
-            "p_value": 0.1036,
+            "profit_factor": 0.73,
+            "p_value": 0.0185,
             "ic95": [
-              -1.01,
-              0.09
+              -1.21,
+              -0.11
             ],
-            "significativo_95": false
+            "significativo_95": true
           },
           "h10d": {
-            "samples": 357,
-            "win_rate": 0.415,
-            "avg_ret": -1.71,
-            "avg_win": 4.68,
-            "avg_loss": 6.24,
-            "expected_value": -1.71,
-            "sharpe": -0.24,
+            "samples": 343,
+            "win_rate": 0.408,
+            "avg_ret": -1.87,
+            "avg_win": 4.58,
+            "avg_loss": 6.31,
+            "expected_value": -1.87,
+            "sharpe": -0.27,
             "max_drawdown": -99.96,
-            "profit_factor": 0.53,
+            "profit_factor": 0.5,
             "p_value": 0.0,
             "ic95": [
-              -2.44,
-              -0.98
+              -2.61,
+              -1.13
             ],
             "significativo_95": true
           },
           "h21d": {
-            "samples": 215,
-            "win_rate": 0.414,
-            "avg_ret": -2.89,
-            "avg_win": 5.23,
-            "avg_loss": 8.62,
-            "expected_value": -2.89,
-            "sharpe": -0.31,
+            "samples": 204,
+            "win_rate": 0.397,
+            "avg_ret": -3.36,
+            "avg_win": 4.88,
+            "avg_loss": 8.78,
+            "expected_value": -3.36,
+            "sharpe": -0.37,
             "max_drawdown": -99.97,
-            "profit_factor": 0.43,
+            "profit_factor": 0.37,
             "p_value": 0.0,
             "ic95": [
-              -4.13,
-              -1.65
+              -4.62,
+              -2.09
             ],
             "significativo_95": true
           }
@@ -6362,19 +6362,19 @@
             "significativo_95": true
           },
           "h10d": {
-            "samples": 5,
+            "samples": 4,
             "win_rate": 0.0,
             "avg_ret": -4.93,
             "avg_win": 0.0,
             "avg_loss": 4.93,
             "expected_value": -4.93,
-            "sharpe": -3.33,
-            "max_drawdown": -15.91,
+            "sharpe": -2.98,
+            "max_drawdown": -11.57,
             "profit_factor": 0.0,
-            "p_value": 0.0026,
+            "p_value": 0.0141,
             "ic95": [
-              -6.77,
-              -3.09
+              -7.57,
+              -2.3
             ],
             "significativo_95": true
           },
@@ -6451,53 +6451,53 @@
           "top_ticker_pct": 20.7,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 82,
-            "win_rate": 0.415,
-            "avg_ret": -1.52,
-            "avg_win": 2.17,
+            "samples": 81,
+            "win_rate": 0.407,
+            "avg_ret": -1.54,
+            "avg_win": 2.23,
             "avg_loss": 4.13,
-            "expected_value": -1.52,
+            "expected_value": -1.54,
             "sharpe": -0.31,
             "max_drawdown": -82.26,
             "profit_factor": 0.37,
-            "p_value": 0.0068,
+            "p_value": 0.0066,
             "ic95": [
-              -2.59,
-              -0.44
+              -2.63,
+              -0.45
             ],
             "significativo_95": true
           },
           "h10d": {
-            "samples": 72,
-            "win_rate": 0.292,
-            "avg_ret": -2.45,
-            "avg_win": 1.39,
+            "samples": 71,
+            "win_rate": 0.282,
+            "avg_ret": -2.48,
+            "avg_win": 1.45,
             "avg_loss": 4.03,
-            "expected_value": -2.45,
-            "sharpe": -0.62,
+            "expected_value": -2.48,
+            "sharpe": -0.63,
             "max_drawdown": -84.59,
             "profit_factor": 0.14,
             "p_value": 0.0,
             "ic95": [
-              -3.37,
-              -1.52
+              -3.42,
+              -1.54
             ],
             "significativo_95": true
           },
           "h21d": {
-            "samples": 59,
-            "win_rate": 0.254,
-            "avg_ret": -5.58,
-            "avg_win": 2.65,
-            "avg_loss": 8.39,
-            "expected_value": -5.58,
-            "sharpe": -0.75,
-            "max_drawdown": -97.66,
-            "profit_factor": 0.11,
+            "samples": 56,
+            "win_rate": 0.25,
+            "avg_ret": -5.91,
+            "avg_win": 2.66,
+            "avg_loss": 8.76,
+            "expected_value": -5.91,
+            "sharpe": -0.78,
+            "max_drawdown": -97.65,
+            "profit_factor": 0.1,
             "p_value": 0.0,
             "ic95": [
-              -7.53,
-              -3.64
+              -7.92,
+              -3.89
             ],
             "significativo_95": true
           }
@@ -7230,62 +7230,62 @@
         "top_ticker_pct": 4.4,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 859,
-          "win_rate": 0.467,
-          "avg_ret": -0.55,
-          "avg_win": 5.01,
+          "samples": 837,
+          "win_rate": 0.454,
+          "avg_ret": -0.71,
+          "avg_win": 4.95,
           "avg_loss": 5.42,
-          "expected_value": -0.55,
-          "sharpe": -0.08,
+          "expected_value": -0.71,
+          "sharpe": -0.1,
           "max_drawdown": -99.99,
-          "profit_factor": 0.81,
-          "p_value": 0.0238,
+          "profit_factor": 0.76,
+          "p_value": 0.0038,
           "ic95": [
-            -1.02,
-            -0.07
+            -1.19,
+            -0.23
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 759,
+          "samples": 739,
           "win_rate": 0.395,
-          "avg_ret": -1.83,
-          "avg_win": 5.17,
-          "avg_loss": 6.4,
-          "expected_value": -1.83,
+          "avg_ret": -1.86,
+          "avg_win": 5.16,
+          "avg_loss": 6.45,
+          "expected_value": -1.86,
           "sharpe": -0.24,
           "max_drawdown": -100.0,
-          "profit_factor": 0.53,
+          "profit_factor": 0.52,
           "p_value": 0.0,
           "ic95": [
-            -2.37,
-            -1.28
+            -2.42,
+            -1.31
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 480,
-          "win_rate": 0.412,
-          "avg_ret": -3.35,
-          "avg_win": 5.69,
-          "avg_loss": 9.69,
-          "expected_value": -3.35,
-          "sharpe": -0.33,
+          "samples": 455,
+          "win_rate": 0.398,
+          "avg_ret": -3.9,
+          "avg_win": 5.12,
+          "avg_loss": 9.85,
+          "expected_value": -3.9,
+          "sharpe": -0.4,
           "max_drawdown": -100.0,
-          "profit_factor": 0.41,
+          "profit_factor": 0.34,
           "p_value": 0.0,
           "ic95": [
-            -4.25,
-            -2.44
+            -4.8,
+            -3.0
           ],
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 822,
-          "avg_ret": -1.75,
-          "win_rate": 0.3,
-          "pct_target": 27.3,
-          "pct_stop": 68.7
+          "samples": 816,
+          "avg_ret": -1.8,
+          "win_rate": 0.295,
+          "pct_target": 27.1,
+          "pct_stop": 69.2
         }
       },
       "BOVESPA": {
@@ -7430,53 +7430,53 @@
         "top_ticker_pct": 7.6,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 487,
-          "win_rate": 0.45,
-          "avg_ret": -0.72,
-          "avg_win": 4.24,
-          "avg_loss": 4.77,
-          "expected_value": -0.72,
-          "sharpe": -0.12,
+          "samples": 471,
+          "win_rate": 0.437,
+          "avg_ret": -0.95,
+          "avg_win": 4.02,
+          "avg_loss": 4.81,
+          "expected_value": -0.95,
+          "sharpe": -0.16,
           "max_drawdown": -99.9,
-          "profit_factor": 0.73,
-          "p_value": 0.0074,
+          "profit_factor": 0.65,
+          "p_value": 0.0004,
           "ic95": [
-            -1.24,
-            -0.19
+            -1.47,
+            -0.43
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 404,
-          "win_rate": 0.396,
-          "avg_ret": -2.11,
-          "avg_win": 4.55,
-          "avg_loss": 6.47,
-          "expected_value": -2.11,
-          "sharpe": -0.3,
+          "samples": 386,
+          "win_rate": 0.389,
+          "avg_ret": -2.28,
+          "avg_win": 4.46,
+          "avg_loss": 6.56,
+          "expected_value": -2.28,
+          "sharpe": -0.32,
           "max_drawdown": -100.0,
-          "profit_factor": 0.46,
+          "profit_factor": 0.43,
           "p_value": 0.0,
           "ic95": [
-            -2.8,
-            -1.41
+            -2.99,
+            -1.57
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 234,
-          "win_rate": 0.397,
-          "avg_ret": -3.42,
-          "avg_win": 5.19,
-          "avg_loss": 9.1,
-          "expected_value": -3.42,
-          "sharpe": -0.35,
+          "samples": 223,
+          "win_rate": 0.381,
+          "avg_ret": -3.88,
+          "avg_win": 4.86,
+          "avg_loss": 9.25,
+          "expected_value": -3.88,
+          "sharpe": -0.4,
           "max_drawdown": -100.0,
-          "profit_factor": 0.38,
+          "profit_factor": 0.32,
           "p_value": 0.0,
           "ic95": [
-            -4.67,
-            -2.18
+            -5.14,
+            -2.61
           ],
           "significativo_95": true
         },
@@ -7696,62 +7696,62 @@
         "top_ticker_pct": 13.7,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 124,
-          "win_rate": 0.411,
-          "avg_ret": -1.8,
-          "avg_win": 2.54,
+          "samples": 123,
+          "win_rate": 0.407,
+          "avg_ret": -1.81,
+          "avg_win": 2.58,
           "avg_loss": 4.83,
-          "expected_value": -1.8,
+          "expected_value": -1.81,
           "sharpe": -0.34,
           "max_drawdown": -93.52,
           "profit_factor": 0.37,
           "p_value": 0.0002,
           "ic95": [
-            -2.73,
-            -0.86
+            -2.76,
+            -0.87
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 112,
-          "win_rate": 0.25,
-          "avg_ret": -3.53,
-          "avg_win": 1.71,
+          "samples": 111,
+          "win_rate": 0.243,
+          "avg_ret": -3.57,
+          "avg_win": 1.76,
           "avg_loss": 5.28,
-          "expected_value": -3.53,
+          "expected_value": -3.57,
           "sharpe": -0.73,
           "max_drawdown": -98.37,
           "profit_factor": 0.11,
           "p_value": 0.0,
           "ic95": [
-            -4.44,
-            -2.62
+            -4.48,
+            -2.65
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 97,
-          "win_rate": 0.196,
-          "avg_ret": -6.71,
-          "avg_win": 2.24,
-          "avg_loss": 8.89,
-          "expected_value": -6.71,
-          "sharpe": -0.9,
+          "samples": 94,
+          "win_rate": 0.191,
+          "avg_ret": -6.93,
+          "avg_win": 2.23,
+          "avg_loss": 9.1,
+          "expected_value": -6.93,
+          "sharpe": -0.93,
           "max_drawdown": -99.91,
           "profit_factor": 0.06,
           "p_value": 0.0,
           "ic95": [
-            -8.21,
-            -5.2
+            -8.46,
+            -5.4
           ],
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 117,
-          "avg_ret": -3.37,
-          "win_rate": 0.154,
-          "pct_target": 12.8,
-          "pct_stop": 83.8
+          "samples": 116,
+          "avg_ret": -3.42,
+          "win_rate": 0.147,
+          "pct_target": 12.9,
+          "pct_stop": 84.5
         }
       },
       "MERVAL": {
@@ -8003,62 +8003,62 @@
         "top_ticker_pct": 2.9,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 1330,
-          "win_rate": 0.457,
-          "avg_ret": -0.66,
-          "avg_win": 4.76,
-          "avg_loss": 5.23,
-          "expected_value": -0.66,
-          "sharpe": -0.1,
+          "samples": 1292,
+          "win_rate": 0.444,
+          "avg_ret": -0.85,
+          "avg_win": 4.64,
+          "avg_loss": 5.25,
+          "expected_value": -0.85,
+          "sharpe": -0.13,
           "max_drawdown": -100.0,
-          "profit_factor": 0.77,
-          "p_value": 0.0003,
+          "profit_factor": 0.71,
+          "p_value": 0.0,
           "ic95": [
-            -1.03,
-            -0.3
+            -1.22,
+            -0.49
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 1148,
-          "win_rate": 0.391,
-          "avg_ret": -2.03,
-          "avg_win": 4.99,
-          "avg_loss": 6.54,
-          "expected_value": -2.03,
-          "sharpe": -0.27,
+          "samples": 1112,
+          "win_rate": 0.388,
+          "avg_ret": -2.11,
+          "avg_win": 4.97,
+          "avg_loss": 6.6,
+          "expected_value": -2.11,
+          "sharpe": -0.28,
           "max_drawdown": -100.0,
-          "profit_factor": 0.49,
+          "profit_factor": 0.48,
           "p_value": 0.0,
           "ic95": [
-            -2.46,
-            -1.59
+            -2.56,
+            -1.67
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 713,
-          "win_rate": 0.405,
-          "avg_ret": -3.53,
-          "avg_win": 5.49,
-          "avg_loss": 9.67,
-          "expected_value": -3.53,
-          "sharpe": -0.35,
+          "samples": 678,
+          "win_rate": 0.389,
+          "avg_ret": -4.05,
+          "avg_win": 4.99,
+          "avg_loss": 9.82,
+          "expected_value": -4.05,
+          "sharpe": -0.42,
           "max_drawdown": -100.0,
-          "profit_factor": 0.39,
+          "profit_factor": 0.32,
           "p_value": 0.0,
           "ic95": [
-            -4.26,
-            -2.79
+            -4.79,
+            -3.32
           ],
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 1267,
-          "avg_ret": -1.69,
-          "win_rate": 0.301,
-          "pct_target": 27.9,
-          "pct_stop": 69.0
+          "samples": 1261,
+          "avg_ret": -1.72,
+          "win_rate": 0.297,
+          "pct_target": 27.8,
+          "pct_stop": 69.3
         }
       },
       "MERVAL": {
@@ -8269,62 +8269,62 @@
         "top_ticker_pct": 18.6,
         "concentracion_alta": false,
         "h5d": {
-          "samples": 102,
-          "win_rate": 0.441,
-          "avg_ret": -0.98,
-          "avg_win": 2.08,
+          "samples": 101,
+          "win_rate": 0.436,
+          "avg_ret": -0.99,
+          "avg_win": 2.12,
           "avg_loss": 3.4,
-          "expected_value": -0.98,
+          "expected_value": -0.99,
           "sharpe": -0.24,
           "max_drawdown": -76.27,
           "profit_factor": 0.48,
-          "p_value": 0.0173,
+          "p_value": 0.0168,
           "ic95": [
-            -1.78,
-            -0.18
+            -1.8,
+            -0.19
           ],
           "significativo_95": true
         },
         "h10d": {
-          "samples": 92,
+          "samples": 89,
           "win_rate": 0.315,
-          "avg_ret": -2.02,
-          "avg_win": 1.78,
-          "avg_loss": 3.77,
-          "expected_value": -2.02,
-          "sharpe": -0.57,
-          "max_drawdown": -85.01,
+          "avg_ret": -1.99,
+          "avg_win": 1.83,
+          "avg_loss": 3.75,
+          "expected_value": -1.99,
+          "sharpe": -0.56,
+          "max_drawdown": -83.56,
           "profit_factor": 0.22,
           "p_value": 0.0,
           "ic95": [
-            -2.76,
-            -1.29
+            -2.75,
+            -1.24
           ],
           "significativo_95": true
         },
         "h21d": {
-          "samples": 64,
-          "win_rate": 0.234,
-          "avg_ret": -5.15,
-          "avg_win": 2.65,
-          "avg_loss": 7.54,
-          "expected_value": -5.15,
-          "sharpe": -0.73,
-          "max_drawdown": -97.22,
-          "profit_factor": 0.11,
+          "samples": 60,
+          "win_rate": 0.233,
+          "avg_ret": -5.48,
+          "avg_win": 2.66,
+          "avg_loss": 7.96,
+          "expected_value": -5.48,
+          "sharpe": -0.77,
+          "max_drawdown": -97.16,
+          "profit_factor": 0.1,
           "p_value": 0.0,
           "ic95": [
-            -6.9,
-            -3.4
+            -7.32,
+            -3.65
           ],
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 92,
-          "avg_ret": -1.85,
-          "win_rate": 0.228,
-          "pct_target": 19.6,
-          "pct_stop": 76.1
+          "samples": 91,
+          "avg_ret": -1.9,
+          "win_rate": 0.22,
+          "pct_target": 19.8,
+          "pct_stop": 76.9
         }
       }
     },
@@ -8524,53 +8524,53 @@
           "top_ticker_pct": 4.6,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 831,
-            "win_rate": 0.467,
-            "avg_ret": -0.54,
-            "avg_win": 5.07,
+            "samples": 809,
+            "win_rate": 0.454,
+            "avg_ret": -0.71,
+            "avg_win": 5.01,
             "avg_loss": 5.46,
-            "expected_value": -0.54,
-            "sharpe": -0.08,
+            "expected_value": -0.71,
+            "sharpe": -0.1,
             "max_drawdown": -99.99,
-            "profit_factor": 0.81,
-            "p_value": 0.0295,
+            "profit_factor": 0.76,
+            "p_value": 0.0049,
             "ic95": [
-              -1.03,
-              -0.05
+              -1.2,
+              -0.22
             ],
             "significativo_95": true
           },
           "h10d": {
-            "samples": 732,
+            "samples": 713,
             "win_rate": 0.396,
-            "avg_ret": -1.88,
+            "avg_ret": -1.91,
             "avg_win": 5.2,
-            "avg_loss": 6.52,
-            "expected_value": -1.88,
-            "sharpe": -0.24,
+            "avg_loss": 6.57,
+            "expected_value": -1.91,
+            "sharpe": -0.25,
             "max_drawdown": -100.0,
             "profit_factor": 0.52,
             "p_value": 0.0,
             "ic95": [
-              -2.44,
-              -1.31
+              -2.48,
+              -1.34
             ],
             "significativo_95": true
           },
           "h21d": {
-            "samples": 460,
-            "win_rate": 0.422,
-            "avg_ret": -3.38,
-            "avg_win": 5.69,
-            "avg_loss": 9.99,
-            "expected_value": -3.38,
-            "sharpe": -0.33,
+            "samples": 436,
+            "win_rate": 0.406,
+            "avg_ret": -3.95,
+            "avg_win": 5.1,
+            "avg_loss": 10.14,
+            "expected_value": -3.95,
+            "sharpe": -0.4,
             "max_drawdown": -100.0,
-            "profit_factor": 0.42,
+            "profit_factor": 0.34,
             "p_value": 0.0,
             "ic95": [
-              -4.32,
-              -2.44
+              -4.88,
+              -3.02
             ],
             "significativo_95": true
           }
@@ -8779,38 +8779,38 @@
             "significativo_95": false
           },
           "h10d": {
-            "samples": 13,
-            "win_rate": 0.308,
-            "avg_ret": -1.23,
+            "samples": 12,
+            "win_rate": 0.333,
+            "avg_ret": -1.18,
             "avg_win": 3.95,
-            "avg_loss": 3.53,
-            "expected_value": -1.23,
-            "sharpe": -0.31,
+            "avg_loss": 3.75,
+            "expected_value": -1.18,
+            "sharpe": -0.29,
             "max_drawdown": -15.28,
-            "profit_factor": 0.5,
-            "p_value": 0.3007,
+            "profit_factor": 0.53,
+            "p_value": 0.3581,
             "ic95": [
-              -3.6,
-              1.15
+              -3.78,
+              1.42
             ],
             "significativo_95": false
           },
           "h21d": {
-            "samples": 7,
+            "samples": 6,
             "win_rate": 0.0,
-            "avg_ret": -4.57,
+            "avg_ret": -5.02,
             "avg_win": 0.0,
-            "avg_loss": 4.57,
-            "expected_value": -4.57,
-            "sharpe": -1.0,
-            "max_drawdown": -16.65,
+            "avg_loss": 5.02,
+            "expected_value": -5.02,
+            "sharpe": -1.05,
+            "max_drawdown": -15.05,
             "profit_factor": 0.0,
-            "p_value": 0.0492,
+            "p_value": 0.0654,
             "ic95": [
-              -8.79,
-              -0.36
+              -10.04,
+              -0.01
             ],
-            "significativo_95": true
+            "significativo_95": false
           }
         }
       },
@@ -8988,53 +8988,53 @@
           "top_ticker_pct": 7.5,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 477,
-            "win_rate": 0.447,
-            "avg_ret": -0.73,
-            "avg_win": 4.31,
-            "avg_loss": 4.79,
-            "expected_value": -0.73,
-            "sharpe": -0.12,
+            "samples": 461,
+            "win_rate": 0.434,
+            "avg_ret": -0.97,
+            "avg_win": 4.08,
+            "avg_loss": 4.83,
+            "expected_value": -0.97,
+            "sharpe": -0.17,
             "max_drawdown": -99.89,
-            "profit_factor": 0.73,
-            "p_value": 0.0077,
+            "profit_factor": 0.65,
+            "p_value": 0.0004,
             "ic95": [
-              -1.26,
-              -0.19
+              -1.5,
+              -0.43
             ],
             "significativo_95": true
           },
           "h10d": {
-            "samples": 394,
-            "win_rate": 0.393,
-            "avg_ret": -2.11,
-            "avg_win": 4.63,
-            "avg_loss": 6.49,
-            "expected_value": -2.11,
-            "sharpe": -0.3,
+            "samples": 377,
+            "win_rate": 0.385,
+            "avg_ret": -2.3,
+            "avg_win": 4.55,
+            "avg_loss": 6.58,
+            "expected_value": -2.3,
+            "sharpe": -0.32,
             "max_drawdown": -100.0,
-            "profit_factor": 0.46,
+            "profit_factor": 0.43,
             "p_value": 0.0,
             "ic95": [
-              -2.82,
-              -1.4
+              -3.02,
+              -1.58
             ],
             "significativo_95": true
           },
           "h21d": {
-            "samples": 233,
-            "win_rate": 0.399,
-            "avg_ret": -3.43,
-            "avg_win": 5.19,
-            "avg_loss": 9.15,
-            "expected_value": -3.43,
-            "sharpe": -0.35,
+            "samples": 222,
+            "win_rate": 0.383,
+            "avg_ret": -3.88,
+            "avg_win": 4.86,
+            "avg_loss": 9.31,
+            "expected_value": -3.88,
+            "sharpe": -0.4,
             "max_drawdown": -100.0,
-            "profit_factor": 0.38,
+            "profit_factor": 0.32,
             "p_value": 0.0,
             "ic95": [
-              -4.68,
-              -2.18
+              -5.15,
+              -2.61
             ],
             "significativo_95": true
           }
@@ -9338,19 +9338,19 @@
             "significativo_95": false
           },
           "h10d": {
-            "samples": 9,
-            "win_rate": 0.444,
-            "avg_ret": -2.46,
+            "samples": 8,
+            "win_rate": 0.5,
+            "avg_ret": -1.87,
             "avg_win": 1.61,
-            "avg_loss": 5.71,
-            "expected_value": -2.46,
-            "sharpe": -0.56,
-            "max_drawdown": -25.66,
-            "profit_factor": 0.23,
-            "p_value": 0.1513,
+            "avg_loss": 5.35,
+            "expected_value": -1.87,
+            "sharpe": -0.43,
+            "max_drawdown": -19.9,
+            "profit_factor": 0.3,
+            "p_value": 0.2881,
             "ic95": [
-              -5.83,
-              0.91
+              -5.46,
+              1.73
             ],
             "significativo_95": false
           },
@@ -9427,53 +9427,53 @@
           "top_ticker_pct": 21.2,
           "concentracion_alta": false,
           "h5d": {
-            "samples": 80,
-            "win_rate": 0.425,
-            "avg_ret": -1.17,
-            "avg_win": 2.17,
+            "samples": 79,
+            "win_rate": 0.418,
+            "avg_ret": -1.19,
+            "avg_win": 2.23,
             "avg_loss": 3.64,
-            "expected_value": -1.17,
+            "expected_value": -1.19,
             "sharpe": -0.27,
             "max_drawdown": -75.17,
             "profit_factor": 0.44,
-            "p_value": 0.0197,
+            "p_value": 0.0192,
             "ic95": [
-              -2.14,
-              -0.2
+              -2.17,
+              -0.21
             ],
             "significativo_95": true
           },
           "h10d": {
-            "samples": 70,
-            "win_rate": 0.3,
-            "avg_ret": -2.12,
-            "avg_win": 1.39,
+            "samples": 69,
+            "win_rate": 0.29,
+            "avg_ret": -2.15,
+            "avg_win": 1.45,
             "avg_loss": 3.62,
-            "expected_value": -2.12,
-            "sharpe": -0.63,
+            "expected_value": -2.15,
+            "sharpe": -0.64,
             "max_drawdown": -79.08,
             "profit_factor": 0.16,
             "p_value": 0.0,
             "ic95": [
-              -2.91,
-              -1.32
+              -2.95,
+              -1.35
             ],
             "significativo_95": true
           },
           "h21d": {
-            "samples": 57,
-            "win_rate": 0.263,
-            "avg_ret": -5.22,
-            "avg_win": 2.65,
-            "avg_loss": 8.03,
-            "expected_value": -5.22,
-            "sharpe": -0.72,
-            "max_drawdown": -96.66,
-            "profit_factor": 0.12,
+            "samples": 54,
+            "win_rate": 0.259,
+            "avg_ret": -5.53,
+            "avg_win": 2.66,
+            "avg_loss": 8.4,
+            "expected_value": -5.53,
+            "sharpe": -0.76,
+            "max_drawdown": -96.65,
+            "profit_factor": 0.11,
             "p_value": 0.0,
             "ic95": [
-              -7.14,
-              -3.3
+              -7.53,
+              -3.54
             ],
             "significativo_95": true
           }
@@ -9992,53 +9992,53 @@
     "sin_dato": {
       "count": 3181,
       "h5d": {
-        "samples": 3180,
-        "win_rate": 0.463,
-        "avg_ret": -0.23,
-        "avg_win": 5.93,
-        "avg_loss": 5.54,
-        "expected_value": -0.23,
-        "sharpe": -0.03,
+        "samples": 3141,
+        "win_rate": 0.457,
+        "avg_ret": -0.3,
+        "avg_win": 5.92,
+        "avg_loss": 5.55,
+        "expected_value": -0.3,
+        "sharpe": -0.04,
         "max_drawdown": -100.0,
-        "profit_factor": 0.92,
-        "p_value": 0.113,
+        "profit_factor": 0.9,
+        "p_value": 0.0374,
         "ic95": [
-          -0.51,
-          0.05
+          -0.59,
+          -0.02
         ],
-        "significativo_95": false
+        "significativo_95": true
       },
       "h10d": {
-        "samples": 2760,
-        "win_rate": 0.438,
-        "avg_ret": -0.64,
-        "avg_win": 7.5,
-        "avg_loss": 6.97,
-        "expected_value": -0.64,
+        "samples": 2721,
+        "win_rate": 0.437,
+        "avg_ret": -0.65,
+        "avg_win": 7.54,
+        "avg_loss": 7.01,
+        "expected_value": -0.65,
         "sharpe": -0.06,
         "max_drawdown": -100.0,
-        "profit_factor": 0.84,
-        "p_value": 0.0012,
+        "profit_factor": 0.83,
+        "p_value": 0.0011,
         "ic95": [
-          -1.02,
-          -0.25
+          -1.04,
+          -0.26
         ],
         "significativo_95": true
       },
       "h21d": {
-        "samples": 1753,
-        "win_rate": 0.45,
-        "avg_ret": -0.47,
+        "samples": 1714,
+        "win_rate": 0.445,
+        "avg_ret": -0.61,
         "avg_win": 10.53,
-        "avg_loss": 9.45,
-        "expected_value": -0.47,
-        "sharpe": -0.03,
+        "avg_loss": 9.53,
+        "expected_value": -0.61,
+        "sharpe": -0.04,
         "max_drawdown": -100.0,
-        "profit_factor": 0.91,
-        "p_value": 0.2036,
+        "profit_factor": 0.88,
+        "p_value": 0.1006,
         "ic95": [
-          -1.19,
-          0.25
+          -1.35,
+          0.12
         ],
         "significativo_95": false
       }
@@ -10314,31 +10314,31 @@
       "SP500": {
         "compra": {
           "dia": {
-            "n": 329,
+            "n": 328,
             "tickers": 30,
-            "fechas": 67,
-            "ventanas_independientes": 3.2,
-            "ev_bruto": 2.05,
-            "ev_neto": 0.83,
-            "ret_idx": 0.71,
-            "ret_ew": 0.85,
+            "fechas": 66,
+            "ventanas_independientes": 3.1,
+            "ev_bruto": 1.97,
+            "ev_neto": 0.74,
+            "ret_idx": 0.69,
+            "ret_ew": 0.83,
             "alpha_idx_neto": {
-              "samples": 329,
-              "avg_ret": 0.12,
-              "p_value": 0.8336,
+              "samples": 328,
+              "avg_ret": 0.06,
+              "p_value": 0.9216,
               "ic95": [
-                -1.04,
-                1.29
+                -1.1,
+                1.22
               ],
               "significativo_95": false
             },
             "alpha_ew_neto": {
-              "samples": 329,
-              "avg_ret": -0.01,
-              "p_value": 0.9905,
+              "samples": 328,
+              "avg_ret": -0.07,
+              "p_value": 0.8998,
               "ic95": [
-                -1.16,
-                1.14
+                -1.22,
+                1.07
               ],
               "significativo_95": false
             }
@@ -10376,17 +10376,17 @@
         },
         "todas": {
           "dia": {
-            "n": 2947,
+            "n": 2908,
             "tickers": 39,
-            "fechas": 88,
-            "ventanas_independientes": 4.2,
-            "ev_bruto": 0.68,
-            "ev_neto": -0.53,
-            "ret_idx": 0.2,
-            "ret_ew": 0.94,
+            "fechas": 87,
+            "ventanas_independientes": 4.1,
+            "ev_bruto": 0.61,
+            "ev_neto": -0.6,
+            "ret_idx": 0.12,
+            "ret_ew": 0.87,
             "alpha_idx_neto": {
-              "samples": 2947,
-              "avg_ret": -0.73,
+              "samples": 2908,
+              "avg_ret": -0.72,
               "p_value": 0.0,
               "ic95": [
                 -1.04,
@@ -10395,42 +10395,42 @@
               "significativo_95": true
             },
             "alpha_ew_neto": {
-              "samples": 2947,
-              "avg_ret": -1.44,
+              "samples": 2908,
+              "avg_ret": -1.45,
               "p_value": 0.0,
               "ic95": [
-                -1.75,
+                -1.76,
                 -1.14
               ],
               "significativo_95": true
             }
           },
           "racha": {
-            "n": 536,
+            "n": 533,
             "tickers": 39,
-            "fechas": 81,
-            "ventanas_independientes": 3.9,
-            "ev_bruto": 1.71,
-            "ev_neto": 0.48,
-            "ret_idx": 0.43,
-            "ret_ew": 1.26,
+            "fechas": 80,
+            "ventanas_independientes": 3.8,
+            "ev_bruto": 1.68,
+            "ev_neto": 0.46,
+            "ret_idx": 0.39,
+            "ret_ew": 1.23,
             "alpha_idx_neto": {
-              "samples": 536,
+              "samples": 533,
               "avg_ret": 0.07,
-              "p_value": 0.8681,
+              "p_value": 0.858,
               "ic95": [
                 -0.71,
-                0.84
+                0.85
               ],
               "significativo_95": false
             },
             "alpha_ew_neto": {
-              "samples": 536,
+              "samples": 533,
               "avg_ret": -0.75,
-              "p_value": 0.0578,
+              "p_value": 0.0593,
               "ic95": [
                 -1.52,
-                0.02
+                0.03
               ],
               "significativo_95": false
             }
@@ -10451,27 +10451,27 @@
   "pattern_discoveries_nuevas": [],
   "historical_edge_score": {
     "🟡 Media + 🟡 NEUTRAL/ESPERAR": {
-      "score": 57.2,
-      "n": 1386,
-      "ev": 0.36,
+      "score": 56.8,
+      "n": 1370,
+      "ev": 0.3,
       "significativo_95": false
     },
     "🟡 Media + 🟠 VENTA PARCIAL": {
-      "score": 60.0,
-      "n": 138,
-      "ev": -1.66,
+      "score": 59.9,
+      "n": 137,
+      "ev": -1.68,
       "significativo_95": true
     },
     "🟡 Media + ⭐ COMPRA FUERTE": {
-      "score": 50.9,
-      "n": 56,
-      "ev": -0.69,
+      "score": 49.7,
+      "n": 55,
+      "ev": -0.88,
       "significativo_95": false
     },
     "🟡 Media + 🟢 COMPRA": {
-      "score": 60.0,
-      "n": 296,
-      "ev": 0.84,
+      "score": 59.7,
+      "n": 292,
+      "ev": 0.79,
       "significativo_95": false
     },
     "🟡 Media + 🔴 VENTA": {
@@ -10480,15 +10480,15 @@
       "nota": "muestra insuficiente"
     },
     "🟢 Alta + 🟢 COMPRA": {
-      "score": 60.0,
-      "n": 178,
-      "ev": -1.67,
+      "score": 59.2,
+      "n": 176,
+      "ev": -1.8,
       "significativo_95": true
     },
     "🟢 Alta + 🟡 NEUTRAL/ESPERAR": {
-      "score": 54.3,
-      "n": 834,
-      "ev": -0.11,
+      "score": 53.8,
+      "n": 820,
+      "ev": -0.2,
       "significativo_95": false
     },
     "🟢 Alta + ⭐ COMPRA FUERTE": {
@@ -10503,9 +10503,9 @@
       "nota": "muestra insuficiente"
     },
     "🟠 Baja + 🟠 VENTA PARCIAL": {
-      "score": 48.7,
-      "n": 89,
-      "ev": -3.55,
+      "score": 48.4,
+      "n": 88,
+      "ev": -3.6,
       "significativo_95": true
     },
     "🟠 Baja + ⭐ COMPRA FUERTE": {
@@ -10554,8 +10554,8 @@
           "ev": 1.05
         },
         "validacion": {
-          "n": 261,
-          "ev": 0.72
+          "n": 245,
+          "ev": 0.39
         },
         "estado": "confirmado"
       },
@@ -10565,8 +10565,8 @@
           "ev": -1.34
         },
         "validacion": {
-          "n": 20,
-          "ev": -2.77
+          "n": 19,
+          "ev": -3.02
         },
         "estado": "confirmado"
       },
@@ -10576,8 +10576,8 @@
           "ev": -2.28
         },
         "validacion": {
-          "n": 14,
-          "ev": 3.1
+          "n": 13,
+          "ev": 2.63
         },
         "estado": "no_confirmado"
       },
@@ -10587,8 +10587,8 @@
           "ev": 0.09
         },
         "validacion": {
-          "n": 88,
-          "ev": 3.35
+          "n": 84,
+          "ev": 3.27
         },
         "estado": "confirmado"
       },
@@ -10598,8 +10598,8 @@
           "ev": -3.06
         },
         "validacion": {
-          "n": 48,
-          "ev": 1.11
+          "n": 46,
+          "ev": 0.73
         },
         "estado": "no_confirmado"
       },
@@ -10609,10 +10609,10 @@
           "ev": 0.03
         },
         "validacion": {
-          "n": 191,
-          "ev": 0.21
+          "n": 177,
+          "ev": -0.21
         },
-        "estado": "confirmado"
+        "estado": "no_confirmado"
       },
       "🟢 Alta + ⭐ COMPRA FUERTE": {
         "descubrimiento": {
@@ -10628,8 +10628,8 @@
           "ev": -3.3
         },
         "validacion": {
-          "n": 15,
-          "ev": -0.4
+          "n": 14,
+          "ev": -0.46
         },
         "estado": "confirmado"
       },
@@ -10660,42 +10660,28 @@
   "ranked_rules": [
     {
       "regla": "🟡 Media + 🟢 COMPRA",
-      "n": 296,
+      "n": 292,
       "confianza_muestra": "confiable",
       "horizonte": "5d",
-      "ev": 0.84,
-      "win_rate": 0.51,
-      "sharpe": 0.11,
+      "ev": 0.79,
+      "win_rate": 0.507,
+      "sharpe": 0.1,
       "max_drawdown": -97.31,
-      "profit_factor": 1.32,
+      "profit_factor": 1.3,
       "significativo_95": false,
       "walk_forward_estado": "confirmado",
       "cambio_reciente": false
     },
     {
       "regla": "🟡 Media + 🟡 NEUTRAL/ESPERAR",
-      "n": 1386,
+      "n": 1370,
       "confianza_muestra": "confiable",
       "horizonte": "5d",
-      "ev": 0.36,
-      "win_rate": 0.491,
-      "sharpe": 0.04,
+      "ev": 0.3,
+      "win_rate": 0.485,
+      "sharpe": 0.03,
       "max_drawdown": -100.0,
-      "profit_factor": 1.12,
-      "significativo_95": false,
-      "walk_forward_estado": "confirmado",
-      "cambio_reciente": false
-    },
-    {
-      "regla": "🟢 Alta + 🟡 NEUTRAL/ESPERAR",
-      "n": 834,
-      "confianza_muestra": "confiable",
-      "horizonte": "5d",
-      "ev": -0.11,
-      "win_rate": 0.454,
-      "sharpe": -0.02,
-      "max_drawdown": -99.64,
-      "profit_factor": 0.96,
+      "profit_factor": 1.1,
       "significativo_95": false,
       "walk_forward_estado": "confirmado",
       "cambio_reciente": false
@@ -10716,26 +10702,26 @@
     },
     {
       "regla": "🟡 Media + 🟠 VENTA PARCIAL",
-      "n": 138,
+      "n": 137,
       "confianza_muestra": "confiable",
       "horizonte": "5d",
-      "ev": -1.66,
-      "win_rate": 0.435,
+      "ev": -1.68,
+      "win_rate": 0.431,
       "sharpe": -0.18,
       "max_drawdown": -95.73,
-      "profit_factor": 0.53,
+      "profit_factor": 0.52,
       "significativo_95": true,
       "walk_forward_estado": "confirmado",
       "cambio_reciente": false
     },
     {
       "regla": "🟠 Baja + 🟠 VENTA PARCIAL",
-      "n": 89,
+      "n": 88,
       "confianza_muestra": "preliminar",
       "horizonte": "5d",
-      "ev": -3.55,
-      "win_rate": 0.382,
-      "sharpe": -0.37,
+      "ev": -3.6,
+      "win_rate": 0.375,
+      "sharpe": -0.38,
       "max_drawdown": -95.87,
       "profit_factor": 0.19,
       "significativo_95": true,
@@ -10771,29 +10757,43 @@
       "cambio_reciente": false
     },
     {
+      "regla": "🟢 Alta + 🟡 NEUTRAL/ESPERAR",
+      "n": 820,
+      "confianza_muestra": "confiable",
+      "horizonte": "5d",
+      "ev": -0.2,
+      "win_rate": 0.449,
+      "sharpe": -0.03,
+      "max_drawdown": -99.64,
+      "profit_factor": 0.92,
+      "significativo_95": false,
+      "walk_forward_estado": "no_confirmado",
+      "cambio_reciente": false
+    },
+    {
       "regla": "🟡 Media + ⭐ COMPRA FUERTE",
-      "n": 56,
+      "n": 55,
       "confianza_muestra": "preliminar",
       "horizonte": "5d",
-      "ev": -0.69,
-      "win_rate": 0.482,
-      "sharpe": -0.08,
+      "ev": -0.88,
+      "win_rate": 0.473,
+      "sharpe": -0.1,
       "max_drawdown": -82.28,
-      "profit_factor": 0.81,
+      "profit_factor": 0.76,
       "significativo_95": false,
       "walk_forward_estado": "no_confirmado",
       "cambio_reciente": false
     },
     {
       "regla": "🟢 Alta + 🟢 COMPRA",
-      "n": 178,
+      "n": 176,
       "confianza_muestra": "confiable",
       "horizonte": "5d",
-      "ev": -1.67,
-      "win_rate": 0.354,
-      "sharpe": -0.24,
+      "ev": -1.8,
+      "win_rate": 0.347,
+      "sharpe": -0.26,
       "max_drawdown": -99.06,
-      "profit_factor": 0.53,
+      "profit_factor": 0.5,
       "significativo_95": true,
       "walk_forward_estado": "no_confirmado",
       "cambio_reciente": false
@@ -10803,60 +10803,60 @@
     "🟡 Media + 🟡 NEUTRAL/ESPERAR": {
       "n_total": 1386,
       "horizonte": "5d",
-      "ev_global": 0.36,
+      "ev_global": 0.3,
       "ev_por_ventana": [
         -0.07,
         2.18,
-        -1.02
+        -1.27
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 1,
-      "std_ev_ventanas": 1.34,
+      "std_ev_ventanas": 1.43,
       "ventanas_insuficientes": false,
       "stability_score": 33.3
     },
     "🟢 Alta + 🟢 COMPRA": {
       "n_total": 178,
       "horizonte": "5d",
-      "ev_global": -1.67,
+      "ev_global": -1.8,
       "ev_por_ventana": [
         -6.1,
         0.08,
-        0.99
+        0.68
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 1,
-      "std_ev_ventanas": 3.15,
+      "std_ev_ventanas": 3.06,
       "ventanas_insuficientes": false,
       "stability_score": 33.3
     },
     "🟡 Media + 🟠 VENTA PARCIAL": {
       "n_total": 139,
       "horizonte": "5d",
-      "ev_global": -1.66,
+      "ev_global": -1.68,
       "ev_por_ventana": [
         -4.48,
         1.74,
-        -2.31
+        -2.41
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 2.58,
+      "std_ev_ventanas": 2.59,
       "ventanas_insuficientes": false,
       "stability_score": 66.7
     },
     "🟢 Alta + 🟡 NEUTRAL/ESPERAR": {
       "n_total": 834,
       "horizonte": "5d",
-      "ev_global": -0.11,
+      "ev_global": -0.2,
       "ev_por_ventana": [
         -0.88,
         0.78,
-        -0.22
+        -0.53
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 0.68,
+      "std_ev_ventanas": 0.71,
       "ventanas_insuficientes": false,
       "stability_score": 66.7
     },
@@ -10878,45 +10878,45 @@
     "🟠 Baja + 🟠 VENTA PARCIAL": {
       "n_total": 89,
       "horizonte": "5d",
-      "ev_global": -3.55,
+      "ev_global": -3.6,
       "ev_por_ventana": [
         -4.01,
         -3.69,
-        -2.97
+        -3.09
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 3,
-      "std_ev_ventanas": 0.43,
+      "std_ev_ventanas": 0.38,
       "ventanas_insuficientes": false,
       "stability_score": 100.0
     },
     "🟡 Media + ⭐ COMPRA FUERTE": {
       "n_total": 56,
       "horizonte": "5d",
-      "ev_global": -0.69,
+      "ev_global": -0.88,
       "ev_por_ventana": [
         -7.35,
         -1.17,
-        6.42
+        6.26
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 5.63,
+      "std_ev_ventanas": 5.56,
       "ventanas_insuficientes": false,
       "stability_score": 66.7
     },
     "🟡 Media + 🟢 COMPRA": {
       "n_total": 296,
       "horizonte": "5d",
-      "ev_global": 0.84,
+      "ev_global": 0.79,
       "ev_por_ventana": [
         -2.76,
         2.21,
-        3.09
+        3.01
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 2.58,
+      "std_ev_ventanas": 2.55,
       "ventanas_insuficientes": false,
       "stability_score": 66.7
     },
