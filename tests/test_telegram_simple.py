@@ -122,3 +122,30 @@ def test_senales_y_modo_completo(monkeypatch):
     assert "S&amp;P 500: apagadas (−0,2 puntos" in t and "Merval: apagadas (sin medición)" in t
     monkeypatch.setenv("DASHBOARD_COMPLETO", "true")
     assert tg.activo() is False
+
+
+def test_compra_nueva_de_cedear_no_nace_debajo_del_stop(amb, monkeypatch):
+    """/compra no manda el ratio: el stop no puede quedar en escala NYSE. Y el
+    aviso tiene que llegar cuando la posición nueva baja de verdad."""
+    from src.execution import order_engine as oe, risk_engine as re_
+    sig = {"ticker": "KO", "precio": 90.0, "atr_stop": 81.0, "atr_target": 99.0, "atr_metodo": "t"}
+    monkeypatch.setattr(re_, "_latest_signal_for_ticker", lambda t: sig)
+    monkeypatch.setattr(oe, "_notify_telegram", lambda *a, **k: None)
+    amb["cartera"](_pos("VIEJA", precio_actual_usd=1, stop_loss=2))
+    amb["enviar"](21, 10)
+    oe._save_and_push({"positions": [_pos("VIEJA", precio_actual_usd=1, stop_loss=2)]}, "x")
+    r = oe.execute_compra("KO", 18.0, 0, 10)
+    assert r["status"] == "ok"
+    pf = json.load(open("data/portfolio.json"))
+    ko = next(p for p in pf["positions"] if p["ticker"] == "KO")
+    assert ko["stop_loss"] == pytest.approx(16.2) and ko["target"] == pytest.approx(19.8)
+    assert amb["enviar"](21, 11) == "nada"
+    ko["precio_actual_usd"] = 16.0
+    json.dump(pf, open("data/portfolio.json", "w"))
+    assert amb["enviar"](21, 12) == "novedades" and "<b>KO</b>" in amb["msgs"][-1]
+
+
+def test_stop_cedear_fuera_de_escala_no_se_asigna():
+    from src.execution.risk_engine import compute_initial_stop_target as f
+    s = {"precio": 5.0, "atr_stop": 81.0, "atr_target": 99.0}
+    assert f("X", "SP500", "SP500_CSV", signal=s, precio_compra_usd=18.0)[:2] == (None, None)
