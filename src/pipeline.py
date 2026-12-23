@@ -19,6 +19,7 @@ from src.macro_loader   import load_xlsx_signals
 from src.macro_auto     import fetch_all_macro, get_cached_macro
 from src.fundamental    import load_fundamental_scores
 from src.data_validator import validar_todos
+from src import telegram_simple as _tg
 from src.notifier       import (send_daily_report, send_signal_change_alerts,
                                  send_excel, send_error_notification, publish_dashboard,
                                  publish_index_html)
@@ -602,7 +603,7 @@ def run_pipeline():
                 sla_status=sla_status_run,
             )
             all_signals = apply_kill_switch(all_signals, global_conf)
-            persist_global_confidence(global_conf)
+            persist_global_confidence(global_conf, send_telegram=not _tg.activo())
             logger.info(
                 f"Confidence global: {global_conf['global_score']} ({global_conf['label']}) | "
                 f"kill_switch={'ACTIVO 🔴' if global_conf['kill_switch_active'] else 'inactivo'}"
@@ -870,7 +871,9 @@ def run_pipeline():
         if portfolio_alerts:
             from src.notifier import send_portfolio_alerts
             criticas = [a for a in portfolio_alerts if a.get("tipo") not in ("📊 P&L",)]
-            if criticas:
+            # 23/12/2026: con Telegram reducido solo se avisa el cruce NUEVO de
+            # un stop u objetivo (src/telegram_simple.py), no en cada corrida.
+            if criticas and not _tg.activo():
                 send_portfolio_alerts(portfolio_alerts)
         # 5z. CAPA DE CARTERA POR RIESGO (camino A, SHADOW, 28/09/2026)
         # 19/10/2026: se movió ANTES del dashboard (antes era 8b) para que el
@@ -973,20 +976,36 @@ def run_pipeline():
  
         # 8. TELEGRAM
         logger.info("8/8 Enviando Telegram...")
-        if ALERT_CHANGE and changes:
-            send_signal_change_alerts(changes)
+        if _tg.activo():
+            # Telegram reducido (23/12/2026): informe diario + novedades, sin
+            # señales por acción. El Excel se sigue generando, no se envía.
+            try:
+                from src.notifier import DASH_URL
+                _r_tg = _tg.enviar(
+                    all_signals,
+                    {"merval": merval_df, "bovespa": bovespa_df, "sp500": sp500_df},
+                    validacion=validacion, link=f"{DASH_URL}/{dashboard_name}", run_date=run_date,
+                )
+                logger.info(f"Telegram reducido: {_r_tg}")
+            except Exception as e_tg:
+                logger.error(f"Telegram reducido falló: {e_tg}", exc_info=True)
+                send_error_notification(f"No se pudo armar el informe de Telegram: {str(e_tg)[:200]}"
+                                        .replace("<", "(").replace(">", ")").replace("&", "y"))
+        else:
+            if ALERT_CHANGE and changes:
+                send_signal_change_alerts(changes)
 
-        send_daily_report(
-            all_signals=all_signals,
-            index_stats=index_stats,
-            dashboard_filename=dashboard_name,
-            run_date=run_date,
-            validacion=validacion,
-            weights_provenance=wp,
-            exposure=exposure,
-        )
-        if SEND_EXCEL and excel_path and os.path.exists(excel_path):
-            send_excel(excel_path)
+            send_daily_report(
+                all_signals=all_signals,
+                index_stats=index_stats,
+                dashboard_filename=dashboard_name,
+                run_date=run_date,
+                validacion=validacion,
+                weights_provenance=wp,
+                exposure=exposure,
+            )
+            if SEND_EXCEL and excel_path and os.path.exists(excel_path):
+                send_excel(excel_path)
 
         duration = time.time() - start_ts
         _save_status(run_date=run_date, success=True, duration=duration, tz=tz,

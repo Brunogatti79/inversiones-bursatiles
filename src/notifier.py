@@ -504,6 +504,9 @@ def send_portfolio_alerts(alerts):
 def send_startup_message():
     tz  = pytz.timezone(TIMEZONE)
     now = datetime.now(tz).strftime("%d/%m/%Y %H:%M")
+    from src import telegram_simple as tg
+    if tg.activo():
+        return _send_message(f"<b>Bot activo</b> desde {now}. /help para ver los comandos.")
     text = (
         f"✅ <b>Bot Inversiones Bursátiles activo</b>\n"
         f"Inicio: {now} ({TIMEZONE})\n"

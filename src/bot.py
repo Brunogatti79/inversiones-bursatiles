@@ -75,6 +75,10 @@ def _push_portfolio_to_github():
 # ─────────────────────────────────────────────
  
 async def cmd_help(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    from src import telegram_simple as tg
+    if tg.activo():
+        await update.message.reply_text(tg.AYUDA, parse_mode="HTML")
+        return
     text = (
         "📊 <b>Bot Inversiones Bursátiles</b>\n\n"
         "/run — Ejecutar análisis completo ahora\n"
@@ -138,6 +142,12 @@ async def cmd_status(update: Update, context: ContextTypes.DEFAULT_TYPE):
  
  
 async def cmd_señales(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    # 23/12/2026: listaba las compras sin pasar por el gate por mercado.
+    from src import telegram_simple as tg
+    if tg.activo():
+        from src.notifier import _gate_estados
+        await update.message.reply_text(tg.texto_senales(_gate_estados()), parse_mode="HTML")
+        return
     if not os.path.exists(SIGNALS_PATH):
         await update.message.reply_text(
             "⚠️ No hay señales disponibles aún. Ejecutá /run para generar.",
@@ -329,8 +339,10 @@ async def cmd_run(update: Update, context: ContextTypes.DEFAULT_TYPE):
     # Import aquí para evitar circular
     import asyncio
     from src.pipeline import run_pipeline
+    from src import telegram_simple as tg
     try:
         set_pipeline_running(True)
+        tg.forzar_proximo()          # /run siempre devuelve el informe
         loop = asyncio.get_event_loop()
         await loop.run_in_executor(None, run_pipeline)
         await update.message.reply_text("✅ Análisis completado. Revisá los mensajes anteriores.")
@@ -339,6 +351,7 @@ async def cmd_run(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await update.message.reply_text(f"❌ Error en el análisis:\n<code>{str(e)[:300]}</code>",
                                          parse_mode="HTML")
     finally:
+        tg.forzar_proximo(False)
         set_pipeline_running(False)
  
  
