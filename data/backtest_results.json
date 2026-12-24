@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-23T22:17:47.246214",
-  "total_trades": 3182,
+  "generated": "2026-12-24T17:31:30.177446",
+  "total_trades": 3266,
   "days_history": 61,
   "by_signal": {
     "🟡 NEUTRAL/ESPERAR": {
-      "count": 2320,
+      "count": 2378,
       "h5d": {
         "samples": 2286,
         "win_rate": 0.479,
@@ -57,19 +57,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 1774,
-        "avg_ret": 1.49,
-        "win_rate": 0.44,
-        "target_hits": 328,
-        "stop_hits": 701,
+        "samples": 1785,
+        "avg_ret": 1.5,
+        "win_rate": 0.442,
+        "target_hits": 337,
+        "stop_hits": 703,
         "time_exits": 745,
-        "pct_target": 18.5,
-        "pct_stop": 39.5,
-        "pct_time": 42.0
+        "pct_target": 18.9,
+        "pct_stop": 39.4,
+        "pct_time": 41.7
       }
     },
     "🟢 COMPRA": {
-      "count": 531,
+      "count": 550,
       "h5d": {
         "samples": 527,
         "win_rate": 0.488,
@@ -134,7 +134,7 @@
       }
     },
     "⭐ COMPRA FUERTE": {
-      "count": 98,
+      "count": 101,
       "h5d": {
         "samples": 97,
         "win_rate": 0.412,
@@ -187,19 +187,19 @@
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 75,
-        "avg_ret": -3.18,
-        "win_rate": 0.227,
-        "target_hits": 3,
+        "samples": 76,
+        "avg_ret": -3.08,
+        "win_rate": 0.237,
+        "target_hits": 4,
         "stop_hits": 16,
         "time_exits": 56,
-        "pct_target": 4.0,
-        "pct_stop": 21.3,
-        "pct_time": 74.7
+        "pct_target": 5.3,
+        "pct_stop": 21.1,
+        "pct_time": 73.7
       }
     },
     "🟠 VENTA PARCIAL": {
-      "count": 226,
+      "count": 230,
       "h5d": {
         "samples": 225,
         "win_rate": 0.422,
@@ -331,7 +331,7 @@
   },
   "by_market": {
     "SP500": {
-      "count": 1482,
+      "count": 1521,
       "h5d": {
         "samples": 1443,
         "win_rate": 0.454,
@@ -384,19 +384,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 1393,
-        "avg_ret": -1.71,
-        "win_rate": 0.296,
-        "target_hits": 383,
-        "stop_hits": 967,
+        "samples": 1405,
+        "avg_ret": -1.68,
+        "win_rate": 0.301,
+        "target_hits": 393,
+        "stop_hits": 969,
         "time_exits": 43,
-        "pct_target": 27.5,
-        "pct_stop": 69.4,
+        "pct_target": 28.0,
+        "pct_stop": 69.0,
         "pct_time": 3.1
       }
     },
     "BOVESPA": {
-      "count": 864,
+      "count": 887,
       "h5d": {
         "samples": 863,
         "win_rate": 0.475,
@@ -461,7 +461,7 @@
       }
     },
     "MERVAL": {
-      "count": 836,
+      "count": 858,
       "h5d": {
         "samples": 836,
         "win_rate": 0.504,
@@ -528,7 +528,7 @@
   },
   "by_sector": {
     "ENERGÍA": {
-      "count": 332,
+      "count": 341,
       "h5d": {
         "samples": 328,
         "win_rate": 0.442,
@@ -581,19 +581,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 233,
-        "avg_ret": -2.28,
-        "win_rate": 0.352,
-        "target_hits": 24,
+        "samples": 236,
+        "avg_ret": -2.18,
+        "win_rate": 0.36,
+        "target_hits": 27,
         "stop_hits": 88,
         "time_exits": 121,
-        "pct_target": 10.3,
-        "pct_stop": 37.8,
-        "pct_time": 51.9
+        "pct_target": 11.4,
+        "pct_stop": 37.3,
+        "pct_time": 51.3
       }
     },
     "TECNOLOGÍA": {
-      "count": 456,
+      "count": 468,
       "h5d": {
         "samples": 444,
         "win_rate": 0.396,
@@ -646,19 +646,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 450,
-        "avg_ret": -2.34,
-        "win_rate": 0.249,
-        "target_hits": 106,
-        "stop_hits": 336,
+        "samples": 454,
+        "avg_ret": -2.32,
+        "win_rate": 0.251,
+        "target_hits": 108,
+        "stop_hits": 338,
         "time_exits": 8,
-        "pct_target": 23.6,
-        "pct_stop": 74.7,
+        "pct_target": 23.8,
+        "pct_stop": 74.4,
         "pct_time": 1.8
       }
     },
     "SALUD": {
-      "count": 228,
+      "count": 234,
       "h5d": {
         "samples": 224,
         "win_rate": 0.536,
@@ -723,7 +723,7 @@
       }
     },
     "MATERIALES": {
-      "count": 342,
+      "count": 351,
       "h5d": {
         "samples": 340,
         "win_rate": 0.453,
@@ -788,7 +788,7 @@
       }
     },
     "CONSUMO": {
-      "count": 532,
+      "count": 546,
       "h5d": {
         "samples": 524,
         "win_rate": 0.521,
@@ -841,19 +841,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 404,
+        "samples": 406,
         "avg_ret": 3.92,
-        "win_rate": 0.505,
-        "target_hits": 122,
+        "win_rate": 0.507,
+        "target_hits": 124,
         "stop_hits": 145,
         "time_exits": 137,
-        "pct_target": 30.2,
-        "pct_stop": 35.9,
-        "pct_time": 33.9
+        "pct_target": 30.5,
+        "pct_stop": 35.7,
+        "pct_time": 33.7
       }
     },
     "FINANCIERO": {
-      "count": 760,
+      "count": 780,
       "h5d": {
         "samples": 753,
         "win_rate": 0.466,
@@ -906,19 +906,19 @@
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 529,
-        "avg_ret": -0.2,
-        "win_rate": 0.401,
-        "target_hits": 55,
+        "samples": 531,
+        "avg_ret": -0.18,
+        "win_rate": 0.403,
+        "target_hits": 57,
         "stop_hits": 174,
         "time_exits": 300,
-        "pct_target": 10.4,
-        "pct_stop": 32.9,
-        "pct_time": 56.7
+        "pct_target": 10.7,
+        "pct_stop": 32.8,
+        "pct_time": 56.5
       }
     },
     "INMOBILIARIO": {
-      "count": 114,
+      "count": 117,
       "h5d": {
         "samples": 114,
         "win_rate": 0.491,
@@ -983,7 +983,7 @@
       }
     },
     "TELECOM": {
-      "count": 76,
+      "count": 78,
       "h5d": {
         "samples": 76,
         "win_rate": 0.658,
@@ -1048,7 +1048,7 @@
       }
     },
     "INDUSTRIAL": {
-      "count": 190,
+      "count": 195,
       "h5d": {
         "samples": 187,
         "win_rate": 0.449,
@@ -1101,19 +1101,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 158,
-        "avg_ret": -1.51,
-        "win_rate": 0.354,
-        "target_hits": 36,
+        "samples": 159,
+        "avg_ret": -1.46,
+        "win_rate": 0.358,
+        "target_hits": 37,
         "stop_hits": 76,
         "time_exits": 46,
-        "pct_target": 22.8,
-        "pct_stop": 48.1,
-        "pct_time": 29.1
+        "pct_target": 23.3,
+        "pct_stop": 47.8,
+        "pct_time": 28.9
       }
     },
     "UTILITIES": {
-      "count": 152,
+      "count": 156,
       "h5d": {
         "samples": 152,
         "win_rate": 0.507,
@@ -1183,25 +1183,25 @@
     "note": "Sin datos de predictor aún"
   },
   "stop_target": {
-    "samples": 2374,
+    "samples": 2386,
     "by_exit_type": {
       "stop": {
-        "count": 978,
-        "pct": 41.2,
+        "count": 980,
+        "pct": 41.1,
         "avg_ret": -5.18
       },
       "target": {
-        "count": 396,
-        "pct": 16.7,
-        "avg_ret": 6.96
+        "count": 406,
+        "pct": 17.0,
+        "avg_ret": 6.9
       },
       "time": {
         "count": 1000,
-        "pct": 42.1,
+        "pct": 41.9,
         "avg_ret": 4.03
       }
     },
-    "avg_days_to_exit": 11.6
+    "avg_days_to_exit": 11.5
   },
   "top_performers": [
     {
@@ -1300,18 +1300,18 @@
   "signal_summary": [
     {
       "signal": "🟡 NEUTRAL/ESPERAR",
-      "n": 2320,
+      "n": 2378,
       "win_rate_21d": 0.504,
       "avg_ret_21d": 1.52,
       "expected_value": 1.52,
       "sharpe_21d": 0.1,
       "max_drawdown": -100.0,
-      "pct_target_hit": 18.5,
-      "pct_stop_hit": 39.5
+      "pct_target_hit": 18.9,
+      "pct_stop_hit": 39.4
     },
     {
       "signal": "🟢 COMPRA",
-      "n": 531,
+      "n": 550,
       "win_rate_21d": 0.415,
       "avg_ret_21d": -0.09,
       "expected_value": -0.09,
@@ -1322,18 +1322,18 @@
     },
     {
       "signal": "⭐ COMPRA FUERTE",
-      "n": 98,
+      "n": 101,
       "win_rate_21d": 0.233,
       "avg_ret_21d": -2.87,
       "expected_value": -2.87,
       "sharpe_21d": -0.19,
       "max_drawdown": -98.5,
-      "pct_target_hit": 4.0,
-      "pct_stop_hit": 21.3
+      "pct_target_hit": 5.3,
+      "pct_stop_hit": 21.1
     },
     {
       "signal": "🟠 VENTA PARCIAL",
-      "n": 226,
+      "n": 230,
       "win_rate_21d": 0.436,
       "avg_ret_21d": -3.16,
       "expected_value": -3.16,
@@ -1356,7 +1356,7 @@
   ],
   "by_consenso": {
     "Consenso": {
-      "count": 2783,
+      "count": 2857,
       "h5d": {
         "samples": 2744,
         "win_rate": 0.472,
@@ -1409,19 +1409,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 2101,
-        "avg_ret": 1.07,
-        "win_rate": 0.421,
-        "target_hits": 371,
-        "stop_hits": 864,
+        "samples": 2113,
+        "avg_ret": 1.08,
+        "win_rate": 0.424,
+        "target_hits": 381,
+        "stop_hits": 866,
         "time_exits": 866,
-        "pct_target": 17.7,
-        "pct_stop": 41.1,
-        "pct_time": 41.2
+        "pct_target": 18.0,
+        "pct_stop": 41.0,
+        "pct_time": 41.0
       }
     },
     "V1↓/V2↑ activo débil, buen entry": {
-      "count": 293,
+      "count": 300,
       "h5d": {
         "samples": 292,
         "win_rate": 0.503,
@@ -1486,7 +1486,7 @@
       }
     },
     "V1↑/V2↓ buen activo, mal timing": {
-      "count": 106,
+      "count": 109,
       "h5d": {
         "samples": 106,
         "win_rate": 0.425,
@@ -1553,7 +1553,7 @@
   },
   "consenso_vs_no": {
     "Consenso": {
-      "count": 2783,
+      "count": 2857,
       "h5d": {
         "samples": 2744,
         "win_rate": 0.472,
@@ -1606,19 +1606,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 2101,
-        "avg_ret": 1.07,
-        "win_rate": 0.421,
-        "target_hits": 371,
-        "stop_hits": 864,
+        "samples": 2113,
+        "avg_ret": 1.08,
+        "win_rate": 0.424,
+        "target_hits": 381,
+        "stop_hits": 866,
         "time_exits": 866,
-        "pct_target": 17.7,
-        "pct_stop": 41.1,
-        "pct_time": 41.2
+        "pct_target": 18.0,
+        "pct_stop": 41.0,
+        "pct_time": 41.0
       }
     },
     "Sin consenso": {
-      "count": 399,
+      "count": 409,
       "h5d": {
         "samples": 398,
         "win_rate": 0.482,
@@ -1685,7 +1685,7 @@
   },
   "by_confidence_label": {
     "🟢 Alta": {
-      "count": 1060,
+      "count": 1089,
       "h5d": {
         "samples": 1044,
         "win_rate": 0.434,
@@ -1738,19 +1738,19 @@
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 802,
-        "avg_ret": 0.89,
-        "win_rate": 0.409,
-        "target_hits": 144,
+        "samples": 806,
+        "avg_ret": 0.91,
+        "win_rate": 0.412,
+        "target_hits": 148,
         "stop_hits": 316,
         "time_exits": 342,
-        "pct_target": 18.0,
-        "pct_stop": 39.4,
-        "pct_time": 42.6
+        "pct_target": 18.4,
+        "pct_stop": 39.2,
+        "pct_time": 42.4
       }
     },
     "🟡 Media": {
-      "count": 1880,
+      "count": 1930,
       "h5d": {
         "samples": 1857,
         "win_rate": 0.498,
@@ -1803,19 +1803,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 1375,
+        "samples": 1383,
         "avg_ret": 1.13,
-        "win_rate": 0.417,
-        "target_hits": 237,
-        "stop_hits": 556,
+        "win_rate": 0.419,
+        "target_hits": 243,
+        "stop_hits": 558,
         "time_exits": 582,
-        "pct_target": 17.2,
-        "pct_stop": 40.4,
-        "pct_time": 42.3
+        "pct_target": 17.6,
+        "pct_stop": 40.3,
+        "pct_time": 42.1
       }
     },
     "🟠 Baja": {
-      "count": 227,
+      "count": 232,
       "h5d": {
         "samples": 226,
         "win_rate": 0.465,
@@ -2154,7 +2154,7 @@
   },
   "attribution_by_factor": {
     "fundamental": {
-      "count": 2521,
+      "count": 2586,
       "h5d": {
         "samples": 2482,
         "win_rate": 0.446,
@@ -2207,19 +2207,19 @@
         "significativo_95": true
       },
       "stop_target": {
-        "samples": 1941,
-        "avg_ret": -0.5,
-        "win_rate": 0.361,
-        "target_hits": 389,
-        "stop_hits": 975,
+        "samples": 1953,
+        "avg_ret": -0.48,
+        "win_rate": 0.364,
+        "target_hits": 399,
+        "stop_hits": 977,
         "time_exits": 577,
-        "pct_target": 20.0,
-        "pct_stop": 50.2,
-        "pct_time": 29.7
+        "pct_target": 20.4,
+        "pct_stop": 50.0,
+        "pct_time": 29.5
       }
     },
     "tecnico": {
-      "count": 465,
+      "count": 470,
       "h5d": {
         "samples": 464,
         "win_rate": 0.506,
@@ -2284,7 +2284,7 @@
       }
     },
     "macro": {
-      "count": 196,
+      "count": 210,
       "h5d": {
         "samples": 196,
         "win_rate": 0.73,
@@ -2646,11 +2646,11 @@
   "confidence_x_signal": {
     "🟢 Alta": {
       "🟡 NEUTRAL/ESPERAR": {
-        "count": 853,
+        "count": 875,
         "muestra_insuficiente": false,
         "tickers_unicos": 63,
         "top_ticker": "VALE3.SA",
-        "top_ticker_pct": 3.8,
+        "top_ticker_pct": 3.7,
         "concentracion_alta": false,
         "h5d": {
           "samples": 838,
@@ -2704,19 +2704,19 @@
           "significativo_95": false
         },
         "stop_target": {
-          "samples": 632,
-          "avg_ret": 0.71,
-          "win_rate": 0.416,
-          "pct_target": 20.9,
-          "pct_stop": 42.4
+          "samples": 636,
+          "avg_ret": 0.73,
+          "win_rate": 0.42,
+          "pct_target": 21.4,
+          "pct_stop": 42.1
         }
       },
       "🟢 COMPRA": {
-        "count": 177,
+        "count": 183,
         "muestra_insuficiente": false,
-        "tickers_unicos": 30,
+        "tickers_unicos": 32,
         "top_ticker": "BYMA.BA",
-        "top_ticker_pct": 10.2,
+        "top_ticker_pct": 10.4,
         "concentracion_alta": false,
         "h5d": {
           "samples": 176,
@@ -2844,11 +2844,11 @@
         }
       },
       "🟠 VENTA PARCIAL": {
-        "count": 7,
+        "count": 8,
         "muestra_insuficiente": false,
-        "tickers_unicos": 1,
+        "tickers_unicos": 2,
         "top_ticker": "COPX",
-        "top_ticker_pct": 100.0,
+        "top_ticker_pct": 87.5,
         "concentracion_alta": true,
         "h5d": {
           "samples": 7,
@@ -2896,7 +2896,7 @@
     },
     "🟡 Media": {
       "🟡 NEUTRAL/ESPERAR": {
-        "count": 1388,
+        "count": 1423,
         "muestra_insuficiente": false,
         "tickers_unicos": 79,
         "top_ticker": "WMT",
@@ -2954,19 +2954,19 @@
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 1073,
-          "avg_ret": 2.21,
-          "win_rate": 0.457,
-          "pct_target": 18.3,
-          "pct_stop": 38.6
+          "samples": 1080,
+          "avg_ret": 2.2,
+          "win_rate": 0.458,
+          "pct_target": 18.6,
+          "pct_stop": 38.5
         }
       },
       "🟢 COMPRA": {
-        "count": 294,
+        "count": 305,
         "muestra_insuficiente": false,
         "tickers_unicos": 47,
-        "top_ticker": "TXAR.BA",
-        "top_ticker_pct": 5.1,
+        "top_ticker": "IRSA.BA",
+        "top_ticker_pct": 4.9,
         "concentracion_alta": false,
         "h5d": {
           "samples": 291,
@@ -3028,11 +3028,11 @@
         }
       },
       "⭐ COMPRA FUERTE": {
-        "count": 59,
+        "count": 62,
         "muestra_insuficiente": false,
         "tickers_unicos": 17,
         "top_ticker": "CRES.BA",
-        "top_ticker_pct": 25.4,
+        "top_ticker_pct": 25.8,
         "concentracion_alta": false,
         "h5d": {
           "samples": 58,
@@ -3086,19 +3086,19 @@
           "significativo_95": false
         },
         "stop_target": {
-          "samples": 38,
-          "avg_ret": -2.49,
-          "win_rate": 0.158,
-          "pct_target": 7.9,
-          "pct_stop": 26.3
+          "samples": 39,
+          "avg_ret": -2.31,
+          "win_rate": 0.179,
+          "pct_target": 10.3,
+          "pct_stop": 25.6
         }
       },
       "🟠 VENTA PARCIAL": {
-        "count": 133,
+        "count": 134,
         "muestra_insuficiente": false,
         "tickers_unicos": 17,
         "top_ticker": "IBB",
-        "top_ticker_pct": 26.3,
+        "top_ticker_pct": 26.9,
         "concentracion_alta": false,
         "h5d": {
           "samples": 132,
@@ -3228,11 +3228,11 @@
     },
     "🟠 Baja": {
       "🟢 COMPRA": {
-        "count": 50,
+        "count": 52,
         "muestra_insuficiente": false,
-        "tickers_unicos": 13,
+        "tickers_unicos": 14,
         "top_ticker": "BMA.BA",
-        "top_ticker_pct": 18.0,
+        "top_ticker_pct": 19.2,
         "concentracion_alta": false,
         "h5d": {
           "samples": 50,
@@ -3360,11 +3360,11 @@
         }
       },
       "🟡 NEUTRAL/ESPERAR": {
-        "count": 79,
+        "count": 80,
         "muestra_insuficiente": false,
         "tickers_unicos": 13,
         "top_ticker": "EWZ",
-        "top_ticker_pct": 19.0,
+        "top_ticker_pct": 18.8,
         "concentracion_alta": false,
         "h5d": {
           "samples": 78,
@@ -3426,11 +3426,11 @@
         }
       },
       "🟠 VENTA PARCIAL": {
-        "count": 86,
+        "count": 88,
         "muestra_insuficiente": false,
         "tickers_unicos": 16,
         "top_ticker": "AAPL",
-        "top_ticker_pct": 19.8,
+        "top_ticker_pct": 19.3,
         "concentracion_alta": false,
         "h5d": {
           "samples": 86,
@@ -3686,7 +3686,7 @@
   },
   "by_regime": {
     "NEUTRAL": {
-      "count": 1083,
+      "count": 1167,
       "h5d": {
         "samples": 1083,
         "win_rate": 0.464,
@@ -3739,15 +3739,15 @@
         "significativo_95": false
       },
       "stop_target": {
-        "samples": 956,
-        "avg_ret": 1.1,
-        "win_rate": 0.429,
-        "target_hits": 159,
-        "stop_hits": 334,
+        "samples": 968,
+        "avg_ret": 1.12,
+        "win_rate": 0.434,
+        "target_hits": 169,
+        "stop_hits": 336,
         "time_exits": 463,
-        "pct_target": 16.6,
-        "pct_stop": 34.9,
-        "pct_time": 48.4
+        "pct_target": 17.5,
+        "pct_stop": 34.7,
+        "pct_time": 47.8
       }
     },
     "RISK_OFF": {
@@ -3819,10 +3819,10 @@
   "regime_x_signal": {
     "NEUTRAL": {
       "🟡 NEUTRAL/ESPERAR": {
-        "count": 735,
+        "count": 793,
         "muestra_insuficiente": false,
         "tickers_unicos": 81,
-        "top_ticker": "LLY",
+        "top_ticker": "KO",
         "top_ticker_pct": 1.8,
         "concentracion_alta": false,
         "h5d": {
@@ -3877,19 +3877,19 @@
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 644,
+          "samples": 655,
           "avg_ret": 3.09,
-          "win_rate": 0.495,
-          "pct_target": 20.5,
-          "pct_stop": 35.1
+          "win_rate": 0.501,
+          "pct_target": 21.5,
+          "pct_stop": 34.8
         }
       },
       "🟢 COMPRA": {
-        "count": 238,
+        "count": 257,
         "muestra_insuficiente": false,
-        "tickers_unicos": 49,
+        "tickers_unicos": 52,
         "top_ticker": "TXAR.BA",
-        "top_ticker_pct": 5.5,
+        "top_ticker_pct": 5.1,
         "concentracion_alta": false,
         "h5d": {
           "samples": 238,
@@ -3951,11 +3951,11 @@
         }
       },
       "⭐ COMPRA FUERTE": {
-        "count": 70,
+        "count": 73,
         "muestra_insuficiente": false,
-        "tickers_unicos": 23,
+        "tickers_unicos": 25,
         "top_ticker": "CRES.BA",
-        "top_ticker_pct": 12.9,
+        "top_ticker_pct": 13.7,
         "concentracion_alta": false,
         "h5d": {
           "samples": 70,
@@ -4009,19 +4009,19 @@
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 70,
-          "avg_ret": -4.04,
-          "win_rate": 0.2,
-          "pct_target": 1.4,
-          "pct_stop": 22.9
+          "samples": 71,
+          "avg_ret": -3.92,
+          "win_rate": 0.211,
+          "pct_target": 2.8,
+          "pct_stop": 22.5
         }
       },
       "🟠 VENTA PARCIAL": {
-        "count": 39,
+        "count": 43,
         "muestra_insuficiente": false,
-        "tickers_unicos": 14,
+        "tickers_unicos": 15,
         "top_ticker": "IBB",
-        "top_ticker_pct": 30.8,
+        "top_ticker_pct": 30.2,
         "concentracion_alta": false,
         "h5d": {
           "samples": 39,
@@ -4463,7 +4463,7 @@
   "confidence_x_consenso": {
     "🟢 Alta": {
       "Consenso": {
-        "count": 988,
+        "count": 1015,
         "muestra_insuficiente": false,
         "tickers_unicos": 67,
         "top_ticker": "BA",
@@ -4521,19 +4521,19 @@
           "significativo_95": false
         },
         "stop_target": {
-          "samples": 743,
-          "avg_ret": 1.03,
-          "win_rate": 0.415,
-          "pct_target": 19.1,
-          "pct_stop": 41.7
+          "samples": 747,
+          "avg_ret": 1.06,
+          "win_rate": 0.418,
+          "pct_target": 19.5,
+          "pct_stop": 41.5
         }
       },
       "V1↓/V2↑ activo débil, buen entry": {
-        "count": 63,
+        "count": 64,
         "muestra_insuficiente": false,
         "tickers_unicos": 14,
         "top_ticker": "HARG.BA",
-        "top_ticker_pct": 17.5,
+        "top_ticker_pct": 18.8,
         "concentracion_alta": false,
         "h5d": {
           "samples": 63,
@@ -4595,11 +4595,11 @@
         }
       },
       "V1↑/V2↓ buen activo, mal timing": {
-        "count": 9,
+        "count": 10,
         "muestra_insuficiente": false,
         "tickers_unicos": 3,
         "top_ticker": "PG",
-        "top_ticker_pct": 44.4,
+        "top_ticker_pct": 50.0,
         "concentracion_alta": true,
         "h5d": {
           "samples": 9,
@@ -4647,7 +4647,7 @@
     },
     "🟡 Media": {
       "Consenso": {
-        "count": 1709,
+        "count": 1755,
         "muestra_insuficiente": false,
         "tickers_unicos": 82,
         "top_ticker": "ITUB4.SA",
@@ -4705,19 +4705,19 @@
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 1285,
+          "samples": 1293,
           "avg_ret": 1.29,
-          "win_rate": 0.427,
-          "pct_target": 17.7,
-          "pct_stop": 41.5
+          "win_rate": 0.429,
+          "pct_target": 18.1,
+          "pct_stop": 41.4
         }
       },
       "V1↓/V2↑ activo débil, buen entry": {
-        "count": 156,
+        "count": 160,
         "muestra_insuficiente": false,
         "tickers_unicos": 28,
         "top_ticker": "MOLI.BA",
-        "top_ticker_pct": 11.5,
+        "top_ticker_pct": 11.2,
         "concentracion_alta": false,
         "h5d": {
           "samples": 156,
@@ -4847,11 +4847,11 @@
     },
     "🟠 Baja": {
       "V1↓/V2↑ activo débil, buen entry": {
-        "count": 59,
+        "count": 61,
         "muestra_insuficiente": false,
         "tickers_unicos": 14,
         "top_ticker": "BMA.BA",
-        "top_ticker_pct": 18.6,
+        "top_ticker_pct": 19.7,
         "concentracion_alta": false,
         "h5d": {
           "samples": 58,
@@ -4913,11 +4913,11 @@
         }
       },
       "Consenso": {
-        "count": 86,
+        "count": 87,
         "muestra_insuficiente": false,
-        "tickers_unicos": 16,
+        "tickers_unicos": 17,
         "top_ticker": "EWZ",
-        "top_ticker_pct": 17.4,
+        "top_ticker_pct": 17.2,
         "concentracion_alta": false,
         "h5d": {
           "samples": 86,
@@ -4979,11 +4979,11 @@
         }
       },
       "V1↑/V2↓ buen activo, mal timing": {
-        "count": 82,
+        "count": 84,
         "muestra_insuficiente": false,
         "tickers_unicos": 16,
         "top_ticker": "AAPL",
-        "top_ticker_pct": 20.7,
+        "top_ticker_pct": 20.2,
         "concentracion_alta": false,
         "h5d": {
           "samples": 82,
@@ -5118,7 +5118,7 @@
     "🟢 Alta": {
       "🟡 NEUTRAL/ESPERAR": {
         "SP500": {
-          "count": 436,
+          "count": 447,
           "muestra_insuficiente": false,
           "tickers_unicos": 31,
           "top_ticker": "JNJ",
@@ -5177,11 +5177,11 @@
           }
         },
         "BOVESPA": {
-          "count": 173,
+          "count": 179,
           "muestra_insuficiente": false,
           "tickers_unicos": 15,
           "top_ticker": "VALE3.SA",
-          "top_ticker_pct": 18.5,
+          "top_ticker_pct": 17.9,
           "concentracion_alta": false,
           "h5d": {
             "samples": 173,
@@ -5236,11 +5236,11 @@
           }
         },
         "MERVAL": {
-          "count": 244,
+          "count": 249,
           "muestra_insuficiente": false,
           "tickers_unicos": 17,
           "top_ticker": "MIRG.BA",
-          "top_ticker_pct": 10.2,
+          "top_ticker_pct": 10.0,
           "concentracion_alta": false,
           "h5d": {
             "samples": 244,
@@ -5297,11 +5297,11 @@
       },
       "🟢 COMPRA": {
         "SP500": {
-          "count": 54,
+          "count": 56,
           "muestra_insuficiente": false,
-          "tickers_unicos": 12,
+          "tickers_unicos": 13,
           "top_ticker": "CAT",
-          "top_ticker_pct": 20.4,
+          "top_ticker_pct": 21.4,
           "concentracion_alta": false,
           "h5d": {
             "samples": 53,
@@ -5356,11 +5356,11 @@
           }
         },
         "MERVAL": {
-          "count": 110,
+          "count": 112,
           "muestra_insuficiente": false,
           "tickers_unicos": 13,
           "top_ticker": "BYMA.BA",
-          "top_ticker_pct": 16.4,
+          "top_ticker_pct": 17.0,
           "concentracion_alta": false,
           "h5d": {
             "samples": 110,
@@ -5415,11 +5415,11 @@
           }
         },
         "BOVESPA": {
-          "count": 13,
+          "count": 15,
           "muestra_insuficiente": false,
-          "tickers_unicos": 5,
+          "tickers_unicos": 6,
           "top_ticker": "VALE3.SA",
-          "top_ticker_pct": 30.8,
+          "top_ticker_pct": 33.3,
           "concentracion_alta": true,
           "h5d": {
             "samples": 13,
@@ -5625,17 +5625,28 @@
             "significativo_95": true
           },
           "h21d": null
+        },
+        "BOVESPA": {
+          "count": 1,
+          "muestra_insuficiente": true,
+          "tickers_unicos": 1,
+          "top_ticker": "HAPV3.SA",
+          "top_ticker_pct": 100.0,
+          "concentracion_alta": true,
+          "h5d": null,
+          "h10d": null,
+          "h21d": null
         }
       }
     },
     "🟡 Media": {
       "🟡 NEUTRAL/ESPERAR": {
         "SP500": {
-          "count": 648,
+          "count": 668,
           "muestra_insuficiente": false,
           "tickers_unicos": 38,
           "top_ticker": "WMT",
-          "top_ticker_pct": 5.9,
+          "top_ticker_pct": 5.8,
           "concentracion_alta": false,
           "h5d": {
             "samples": 630,
@@ -5690,11 +5701,11 @@
           }
         },
         "BOVESPA": {
-          "count": 519,
+          "count": 531,
           "muestra_insuficiente": false,
           "tickers_unicos": 23,
           "top_ticker": "SANB11.SA",
-          "top_ticker_pct": 6.9,
+          "top_ticker_pct": 7.0,
           "concentracion_alta": false,
           "h5d": {
             "samples": 519,
@@ -5749,11 +5760,11 @@
           }
         },
         "MERVAL": {
-          "count": 221,
+          "count": 224,
           "muestra_insuficiente": false,
           "tickers_unicos": 18,
           "top_ticker": "EDN.BA",
-          "top_ticker_pct": 12.2,
+          "top_ticker_pct": 12.1,
           "concentracion_alta": false,
           "h5d": {
             "samples": 221,
@@ -5810,11 +5821,11 @@
       },
       "🟢 COMPRA": {
         "SP500": {
-          "count": 101,
+          "count": 102,
           "muestra_insuficiente": false,
           "tickers_unicos": 17,
           "top_ticker": "QCOM",
-          "top_ticker_pct": 12.9,
+          "top_ticker_pct": 12.7,
           "concentracion_alta": false,
           "h5d": {
             "samples": 98,
@@ -5869,11 +5880,11 @@
           }
         },
         "MERVAL": {
-          "count": 150,
+          "count": 159,
           "muestra_insuficiente": false,
           "tickers_unicos": 18,
-          "top_ticker": "TXAR.BA",
-          "top_ticker_pct": 10.0,
+          "top_ticker": "IRSA.BA",
+          "top_ticker_pct": 9.4,
           "concentracion_alta": false,
           "h5d": {
             "samples": 150,
@@ -5928,11 +5939,11 @@
           }
         },
         "BOVESPA": {
-          "count": 43,
+          "count": 44,
           "muestra_insuficiente": false,
           "tickers_unicos": 12,
           "top_ticker": "EGIE3.SA",
-          "top_ticker_pct": 18.6,
+          "top_ticker_pct": 18.2,
           "concentracion_alta": false,
           "h5d": {
             "samples": 43,
@@ -5989,11 +6000,11 @@
       },
       "⭐ COMPRA FUERTE": {
         "MERVAL": {
-          "count": 45,
+          "count": 47,
           "muestra_insuficiente": false,
           "tickers_unicos": 12,
           "top_ticker": "CRES.BA",
-          "top_ticker_pct": 33.3,
+          "top_ticker_pct": 34.0,
           "concentracion_alta": false,
           "h5d": {
             "samples": 45,
@@ -6048,11 +6059,11 @@
           }
         },
         "SP500": {
-          "count": 13,
+          "count": 14,
           "muestra_insuficiente": false,
           "tickers_unicos": 4,
           "top_ticker": "QCOM",
-          "top_ticker_pct": 38.5,
+          "top_ticker_pct": 35.7,
           "concentracion_alta": true,
           "h5d": {
             "samples": 12,
@@ -6146,11 +6157,11 @@
       },
       "🟠 VENTA PARCIAL": {
         "SP500": {
-          "count": 90,
+          "count": 91,
           "muestra_insuficiente": false,
           "tickers_unicos": 11,
           "top_ticker": "IBB",
-          "top_ticker_pct": 38.9,
+          "top_ticker_pct": 39.6,
           "concentracion_alta": false,
           "h5d": {
             "samples": 89,
@@ -6366,11 +6377,11 @@
     "🟠 Baja": {
       "🟢 COMPRA": {
         "SP500": {
-          "count": 16,
+          "count": 17,
           "muestra_insuficiente": false,
-          "tickers_unicos": 6,
+          "tickers_unicos": 7,
           "top_ticker": "CAT",
-          "top_ticker_pct": 37.5,
+          "top_ticker_pct": 35.3,
           "concentracion_alta": true,
           "h5d": {
             "samples": 16,
@@ -6425,12 +6436,12 @@
           }
         },
         "MERVAL": {
-          "count": 31,
+          "count": 32,
           "muestra_insuficiente": false,
           "tickers_unicos": 6,
           "top_ticker": "BMA.BA",
-          "top_ticker_pct": 29.0,
-          "concentracion_alta": false,
+          "top_ticker_pct": 31.2,
+          "concentracion_alta": true,
           "h5d": {
             "samples": 31,
             "win_rate": 0.774,
@@ -6708,11 +6719,11 @@
           }
         },
         "BOVESPA": {
-          "count": 58,
+          "count": 59,
           "muestra_insuficiente": false,
           "tickers_unicos": 10,
           "top_ticker": "B3SA3.SA",
-          "top_ticker_pct": 19.0,
+          "top_ticker_pct": 18.6,
           "concentracion_alta": false,
           "h5d": {
             "samples": 57,
@@ -6812,11 +6823,11 @@
       },
       "🟠 VENTA PARCIAL": {
         "SP500": {
-          "count": 82,
+          "count": 84,
           "muestra_insuficiente": false,
           "tickers_unicos": 15,
           "top_ticker": "AAPL",
-          "top_ticker_pct": 20.7,
+          "top_ticker_pct": 20.2,
           "concentracion_alta": false,
           "h5d": {
             "samples": 82,
@@ -7191,7 +7202,7 @@
   "confidence_x_mercado": {
     "🟢 Alta": {
       "SP500": {
-        "count": 498,
+        "count": 511,
         "muestra_insuficiente": false,
         "tickers_unicos": 32,
         "top_ticker": "BA",
@@ -7249,19 +7260,19 @@
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 462,
-          "avg_ret": -1.38,
-          "win_rate": 0.318,
-          "pct_target": 30.7,
-          "pct_stop": 67.7
+          "samples": 466,
+          "avg_ret": -1.32,
+          "win_rate": 0.324,
+          "pct_target": 31.3,
+          "pct_stop": 67.2
         }
       },
       "BOVESPA": {
-        "count": 186,
+        "count": 195,
         "muestra_insuficiente": false,
         "tickers_unicos": 15,
         "top_ticker": "VALE3.SA",
-        "top_ticker_pct": 19.4,
+        "top_ticker_pct": 19.0,
         "concentracion_alta": false,
         "h5d": {
           "samples": 186,
@@ -7323,11 +7334,11 @@
         }
       },
       "MERVAL": {
-        "count": 376,
+        "count": 383,
         "muestra_insuficiente": false,
         "tickers_unicos": 20,
         "top_ticker": "BYMA.BA",
-        "top_ticker_pct": 8.5,
+        "top_ticker_pct": 8.6,
         "concentracion_alta": false,
         "h5d": {
           "samples": 376,
@@ -7391,7 +7402,7 @@
     },
     "🟡 Media": {
       "SP500": {
-        "count": 853,
+        "count": 876,
         "muestra_insuficiente": false,
         "tickers_unicos": 38,
         "top_ticker": "UNH",
@@ -7449,19 +7460,19 @@
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 807,
-          "avg_ret": -1.65,
-          "win_rate": 0.309,
-          "pct_target": 28.1,
-          "pct_stop": 67.9
+          "samples": 815,
+          "avg_ret": -1.62,
+          "win_rate": 0.313,
+          "pct_target": 28.6,
+          "pct_stop": 67.5
         }
       },
       "MERVAL": {
-        "count": 416,
+        "count": 430,
         "muestra_insuficiente": false,
         "tickers_unicos": 22,
         "top_ticker": "CRES.BA",
-        "top_ticker_pct": 8.7,
+        "top_ticker_pct": 8.6,
         "concentracion_alta": false,
         "h5d": {
           "samples": 416,
@@ -7523,7 +7534,7 @@
         }
       },
       "BOVESPA": {
-        "count": 611,
+        "count": 624,
         "muestra_insuficiente": false,
         "tickers_unicos": 23,
         "top_ticker": "ITUB4.SA",
@@ -7591,11 +7602,11 @@
     },
     "🟠 Baja": {
       "SP500": {
-        "count": 120,
+        "count": 123,
         "muestra_insuficiente": false,
-        "tickers_unicos": 22,
+        "tickers_unicos": 23,
         "top_ticker": "EWZ",
-        "top_ticker_pct": 14.2,
+        "top_ticker_pct": 13.8,
         "concentracion_alta": false,
         "h5d": {
           "samples": 120,
@@ -7657,11 +7668,11 @@
         }
       },
       "MERVAL": {
-        "count": 41,
+        "count": 42,
         "muestra_insuficiente": false,
         "tickers_unicos": 7,
         "top_ticker": "BMA.BA",
-        "top_ticker_pct": 26.8,
+        "top_ticker_pct": 28.6,
         "concentracion_alta": false,
         "h5d": {
           "samples": 41,
@@ -7723,11 +7734,11 @@
         }
       },
       "BOVESPA": {
-        "count": 66,
+        "count": 67,
         "muestra_insuficiente": false,
         "tickers_unicos": 11,
         "top_ticker": "B3SA3.SA",
-        "top_ticker_pct": 16.7,
+        "top_ticker_pct": 16.4,
         "concentracion_alta": false,
         "h5d": {
           "samples": 65,
@@ -7964,7 +7975,7 @@
   "consenso_x_mercado": {
     "Consenso": {
       "SP500": {
-        "count": 1334,
+        "count": 1370,
         "muestra_insuficiente": false,
         "tickers_unicos": 39,
         "top_ticker": "PBR",
@@ -8022,15 +8033,15 @@
           "significativo_95": true
         },
         "stop_target": {
-          "samples": 1256,
-          "avg_ret": -1.58,
-          "win_rate": 0.311,
-          "pct_target": 28.9,
-          "pct_stop": 68.0
+          "samples": 1268,
+          "avg_ret": -1.53,
+          "win_rate": 0.315,
+          "pct_target": 29.4,
+          "pct_stop": 67.5
         }
       },
       "BOVESPA": {
-        "count": 846,
+        "count": 868,
         "muestra_insuficiente": false,
         "tickers_unicos": 23,
         "top_ticker": "PETR4.SA",
@@ -8096,10 +8107,10 @@
         }
       },
       "MERVAL": {
-        "count": 603,
+        "count": 619,
         "muestra_insuficiente": false,
         "tickers_unicos": 22,
-        "top_ticker": "TXAR.BA",
+        "top_ticker": "PAMP.BA",
         "top_ticker_pct": 6.1,
         "concentracion_alta": false,
         "h5d": {
@@ -8164,11 +8175,11 @@
     },
     "V1↓/V2↑ activo débil, buen entry": {
       "MERVAL": {
-        "count": 233,
+        "count": 239,
         "muestra_insuficiente": false,
         "tickers_unicos": 22,
         "top_ticker": "MOLI.BA",
-        "top_ticker_pct": 10.3,
+        "top_ticker_pct": 10.0,
         "concentracion_alta": false,
         "h5d": {
           "samples": 233,
@@ -8296,11 +8307,11 @@
         }
       },
       "BOVESPA": {
-        "count": 14,
+        "count": 15,
         "muestra_insuficiente": false,
         "tickers_unicos": 5,
         "top_ticker": "CSNA3.SA",
-        "top_ticker_pct": 50.0,
+        "top_ticker_pct": 46.7,
         "concentracion_alta": true,
         "h5d": {
           "samples": 13,
@@ -8348,11 +8359,11 @@
     },
     "V1↑/V2↓ buen activo, mal timing": {
       "SP500": {
-        "count": 102,
+        "count": 105,
         "muestra_insuficiente": false,
         "tickers_unicos": 15,
         "top_ticker": "LLY",
-        "top_ticker_pct": 18.6,
+        "top_ticker_pct": 19.0,
         "concentracion_alta": false,
         "h5d": {
           "samples": 102,
@@ -8485,7 +8496,7 @@
     "🟢 Alta": {
       "Consenso": {
         "SP500": {
-          "count": 488,
+          "count": 500,
           "muestra_insuficiente": false,
           "tickers_unicos": 32,
           "top_ticker": "BA",
@@ -8544,11 +8555,11 @@
           }
         },
         "BOVESPA": {
-          "count": 184,
+          "count": 193,
           "muestra_insuficiente": false,
           "tickers_unicos": 15,
           "top_ticker": "VALE3.SA",
-          "top_ticker_pct": 19.6,
+          "top_ticker_pct": 19.2,
           "concentracion_alta": false,
           "h5d": {
             "samples": 184,
@@ -8603,11 +8614,11 @@
           }
         },
         "MERVAL": {
-          "count": 316,
+          "count": 322,
           "muestra_insuficiente": false,
           "tickers_unicos": 20,
           "top_ticker": "TGSU2.BA",
-          "top_ticker_pct": 10.1,
+          "top_ticker_pct": 10.2,
           "concentracion_alta": false,
           "h5d": {
             "samples": 316,
@@ -8664,11 +8675,11 @@
       },
       "V1↓/V2↑ activo débil, buen entry": {
         "MERVAL": {
-          "count": 60,
+          "count": 61,
           "muestra_insuficiente": false,
           "tickers_unicos": 12,
           "top_ticker": "HARG.BA",
-          "top_ticker_pct": 18.3,
+          "top_ticker_pct": 19.7,
           "concentracion_alta": false,
           "h5d": {
             "samples": 60,
@@ -8818,11 +8829,11 @@
       },
       "V1↑/V2↓ buen activo, mal timing": {
         "SP500": {
-          "count": 9,
+          "count": 10,
           "muestra_insuficiente": false,
           "tickers_unicos": 3,
           "top_ticker": "PG",
-          "top_ticker_pct": 44.4,
+          "top_ticker_pct": 50.0,
           "concentracion_alta": true,
           "h5d": {
             "samples": 9,
@@ -8865,7 +8876,7 @@
     "🟡 Media": {
       "Consenso": {
         "SP500": {
-          "count": 825,
+          "count": 848,
           "muestra_insuficiente": false,
           "tickers_unicos": 38,
           "top_ticker": "UNH",
@@ -8924,7 +8935,7 @@
           }
         },
         "BOVESPA": {
-          "count": 602,
+          "count": 615,
           "muestra_insuficiente": false,
           "tickers_unicos": 23,
           "top_ticker": "ITUB4.SA",
@@ -8983,11 +8994,11 @@
           }
         },
         "MERVAL": {
-          "count": 282,
+          "count": 292,
           "muestra_insuficiente": false,
           "tickers_unicos": 21,
           "top_ticker": "YPFD.BA",
-          "top_ticker_pct": 12.1,
+          "top_ticker_pct": 12.0,
           "concentracion_alta": false,
           "h5d": {
             "samples": 282,
@@ -9044,11 +9055,11 @@
       },
       "V1↓/V2↑ activo débil, buen entry": {
         "MERVAL": {
-          "count": 134,
+          "count": 138,
           "muestra_insuficiente": false,
           "tickers_unicos": 19,
           "top_ticker": "MOLI.BA",
-          "top_ticker_pct": 13.4,
+          "top_ticker_pct": 13.0,
           "concentracion_alta": false,
           "h5d": {
             "samples": 134,
@@ -9388,11 +9399,11 @@
           }
         },
         "MERVAL": {
-          "count": 36,
+          "count": 37,
           "muestra_insuficiente": false,
           "tickers_unicos": 7,
           "top_ticker": "BMA.BA",
-          "top_ticker_pct": 30.6,
+          "top_ticker_pct": 32.4,
           "concentracion_alta": true,
           "h5d": {
             "samples": 36,
@@ -9447,8 +9458,8 @@
           }
         },
         "BOVESPA": {
-          "count": 4,
-          "muestra_insuficiente": true,
+          "count": 5,
+          "muestra_insuficiente": false,
           "tickers_unicos": 1,
           "top_ticker": "RAIZ4.SA",
           "top_ticker_pct": 100.0,
@@ -9489,11 +9500,11 @@
       },
       "Consenso": {
         "SP500": {
-          "count": 21,
+          "count": 22,
           "muestra_insuficiente": false,
-          "tickers_unicos": 3,
+          "tickers_unicos": 4,
           "top_ticker": "EWZ",
-          "top_ticker_pct": 71.4,
+          "top_ticker_pct": 68.2,
           "concentracion_alta": true,
           "h5d": {
             "samples": 21,
@@ -9665,11 +9676,11 @@
       },
       "V1↑/V2↓ buen activo, mal timing": {
         "SP500": {
-          "count": 80,
+          "count": 82,
           "muestra_insuficiente": false,
           "tickers_unicos": 14,
           "top_ticker": "AAPL",
-          "top_ticker_pct": 21.2,
+          "top_ticker_pct": 20.7,
           "concentracion_alta": false,
           "h5d": {
             "samples": 80,
@@ -9955,7 +9966,7 @@
       "h21d": null
     },
     "sin_dato": {
-      "count": 3182,
+      "count": 3266,
       "h5d": {
         "samples": 3142,
         "win_rate": 0.473,
@@ -10404,14 +10415,14 @@
       }
     },
     "fuente": "signals_archive",
-    "fechas_fuente": 111
+    "fechas_fuente": 112
   },
   "entry_audit": {
     "por_fuente": {
-      "csv": 3182
+      "csv": 3266
     },
-    "desvio_entrada_mediana_pct": 0.44,
-    "trades_desvio_mayor_1pct": 1150
+    "desvio_entrada_mediana_pct": 0.39,
+    "trades_desvio_mayor_1pct": 1153
   },
   "pattern_discoveries_nuevas": [],
   "historical_edge_score": {
@@ -10766,49 +10777,49 @@
   ],
   "stability_score": {
     "🟢 Alta + 🟡 NEUTRAL/ESPERAR": {
-      "n_total": 853,
+      "n_total": 875,
       "horizonte": "5d",
       "ev_global": -0.06,
       "ev_por_ventana": [
-        -0.94,
-        0.67,
-        0.08
+        -1.05,
+        0.86,
+        0.01
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 1,
-      "std_ev_ventanas": 0.67,
+      "std_ev_ventanas": 0.78,
       "ventanas_insuficientes": false,
       "stability_score": 33.3
     },
     "🟢 Alta + 🟢 COMPRA": {
-      "n_total": 177,
+      "n_total": 183,
       "horizonte": "5d",
       "ev_global": -1.51,
       "ev_por_ventana": [
-        -6.01,
-        0.52,
-        1.0
+        -5.98,
+        0.79,
+        0.93
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 1,
-      "std_ev_ventanas": 3.2,
+      "std_ev_ventanas": 3.22,
       "ventanas_insuficientes": false,
       "stability_score": 33.3
     },
     "🟡 Media + 🟡 NEUTRAL/ESPERAR": {
-      "n_total": 1388,
+      "n_total": 1423,
       "horizonte": "5d",
       "ev_global": 0.56,
       "ev_por_ventana": [
-        0.14,
-        2.28,
-        -0.8
+        -0.13,
+        2.42,
+        -0.77
       ],
       "n_ventanas_evaluadas": 3,
-      "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 1.29,
+      "n_ventanas_signo_consistente": 1,
+      "std_ev_ventanas": 1.38,
       "ventanas_insuficientes": false,
-      "stability_score": 66.7
+      "stability_score": 33.3
     },
     "🟢 Alta + ⭐ COMPRA FUERTE": {
       "n_total": 23,
@@ -10826,92 +10837,92 @@
       "stability_score": 100.0
     },
     "🟡 Media + 🟢 COMPRA": {
-      "n_total": 294,
+      "n_total": 305,
       "horizonte": "5d",
       "ev_global": 1.46,
       "ev_por_ventana": [
-        -2.33,
-        2.63,
-        4.16
+        -1.99,
+        2.14,
+        4.68
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 2.77,
+      "std_ev_ventanas": 2.75,
       "ventanas_insuficientes": false,
       "stability_score": 66.7
     },
     "🟡 Media + ⭐ COMPRA FUERTE": {
-      "n_total": 59,
+      "n_total": 62,
       "horizonte": "5d",
       "ev_global": 0.33,
       "ev_por_ventana": [
-        -5.72,
-        3.22,
-        3.81
+        -5.76,
+        3.53,
+        4.1
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 4.36,
+      "std_ev_ventanas": 4.52,
       "ventanas_insuficientes": false,
       "stability_score": 66.7
     },
     "🟡 Media + 🟠 VENTA PARCIAL": {
-      "n_total": 133,
+      "n_total": 134,
       "horizonte": "5d",
       "ev_global": -0.4,
       "ev_por_ventana": [
-        -0.99,
-        2.7,
+        -1.03,
+        2.83,
         -3.04
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 2.38,
+      "std_ev_ventanas": 2.44,
       "ventanas_insuficientes": false,
       "stability_score": 66.7
     },
     "🟠 Baja + 🟢 COMPRA": {
-      "n_total": 50,
+      "n_total": 52,
       "horizonte": "5d",
       "ev_global": 2.81,
       "ev_por_ventana": [
         -4.53,
-        5.21,
-        7.89
+        4.59,
+        8.99
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 2,
-      "std_ev_ventanas": 5.34,
+      "std_ev_ventanas": 5.63,
       "ventanas_insuficientes": false,
       "stability_score": 66.7
     },
     "🟠 Baja + 🟡 NEUTRAL/ESPERAR": {
-      "n_total": 79,
+      "n_total": 80,
       "horizonte": "5d",
       "ev_global": -1.61,
       "ev_por_ventana": [
-        -0.35,
-        -4.26,
+        -0.87,
+        -3.87,
         -0.05
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 3,
-      "std_ev_ventanas": 1.92,
+      "std_ev_ventanas": 1.64,
       "ventanas_insuficientes": false,
       "stability_score": 100.0
     },
     "🟠 Baja + 🟠 VENTA PARCIAL": {
-      "n_total": 86,
+      "n_total": 88,
       "horizonte": "5d",
       "ev_global": -2.38,
       "ev_por_ventana": [
         -0.57,
-        -3.44,
-        -3.19
+        -3.06,
+        -3.59
       ],
       "n_ventanas_evaluadas": 3,
       "n_ventanas_signo_consistente": 3,
-      "std_ev_ventanas": 1.3,
+      "std_ev_ventanas": 1.32,
       "ventanas_insuficientes": false,
       "stability_score": 100.0
     }
