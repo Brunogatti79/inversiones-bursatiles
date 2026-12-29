@@ -1,11 +1,11 @@
 {
-  "global_score": 63.8,
+  "global_score": 53.2,
   "label": "🟡 Reducida",
   "components": {
-    "calidad_datos": 36.8,
+    "calidad_datos": 34.8,
     "predictor": 55.0,
     "macro": 70.1,
-    "integridad_datos": 100.0,
+    "integridad_datos": 0.0,
     "sla": 100.0
   },
   "weights": {
@@ -15,8 +15,10 @@
     "integridad_datos": 0.1,
     "sla": 0.15
   },
-  "kill_switch_active": false,
-  "kill_switch_reasons": [],
+  "kill_switch_active": true,
+  "kill_switch_reasons": [
+    "data_validator marcó ERROR (datos de mercado corruptos o faltantes)"
+  ],
   "n_signals": 84,
-  "generated": "2026-12-28T21:09:02.147243"
+  "generated": "2026-12-28T22:26:43.095486"
 }
