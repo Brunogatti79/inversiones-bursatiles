@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T17:31:43",
+  "generated": "2026-12-29T18:47:34",
   "shadow": true,
   "fecha_datos": "2026-12-28",
   "datos_viejos": false,
@@ -20,28 +20,28 @@
   },
   "cartera_real": {
     "valor_usd": {
-      "MERVAL": 2850.55,
-      "BOVESPA": 365.22,
-      "SP500": 1940.56
+      "MERVAL": 2622.34,
+      "BOVESPA": 371.59,
+      "SP500": 1939.8
     },
-    "total_usd": 5156.33,
+    "total_usd": 4933.73,
     "pesos": {
-      "MERVAL": 0.5528,
-      "BOVESPA": 0.0708,
-      "SP500": 0.3763
+      "MERVAL": 0.5315,
+      "BOVESPA": 0.0753,
+      "SP500": 0.3932
     }
   },
   "desvio_pp": {
-    "MERVAL": 24.6,
-    "BOVESPA": -16.5,
-    "SP500": -8.0
+    "MERVAL": 22.4,
+    "BOVESPA": -16.1,
+    "SP500": -6.3
   },
   "banda_pp": 5.0,
   "rebalancear": true,
   "montos_sugeridos_usd": {
-    "MERVAL": -1267.0,
-    "BOVESPA": 853.0,
-    "SP500": 414.0
+    "MERVAL": -1107.0,
+    "BOVESPA": 794.0,
+    "SP500": 313.0
   },
   "inicio_seguimiento": "2026-09-30",
   "seguimiento": {
@@ -81,14 +81,14 @@
   "avisar_ahora": false,
   "telegram_lines": [
     "<b>⚖️ Capa de cartera por riesgo (shadow)</b> — datos al 2026-12-28",
-    "🇦🇷 MERVAL: objetivo 31% · real 55% · vol 32.8%",
-    "🇧🇷 BOVESPA: objetivo 24% · real 7% · vol 42.7%",
-    "🇺🇸 S&amp;P: objetivo 46% · real 38% · vol 22.1%",
+    "🇦🇷 MERVAL: objetivo 31% · real 53% · vol 32.8%",
+    "🇧🇷 BOVESPA: objetivo 24% · real 8% · vol 42.7%",
+    "🇺🇸 S&amp;P: objetivo 46% · real 39% · vol 22.1%",
     "🔁 <b>Fuera de banda (±5 pp)</b>. Montos sugeridos (USD):",
-    "  🇦🇷 MERVAL: vender 1,267",
-    "  🇧🇷 BOVESPA: comprar 853",
-    "  🇺🇸 S&amp;P: comprar 414",
-    "Costo estimado de rebalancear: 15 USD",
+    "  🇦🇷 MERVAL: vender 1,107",
+    "  🇧🇷 BOVESPA: comprar 794",
+    "  🇺🇸 S&amp;P: comprar 313",
+    "Costo estimado de rebalancear: 13 USD",
     "Seguimiento desde 2026-09-30 (base 100): inversa vol 90.87 · tercios 88.95 · 100% S&amp;P 96.37",
     "<i>Análisis de datos, no asesoramiento. No toca señales ni Kelly.</i>"
   ]
