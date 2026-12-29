@@ -5740,6 +5740,21 @@
       "validacion_nivel": "OK",
       "sla_status": "OK",
       "n_signals": 84
+    },
+    {
+      "timestamp": "2026-12-28T22:26:44.291590",
+      "global_score": 53.2,
+      "label": "🟡 Reducida",
+      "kill_switch_active": true,
+      "kill_switch_reasons": [
+        "data_validator marcó ERROR (datos de mercado corruptos o faltantes)"
+      ],
+      "criticas": 6,
+      "criticas_estructurales": 0,
+      "advertencias": 5,
+      "validacion_nivel": "ERROR",
+      "sla_status": "OK",
+      "n_signals": 84
     }
   ]
 }
