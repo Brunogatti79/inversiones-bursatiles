@@ -278,6 +278,13 @@ def resolve_position_price(
 
 CEDEAR_LIVE_URL = "https://data912.com/live/arg_cedears"
 
+# FIX 30/12/2026: tickers cuyo símbolo en BYMA no es el de NYSE.
+# {ticker: (símbolo en pesos, símbolo en dólar MEP)}. En BYMA "BAC" es Boeing
+# en dólar cable (BA + C); Bank of America es "BA.C" y su línea MEP "BA.CD".
+CEDEAR_SIMBOLOS_BYMA = {
+    "BAC": ("BA.C", "BA.CD"),
+}
+
 
 def fetch_live_cedear_usd_prices(timeout: float = 10.0) -> dict:
     """
@@ -315,14 +322,15 @@ def fetch_live_cedear_usd_prices(timeout: float = 10.0) -> dict:
 
     prices = {}
     for ticker in SP500_TICKERS:
-        d_line = by_symbol.get(f"{ticker}D")
+        simbolo_ars, simbolo_mep = CEDEAR_SIMBOLOS_BYMA.get(ticker, (ticker, f"{ticker}D"))
+        d_line = by_symbol.get(simbolo_mep)
         try:
             if d_line and float(d_line.get("c") or 0) > 0:
                 prices[ticker] = round(float(d_line["c"]), 6)
                 continue
         except (TypeError, ValueError):
             pass
-        ars_line = by_symbol.get(ticker)
+        ars_line = by_symbol.get(simbolo_ars)
         try:
             if ars_line and float(ars_line.get("c") or 0) > 0 and ccl_local > 0:
                 prices[ticker] = round(float(ars_line["c"]) / ccl_local, 6)
@@ -361,6 +369,9 @@ def _persist_cedear_snapshot(prices: dict):
                 logger.warning(f"[pricing_engine] No se pudo leer histórico previo de cedear_cierres.csv, se empieza de cero: {e}")
                 hist = pd.DataFrame()
 
+        from src.downloader import descartar_bac_erroneo
+        hist = descartar_bac_erroneo(hist)
+
         if not hist.empty and "Fecha" in hist.columns:
             hist = hist[hist["Fecha"].astype(str) != hoy]  # sacar la fila de hoy si ya existía (re-run del mismo día)
 
@@ -394,7 +405,8 @@ def _load_cedear_prices() -> dict:
         df = pd.read_csv(CEDEAR_CSV_PATH, sep=";", decimal=",", encoding="utf-8-sig")
         if df.empty:
             return {}
-        last = df.iloc[-1]
+        from src.downloader import descartar_bac_erroneo
+        last = descartar_bac_erroneo(df).iloc[-1]
         out = {}
         for col in df.columns:
             if col == "Fecha":
