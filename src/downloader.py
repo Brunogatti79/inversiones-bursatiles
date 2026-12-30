@@ -528,6 +528,25 @@ def load_ohlc_extra(data_dir: str = "data") -> dict:
     return result
 
 
+# El CEDEAR de Bank of America vale ~USD 12. Los valores mal grabados eran 0,003-0,007.
+BAC_CEDEAR_MIN_USD = 1.0
+
+
+def descartar_bac_erroneo(df: pd.DataFrame) -> pd.DataFrame:
+    """
+    FIX 30/12/2026: del 29/06 al 30/12/2026 la columna BAC de
+    cedear_cierres.csv guardó otro papel. En BYMA "BAC" es Boeing en dólar
+    cable (BA + C); Bank of America es "BA.C". Además ese precio, ya en USD,
+    se dividía por el CCL. Esos valores se vacían, no se estiman: mezclados
+    con los correctos darían un salto de ~3.000 veces y un ATR absurdo.
+    No toca ninguna otra columna ni los valores correctos.
+    """
+    if df is not None and "BAC" in df.columns:
+        bac = pd.to_numeric(df["BAC"], errors="coerce")
+        df["BAC"] = bac.where(bac >= BAC_CEDEAR_MIN_USD)
+    return df
+
+
 def load_cedear_close_extra(data_dir: str = "data") -> pd.DataFrame | None:
     """
     FIX 10/08/2026 (auditoría externa v20, prioridad #2): data/cedear_cierres.csv
@@ -560,6 +579,7 @@ def load_cedear_close_extra(data_dir: str = "data") -> pd.DataFrame | None:
                 .str.replace(",", ".", regex=False)
             )
             df[col] = pd.to_numeric(df[col], errors="coerce")
+        df = descartar_bac_erroneo(df)
         df = df.sort_index().dropna(how="all")
         if df.empty:
             return None
