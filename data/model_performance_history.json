@@ -6467,5 +6467,41 @@
       }
     },
     "predictor_accuracy": null
+  },
+  {
+    "date": "2026-12-30",
+    "version": "4.16",
+    "total_trades": 3187,
+    "days_history": 61,
+    "by_market": {
+      "SP500": {
+        "n": 1482,
+        "horizon": "21d",
+        "win_rate": 0.421,
+        "avg_ret": -2.19,
+        "expected_value": -2.19,
+        "sharpe": -0.24,
+        "max_drawdown": -100.0
+      },
+      "MERVAL": {
+        "n": 836,
+        "horizon": "21d",
+        "win_rate": 0.718,
+        "avg_ret": 9.36,
+        "expected_value": 9.36,
+        "sharpe": 0.64,
+        "max_drawdown": -87.33
+      },
+      "BOVESPA": {
+        "n": 869,
+        "horizon": "21d",
+        "win_rate": 0.439,
+        "avg_ret": 0.19,
+        "expected_value": 0.19,
+        "sharpe": 0.01,
+        "max_drawdown": -100.0
+      }
+    },
+    "predictor_accuracy": null
   }
 ]
