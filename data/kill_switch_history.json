@@ -1,73 +1,4 @@
 {
-  "2026-09-02": [
-    {
-      "timestamp": "2026-09-02T15:59:02.002334",
-      "global_score": 38.1,
-      "label": "🟠 Baja",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 8,
-      "criticas_estructurales": 0,
-      "advertencias": 16,
-      "validacion_nivel": "OK",
-      "sla_status": "CRITICAL",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-09-02T17:18:40.187987",
-      "global_score": 54.3,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 10,
-      "criticas_estructurales": 0,
-      "advertencias": 14,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-09-02T17:31:00.758318",
-      "global_score": 54.3,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 10,
-      "criticas_estructurales": 0,
-      "advertencias": 14,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-09-02T19:24:57.767262",
-      "global_score": 54.7,
-      "label": "🟡 Reducida",
-      "kill_switch_active": false,
-      "kill_switch_reasons": [],
-      "criticas": 8,
-      "criticas_estructurales": 0,
-      "advertencias": 14,
-      "validacion_nivel": "OK",
-      "sla_status": "OK",
-      "n_signals": 67
-    },
-    {
-      "timestamp": "2026-09-02T22:01:12.318706",
-      "global_score": 44.0,
-      "label": "🟠 Baja",
-      "kill_switch_active": true,
-      "kill_switch_reasons": [
-        "data_validator marcó ERROR (datos de mercado corruptos o faltantes)"
-      ],
-      "criticas": 9,
-      "criticas_estructurales": 0,
-      "advertencias": 13,
-      "validacion_nivel": "ERROR",
-      "sla_status": "OK",
-      "n_signals": 67
-    }
-  ],
   "2026-09-03": [
     {
       "timestamp": "2026-09-03T10:00:49.380125",
@@ -5821,6 +5752,21 @@
       "advertencias": 1,
       "validacion_nivel": "WARNING",
       "sla_status": "OK",
+      "n_signals": 84
+    }
+  ],
+  "2027-01-01": [
+    {
+      "timestamp": "2027-01-01T17:31:03.217363",
+      "global_score": 43.0,
+      "label": "🟠 Baja",
+      "kill_switch_active": false,
+      "kill_switch_reasons": [],
+      "criticas": 5,
+      "criticas_estructurales": 0,
+      "advertencias": 1,
+      "validacion_nivel": "WARNING",
+      "sla_status": "CRITICAL",
       "n_signals": 84
     }
   ]
